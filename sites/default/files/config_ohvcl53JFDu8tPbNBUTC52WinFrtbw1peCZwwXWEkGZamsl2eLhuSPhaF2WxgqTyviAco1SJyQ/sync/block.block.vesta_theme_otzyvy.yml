@@ -1,0 +1,25 @@
+uuid: 41d7d58d-d956-42fa-ae76-47f704eab4ab
+langcode: ru
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:02fdfeb0-d798-4a5c-8cb4-deb1e9da4ea0'
+  module:
+    - block_content
+  theme:
+    - vesta_theme
+id: vesta_theme_otzyvy
+theme: vesta_theme
+region: filter
+weight: 1
+provider: null
+plugin: 'block_content:02fdfeb0-d798-4a5c-8cb4-deb1e9da4ea0'
+settings:
+  id: 'block_content:02fdfeb0-d798-4a5c-8cb4-deb1e9da4ea0'
+  label: Отзывы
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

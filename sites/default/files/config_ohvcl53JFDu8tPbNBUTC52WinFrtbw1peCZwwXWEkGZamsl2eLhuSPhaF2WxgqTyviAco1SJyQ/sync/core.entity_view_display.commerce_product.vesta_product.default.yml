@@ -5,11 +5,15 @@ dependencies:
   config:
     - commerce_product.commerce_product_type.vesta_product
     - field.field.commerce_product.vesta_product.body
-    - field.field.commerce_product.vesta_product.field_harakteristiki
+    - field.field.commerce_product.vesta_product.field_akcii_na_glavnoy
     - field.field.commerce_product.vesta_product.field_image_product_view
+    - field.field.commerce_product.vesta_product.field_kategoriya
     - field.field.commerce_product.vesta_product.field_metatags
-    - field.field.commerce_product.vesta_product.field_princip_raboty
-    - field.field.commerce_product.vesta_product.field_select_catalog
+    - field.field.commerce_product.vesta_product.field_metki_tovara
+    - field.field.commerce_product.vesta_product.field_na_glavnuyu
+    - field.field.commerce_product.vesta_product.field_razmer_buketa
+    - field.field.commerce_product.vesta_product.field_rost_cvetka
+    - field.field.commerce_product.vesta_product.field_sostav_buketa
   module:
     - blazy
     - ds
@@ -67,13 +71,16 @@ content:
     third_party_settings: {  }
     weight: 3
     region: ds_content
-  field_harakteristiki:
-    type: text_default
-    label: hidden
-    settings: {  }
+  field_akcii_na_glavnoy:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
     third_party_settings: {  }
-    weight: 4
-    region: ds_content
+    weight: 25
+    region: content
   field_image_product_view:
     type: blazy_file
     label: above
@@ -109,6 +116,14 @@ content:
     third_party_settings: {  }
     weight: 1
     region: ds_content
+  field_kategoriya:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 23
+    region: content
   field_metatags:
     type: metatag_empty_formatter
     label: above
@@ -116,13 +131,47 @@ content:
     third_party_settings: {  }
     weight: 21
     region: content
-  field_princip_raboty:
+  field_metki_tovara:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 24
+    region: content
+  field_na_glavnuyu:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 22
+    region: content
+  field_razmer_buketa:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 27
+    region: content
+  field_rost_cvetka:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 28
+    region: content
+  field_sostav_buketa:
     type: text_default
-    label: hidden
+    label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 5
-    region: ds_content
+    weight: 26
+    region: content
   uid:
     type: entity_reference_label
     label: above
@@ -142,7 +191,6 @@ content:
     region: ds_content
 hidden:
   created: true
-  field_select_catalog: true
   langcode: true
   search_api_excerpt: true
   stores: true

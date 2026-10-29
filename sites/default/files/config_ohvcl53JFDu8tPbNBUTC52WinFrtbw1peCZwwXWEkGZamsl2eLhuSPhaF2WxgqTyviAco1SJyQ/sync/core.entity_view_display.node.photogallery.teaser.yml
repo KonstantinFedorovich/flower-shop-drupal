@@ -5,13 +5,14 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.photogallery.body
-    - field.field.node.photogallery.field_gallery
+    - field.field.node.photogallery.field_galereya
     - field.field.node.photogallery.field_metatags
     - image.style.product_teaser
     - node.type.photogallery
   module:
     - blazy
     - ds
+    - field_group
     - user
 third_party_settings:
   ds:
@@ -32,41 +33,85 @@ third_party_settings:
         link_custom: ''
     regions:
       ds_content:
-        - field_gallery
+        - group_up
+        - node_link
+        - field_galereya
         - node_title
     fields:
       node_title:
         plugin_id: node_title
-        weight: 1
+        weight: 3
         label: hidden
         formatter: default
         settings:
           link: true
           'link class': ''
           link_target: ''
-          wrapper: div
+          wrapper: ''
           class: ''
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+      node_link:
+        plugin_id: node_link
+        weight: 1
+        label: hidden
+        formatter: default
+        settings:
+          'link text': Подробнее
+          'link class': 'btn btn-outline-danger'
+          wrapper: ''
+          class: ''
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+  field_group:
+    group_up:
+      children:
+        - field_galereya
+        - node_title
+      label: up
+      parent_name: ''
+      region: ds_content
+      weight: 0
+      format_type: html_element
+      format_settings:
+        classes: group-up
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
 id: node.photogallery.teaser
 targetEntityType: node
 bundle: photogallery
 mode: teaser
 content:
-  field_gallery:
-    type: blazy_media
+  field_galereya:
+    type: blazy
     label: hidden
     settings:
       caption:
         alt: '0'
         title: '0'
-      class: ''
-      image: ''
       link: ''
-      overlay: ''
-      title: ''
-      vanilla: false
+      by_delta: -1
       layout: ''
-      view_mode: default
+      view_mode: ''
       cache: 0
+      admin_uri: '/admin/structure/types/manage/photogallery/display/teaser?destination=/fotogalereya&ajax_form=1&_wrapper_format=drupal_ajax'
+      use_lb: false
       background: false
       box_caption: ''
       box_caption_custom: ''
@@ -84,16 +129,16 @@ content:
       grid_medium: ''
       grid_small: ''
       style: ''
-      svg_inline: false
-      svg_fill: false
-      svg_sanitize: true
-      svg_sanitize_remote: false
-      svg_hide_caption: false
-      svg_attributes: ''
     third_party_settings:
       ds:
         ds_limit: '1'
-    weight: 0
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+    weight: 2
     region: ds_content
 hidden:
   body: true

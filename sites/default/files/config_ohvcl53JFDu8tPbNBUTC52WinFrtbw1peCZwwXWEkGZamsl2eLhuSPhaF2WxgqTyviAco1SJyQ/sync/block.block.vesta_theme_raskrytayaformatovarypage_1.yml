@@ -1,0 +1,23 @@
+uuid: 362ae9b9-6bb1-4017-86f1-8e13dceb1986
+langcode: ru
+status: false
+dependencies:
+  config:
+    - views.view.tovary
+  module:
+    - views
+  theme:
+    - vesta_theme
+id: vesta_theme_raskrytayaformatovarypage_1
+theme: vesta_theme
+region: catalog
+weight: 0
+provider: null
+plugin: 'views_exposed_filter_block:tovary-page_1'
+settings:
+  id: 'views_exposed_filter_block:tovary-page_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+visibility: {  }

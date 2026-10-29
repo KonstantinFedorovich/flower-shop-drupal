@@ -5,11 +5,12 @@ dependencies:
   config:
     - core.entity_view_mode.node.full
     - field.field.node.photogallery.body
-    - field.field.node.photogallery.field_gallery
+    - field.field.node.photogallery.field_galereya
     - field.field.node.photogallery.field_metatags
     - node.type.photogallery
   module:
     - ds
+    - svg_image
     - text
     - user
 third_party_settings:
@@ -31,7 +32,7 @@ third_party_settings:
         link_custom: ''
     regions:
       ds_content:
-        - links
+        - field_galereya
         - body
 id: node.photogallery.full
 targetEntityType: node
@@ -45,13 +46,23 @@ content:
     third_party_settings: {  }
     weight: 1
     region: ds_content
-  links:
-    settings: {  }
+  field_galereya:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+      svg_attributes:
+        width: null
+        height: null
+      svg_render_as_image: true
     third_party_settings: {  }
     weight: 0
     region: ds_content
 hidden:
-  field_gallery: true
   field_metatags: true
   langcode: true
+  links: true
   search_api_excerpt: true

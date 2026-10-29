@@ -6,27 +6,31 @@ dependencies:
     - commerce_product.commerce_product_type.vesta_product
     - core.entity_view_mode.commerce_product.teaser
     - field.field.commerce_product.vesta_product.body
-    - field.field.commerce_product.vesta_product.field_harakteristiki
+    - field.field.commerce_product.vesta_product.field_akcii_na_glavnoy
     - field.field.commerce_product.vesta_product.field_image_product_view
+    - field.field.commerce_product.vesta_product.field_kategoriya
     - field.field.commerce_product.vesta_product.field_metatags
-    - field.field.commerce_product.vesta_product.field_princip_raboty
-    - field.field.commerce_product.vesta_product.field_select_catalog
+    - field.field.commerce_product.vesta_product.field_metki_tovara
+    - field.field.commerce_product.vesta_product.field_na_glavnuyu
+    - field.field.commerce_product.vesta_product.field_razmer_buketa
+    - field.field.commerce_product.vesta_product.field_rost_cvetka
+    - field.field.commerce_product.vesta_product.field_sostav_buketa
+    - image.style.product_teaser
   module:
+    - blazy
     - commerce_ajax_atc
     - commerce_product
+    - ds
     - field_group
-    - svg_image
-    - text
+    - metatag
 third_party_settings:
   field_group:
     group_div:
-      children:
-        - title
-        - variations
+      children: {  }
       label: div
       parent_name: ''
       region: hidden
-      weight: 8
+      weight: 15
       format_type: html_element
       format_settings:
         classes: content
@@ -39,41 +43,114 @@ third_party_settings:
         attributes: ''
         effect: none
         speed: fast
+  ds:
+    layout:
+      id: ds_1col
+      library: null
+      disable_css: false
+      entity_classes: all_classes
+      settings:
+        label: ''
+        classes:
+          layout_class: {  }
+        wrappers:
+          ds_content: div
+        outer_wrapper: div
+        attributes: ''
+        link_attribute: ''
+        link_custom: ''
+    regions:
+      ds_content:
+        - field_image_product_view
+        - field_metki_tovara
+        - variations
+        - title
+        - field_metatags
+        - 'dynamic_token_field:commerce_product-knopka_podrobnee_tovar'
+    fields:
+      'dynamic_token_field:commerce_product-knopka_podrobnee_tovar':
+        plugin_id: 'dynamic_token_field:commerce_product-knopka_podrobnee_tovar'
+        weight: 5
+        label: hidden
+        formatter: default
 id: commerce_product.vesta_product.teaser
 targetEntityType: commerce_product
 bundle: vesta_product
 mode: teaser
 content:
-  body:
-    type: text_default
+  field_image_product_view:
+    type: blazy
+    label: hidden
+    settings:
+      caption:
+        alt: '0'
+        title: '0'
+      link: ''
+      by_delta: -1
+      layout: ''
+      view_mode: ''
+      cache: 0
+      admin_uri: '/admin/commerce/config/product-types/vesta_product/edit/display/teaser?ajax_form=1&_wrapper_format=drupal_ajax&_wrapper_format=drupal_ajax'
+      use_lb: false
+      background: false
+      box_caption: ''
+      box_caption_custom: ''
+      box_media_style: ''
+      loading: ''
+      preload: false
+      responsive_image_style: ''
+      use_theme_field: false
+      box_style: ''
+      image_style: product_teaser
+      media_switch: content
+      ratio: ''
+      thumbnail_style: ''
+      grid: ''
+      grid_medium: ''
+      grid_small: ''
+      style: ''
+    third_party_settings:
+      ds:
+        ds_limit: '2'
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+    weight: 0
+    region: ds_content
+  field_metatags:
+    type: metatag_empty_formatter
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 1
-    region: content
-  field_image_product_view:
-    type: image
+    weight: 4
+    region: ds_content
+  field_metki_tovara:
+    type: entity_reference_label
     label: hidden
     settings:
-      image_link: content
-      image_style: ''
-      image_loading:
-        attribute: lazy
-      svg_attributes:
-        width: null
-        height: null
-      svg_render_as_image: true
-    third_party_settings: {  }
-    weight: 0
-    region: content
+      link: false
+    third_party_settings:
+      ds:
+        ds_limit: ''
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+    weight: 1
+    region: ds_content
   title:
     type: string
     label: hidden
     settings:
       link_to_entity: true
     third_party_settings: {  }
-    weight: 2
-    region: content
+    weight: 3
+    region: ds_content
   variations:
     type: commerce_add_to_cart
     label: hidden
@@ -82,14 +159,17 @@ content:
     third_party_settings:
       commerce_ajax_atc:
         enable_ajax: true
-    weight: 4
-    region: content
+    weight: 2
+    region: ds_content
 hidden:
+  body: true
   created: true
-  field_harakteristiki: true
-  field_metatags: true
-  field_princip_raboty: true
-  field_select_catalog: true
+  field_akcii_na_glavnoy: true
+  field_kategoriya: true
+  field_na_glavnuyu: true
+  field_razmer_buketa: true
+  field_rost_cvetka: true
+  field_sostav_buketa: true
   langcode: true
   search_api_excerpt: true
   stores: true

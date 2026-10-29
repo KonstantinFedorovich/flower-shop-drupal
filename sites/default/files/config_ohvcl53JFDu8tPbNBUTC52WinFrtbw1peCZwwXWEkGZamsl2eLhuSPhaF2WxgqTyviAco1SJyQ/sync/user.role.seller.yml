@@ -1,0 +1,33 @@
+uuid: 274fb182-ea3a-4e2a-bb38-1cf66c30e773
+langcode: ru
+status: true
+dependencies:
+  module:
+    - commerce
+    - commerce_order
+    - commerce_product
+    - commerce_shipping
+    - profile
+    - system
+    - toolbar
+id: seller
+label: Продавец
+weight: 6
+is_admin: null
+permissions:
+  - 'access administration pages'
+  - 'access commerce administration pages'
+  - 'access commerce_order overview'
+  - 'access toolbar'
+  - 'access user profiles'
+  - 'add commerce_log commerce_order admin comment'
+  - 'manage default commerce_order_item'
+  - 'manage default commerce_shipment'
+  - 'update default commerce_order'
+  - 'view any customer profile'
+  - 'view any profile'
+  - 'view commerce_order'
+  - 'view commerce_product'
+  - 'view default commerce_order'
+  - 'view the administration theme'
+  - 'view user email addresses'

@@ -1,0 +1,21 @@
+uuid: 5fb26b46-7873-4bd1-805f-e312921208ec
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_metatags
+    - node.type.services
+  module:
+    - metatag
+id: node.services.field_metatags
+field_name: field_metatags
+entity_type: node
+bundle: services
+label: Мета-теги
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

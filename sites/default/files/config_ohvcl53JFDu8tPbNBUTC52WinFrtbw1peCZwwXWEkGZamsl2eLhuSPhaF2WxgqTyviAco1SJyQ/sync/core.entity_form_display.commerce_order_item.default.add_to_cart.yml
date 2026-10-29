@@ -6,7 +6,6 @@ dependencies:
     - commerce_order.commerce_order_item_type.default
     - core.entity_form_mode.commerce_order_item.add_to_cart
   module:
-    - commerce_order
     - commerce_product
   enforced:
     module:
@@ -23,15 +22,15 @@ content:
     type: commerce_product_variation_attributes
     weight: 0
     region: content
-    settings: {  }
+    settings:
+      hide_single: false
     third_party_settings: {  }
   quantity:
-    type: commerce_quantity
+    type: number
     weight: 1
     region: content
     settings:
       placeholder: ''
-      step: '1'
     third_party_settings: {  }
 hidden:
   adjustments: true

@@ -28,8 +28,8 @@ display:
       pager:
         type: full
         options:
-          items_per_page: 36
           pagination_heading_level: h4
+          items_per_page: 36
       exposed_form:
         type: basic
       access:
@@ -88,7 +88,18 @@ display:
     display_plugin: page
     position: 1
     display_options:
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        simple_sitemap_display_extender:
+          variants:
+            default:
+              index: true
+              priority: '0.5'
+              changefreq: daily
+              arguments: {  }
+              max_links: 100
       path: product/brand
     cache_metadata:
       max-age: -1

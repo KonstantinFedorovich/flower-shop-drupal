@@ -1,10 +1,25 @@
-phone_number: '+79123456789'
-mail: testmail@mail.ru
+phone_number: '8 (991) 643 70 87'
+mail: i.2710@mail.ru
 additional_info: ''
 table:
   -
-    variable_name: teststring
-    variable_value: test
+    variable_name: get_adres
+    variable_value: 'г. Балашиха, мик-он Саввино, улица Спасский бульвар д. 1'
+  -
+    variable_name: get_adres_2
+    variable_value: 'г. Балашиха, мик-он Саввино, улица Безымянная д. 14'
+  -
+    variable_name: 'get_phone_2 '
+    variable_value: '8(985)421 38 35'
+  -
+    variable_name: get_phone_3
+    variable_value: '8(965)388 42 37'
+  -
+    variable_name: get_adres_contacts1
+    variable_value: 'М.О. город Балашиха, микрорайон Саввино, улица Спасский бульвар дом 1'
+  -
+    variable_name: get_adres_contacts2
+    variable_value: 'М.О. город Балашиха, микрорайон Саввино, улица Безымянная дом 14'
 viber: ''
 whatsapp: ' https://wa.me/'
 vk: 'https://vk.com/'

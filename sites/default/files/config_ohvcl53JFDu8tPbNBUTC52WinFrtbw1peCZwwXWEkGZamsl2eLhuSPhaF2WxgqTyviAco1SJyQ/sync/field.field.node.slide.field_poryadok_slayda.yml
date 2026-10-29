@@ -1,0 +1,23 @@
+uuid: 93747952-545a-4e45-9dfe-2658381e0ee0
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_poryadok_slayda
+    - node.type.slide
+id: node.slide.field_poryadok_slayda
+field_name: field_poryadok_slayda
+entity_type: node
+bundle: slide
+label: 'Порядок слайда'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

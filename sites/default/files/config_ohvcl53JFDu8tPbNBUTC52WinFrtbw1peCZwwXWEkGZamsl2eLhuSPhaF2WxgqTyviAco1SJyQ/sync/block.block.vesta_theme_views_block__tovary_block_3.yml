@@ -1,0 +1,24 @@
+uuid: 609a36c5-ad4e-49b7-b0d6-6c3542f06872
+langcode: ru
+status: true
+dependencies:
+  config:
+    - views.view.tovary
+  module:
+    - views
+  theme:
+    - vesta_theme
+id: vesta_theme_views_block__tovary_block_3
+theme: vesta_theme
+region: sale
+weight: 0
+provider: null
+plugin: 'views_block:tovary-block_3'
+settings:
+  id: 'views_block:tovary-block_3'
+  label: Акции
+  label_display: visible
+  provider: views
+  views_label: Акции
+  items_per_page: none
+visibility: {  }

@@ -1,0 +1,15 @@
+uuid: d590b350-244a-4c6a-9c4e-0da9735608ab
+langcode: ru
+status: true
+dependencies: {  }
+name: about
+label: about
+effects:
+  b8cbd400-3303-4167-a927-fa4adb629355:
+    uuid: b8cbd400-3303-4167-a927-fa4adb629355
+    id: image_scale
+    weight: 1
+    data:
+      width: 663
+      height: null
+      upscale: false

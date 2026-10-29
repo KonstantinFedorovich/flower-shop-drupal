@@ -8,4 +8,4 @@ traits:
   - purchasable_entity_shippable
 locked: false
 orderItemType: default
-generateTitle: false
+generateTitle: true

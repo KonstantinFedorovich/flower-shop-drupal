@@ -280,14 +280,25 @@ display:
     display_plugin: page
     position: 1
     display_options:
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        simple_sitemap_display_extender:
+          variants:
+            default:
+              index: true
+              priority: '0.5'
+              changefreq: daily
+              arguments: {  }
+              max_links: 100
       path: news
       menu:
         type: normal
         title: Новости
         description: ''
-        weight: 0
-        enabled: true
+        weight: -42
+        enabled: false
         expanded: true
         menu_name: main
         parent: ''

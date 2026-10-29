@@ -12,4 +12,4 @@ userinfo_mappings:
 role_mappings:
   administrator:
     - admin
-autostart_login: true
+autostart_login: false

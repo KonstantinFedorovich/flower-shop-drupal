@@ -1,0 +1,25 @@
+uuid: c9dbcf25-62e2-43b0-9ad2-9bda751e7684
+langcode: ru
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:5955227a-d4f4-40a7-ac9b-a712d5c794b3'
+  module:
+    - block_content
+  theme:
+    - vesta_theme
+id: vesta_theme_tekstobratnoysvyazi
+theme: vesta_theme
+region: feedback
+weight: -11
+provider: null
+plugin: 'block_content:5955227a-d4f4-40a7-ac9b-a712d5c794b3'
+settings:
+  id: 'block_content:5955227a-d4f4-40a7-ac9b-a712d5c794b3'
+  label: 'текст обратной связи'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

@@ -9,7 +9,7 @@ dependencies:
 id: vesta_theme_vestaprivacyaccessblock
 theme: vesta_theme
 region: content
-weight: 0
+weight: 2
 provider: null
 plugin: vesta_privacy_access_block
 settings:

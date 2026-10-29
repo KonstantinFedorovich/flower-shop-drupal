@@ -1,0 +1,11 @@
+uuid: 74defe51-c402-4195-ba01-3bef8463e977
+langcode: ru
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.kategorii_tovarov
+id: taxonomy_term.kategorii_tovarov
+target_entity_type_id: taxonomy_term
+target_bundle: kategorii_tovarov
+default_langcode: site_default
+language_alterable: false

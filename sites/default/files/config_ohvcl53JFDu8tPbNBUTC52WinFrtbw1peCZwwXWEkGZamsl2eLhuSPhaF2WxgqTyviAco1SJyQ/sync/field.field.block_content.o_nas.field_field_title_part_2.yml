@@ -1,0 +1,19 @@
+uuid: 94cf8308-3d11-4710-af52-478021224a1f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.o_nas
+    - field.storage.block_content.field_field_title_part_2
+id: block_content.o_nas.field_field_title_part_2
+field_name: field_field_title_part_2
+entity_type: block_content
+bundle: o_nas
+label: 'Заголовок (Часть 2)'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

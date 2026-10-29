@@ -1,0 +1,29 @@
+uuid: c003367a-dcaa-44d7-91b8-63a06dc36b04
+langcode: ru
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.vesta_product
+    - field.storage.commerce_product.field_razmer_buketa
+    - taxonomy.vocabulary.razmer_buketa
+id: commerce_product.vesta_product.field_razmer_buketa
+field_name: field_razmer_buketa
+entity_type: commerce_product
+bundle: vesta_product
+label: 'Размер букета'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      razmer_buketa: razmer_buketa
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

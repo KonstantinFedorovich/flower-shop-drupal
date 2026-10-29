@@ -1,0 +1,21 @@
+uuid: 0f95f259-6ddb-4465-ab3b-1dbe8f2ec164
+langcode: ru
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.vesta_product
+    - field.storage.commerce_product.field_na_glavnuyu
+id: commerce_product.vesta_product.field_na_glavnuyu
+field_name: field_na_glavnuyu
+entity_type: commerce_product
+bundle: vesta_product
+label: 'На главную'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

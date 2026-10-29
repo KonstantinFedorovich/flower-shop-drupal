@@ -1,0 +1,20 @@
+uuid: b3aa36c6-5865-4d50-a313-fe8c5623e1ec
+langcode: ru
+status: true
+dependencies:
+  module:
+    - commerce_product
+    - taxonomy
+id: commerce_product.field_razmer_buketa
+field_name: field_razmer_buketa
+entity_type: commerce_product
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

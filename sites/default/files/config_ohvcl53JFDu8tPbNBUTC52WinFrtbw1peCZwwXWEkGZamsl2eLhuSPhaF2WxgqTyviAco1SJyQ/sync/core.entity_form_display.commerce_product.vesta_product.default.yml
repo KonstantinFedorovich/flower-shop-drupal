@@ -5,11 +5,15 @@ dependencies:
   config:
     - commerce_product.commerce_product_type.vesta_product
     - field.field.commerce_product.vesta_product.body
-    - field.field.commerce_product.vesta_product.field_harakteristiki
+    - field.field.commerce_product.vesta_product.field_akcii_na_glavnoy
     - field.field.commerce_product.vesta_product.field_image_product_view
+    - field.field.commerce_product.vesta_product.field_kategoriya
     - field.field.commerce_product.vesta_product.field_metatags
-    - field.field.commerce_product.vesta_product.field_princip_raboty
-    - field.field.commerce_product.vesta_product.field_select_catalog
+    - field.field.commerce_product.vesta_product.field_metki_tovara
+    - field.field.commerce_product.vesta_product.field_na_glavnuyu
+    - field.field.commerce_product.vesta_product.field_razmer_buketa
+    - field.field.commerce_product.vesta_product.field_rost_cvetka
+    - field.field.commerce_product.vesta_product.field_sostav_buketa
     - image.style.thumbnail
   module:
     - commerce
@@ -32,70 +36,96 @@ content:
       placeholder: ''
       show_summary: false
     third_party_settings: {  }
-  field_harakteristiki:
-    type: text_textarea
-    weight: 6
+  field_akcii_na_glavnoy:
+    type: boolean_checkbox
+    weight: 3
     region: content
     settings:
-      rows: 5
-      placeholder: ''
+      display_label: true
     third_party_settings: {  }
   field_image_product_view:
     type: image_image
-    weight: 2
+    weight: 8
     region: content
     settings:
       progress_indicator: throbber
       preview_image_style: thumbnail
     third_party_settings: {  }
+  field_kategoriya:
+    type: options_buttons
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_metatags:
     type: metatag_firehose
-    weight: 8
+    weight: 11
     region: content
     settings:
       sidebar: true
       use_details: true
     third_party_settings: {  }
-  field_princip_raboty:
-    type: text_textarea
-    weight: 7
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
-    third_party_settings: {  }
-  field_select_catalog:
-    type: options_select
-    weight: 3
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  path:
-    type: path
+  field_metki_tovara:
+    type: options_buttons
     weight: 5
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_na_glavnuyu:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_razmer_buketa:
+    type: options_select
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_rost_cvetka:
+    type: options_select
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_sostav_buketa:
+    type: text_textarea_with_summary
+    weight: 15
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   simple_sitemap:
-    weight: 9
+    weight: 12
     region: content
     settings: {  }
     third_party_settings: {  }
   simple_sitemap_index_now:
-    weight: 10
+    weight: 13
     region: content
     settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 11
+    weight: 14
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
   stores:
     type: commerce_entity_select
-    weight: 4
+    weight: 9
     region: content
     settings:
       hide_single_entity: true

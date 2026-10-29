@@ -1,0 +1,8 @@
+uuid: 1bcadac1-4a92-49f3-a6dc-02fa4520bd12
+langcode: ru
+status: true
+dependencies: {  }
+id: o_nas
+label: 'О нас'
+revision: false
+description: null

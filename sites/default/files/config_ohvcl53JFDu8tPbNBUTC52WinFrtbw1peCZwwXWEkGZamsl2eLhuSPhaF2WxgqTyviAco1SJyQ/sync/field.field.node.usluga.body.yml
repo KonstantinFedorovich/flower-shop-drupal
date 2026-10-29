@@ -1,0 +1,24 @@
+uuid: fab8723b-1a02-4a73-9a4c-f3102054b47b
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.usluga
+  module:
+    - text
+id: node.usluga.body
+field_name: body
+entity_type: node
+bundle: usluga
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

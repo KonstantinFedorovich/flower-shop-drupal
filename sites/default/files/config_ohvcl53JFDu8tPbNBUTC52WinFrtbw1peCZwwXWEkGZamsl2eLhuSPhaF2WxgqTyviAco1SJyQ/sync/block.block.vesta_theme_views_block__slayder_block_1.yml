@@ -1,11 +1,10 @@
-uuid: 4d1983f0-c28f-442e-9f9d-329f34774ec5
+uuid: 6e2f9382-d6a1-44df-92fd-b9bd978e2d90
 langcode: ru
 status: true
 dependencies:
   config:
     - views.view.slayder
   module:
-    - system
     - views
   theme:
     - vesta_theme
@@ -22,8 +21,4 @@ settings:
   provider: views
   views_label: ''
   items_per_page: none
-visibility:
-  request_path:
-    id: request_path
-    negate: false
-    pages: '<front>'
+visibility: {  }

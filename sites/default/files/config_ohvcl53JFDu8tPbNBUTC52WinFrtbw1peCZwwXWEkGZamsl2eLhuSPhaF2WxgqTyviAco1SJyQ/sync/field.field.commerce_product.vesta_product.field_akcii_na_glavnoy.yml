@@ -1,0 +1,21 @@
+uuid: b8455b28-09c8-43c0-b853-f625fc5e8768
+langcode: ru
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.vesta_product
+    - field.storage.commerce_product.field_akcii_na_glavnoy
+id: commerce_product.vesta_product.field_akcii_na_glavnoy
+field_name: field_akcii_na_glavnoy
+entity_type: commerce_product
+bundle: vesta_product
+label: 'Акции на главной'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

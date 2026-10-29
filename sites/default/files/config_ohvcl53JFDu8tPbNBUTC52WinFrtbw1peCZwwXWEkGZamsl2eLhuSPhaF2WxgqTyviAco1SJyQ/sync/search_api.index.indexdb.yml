@@ -4,7 +4,9 @@ status: true
 dependencies:
   config:
     - field.storage.commerce_product.body
-    - field.storage.commerce_product.field_select_catalog
+    - field.storage.commerce_product.field_akcii_na_glavnoy
+    - field.storage.commerce_product.field_kategoriya
+    - field.storage.commerce_product.field_na_glavnuyu
     - search_api.server.serversb
   module:
     - commerce_product
@@ -22,14 +24,30 @@ field_settings:
     dependencies:
       config:
         - field.storage.commerce_product.body
-  field_select_catalog:
-    label: 'Раздел каталога'
+  field_akcii_na_glavnoy:
+    label: 'Акции на главной'
     datasource_id: 'entity:commerce_product'
-    property_path: field_select_catalog
+    property_path: field_akcii_na_glavnoy
+    type: boolean
+    dependencies:
+      config:
+        - field.storage.commerce_product.field_akcii_na_glavnoy
+  field_kategoriya:
+    label: Категория
+    datasource_id: 'entity:commerce_product'
+    property_path: field_kategoriya
     type: integer
     dependencies:
       config:
-        - field.storage.commerce_product.field_select_catalog
+        - field.storage.commerce_product.field_kategoriya
+  field_na_glavnuyu:
+    label: 'На главную'
+    datasource_id: 'entity:commerce_product'
+    property_path: field_na_glavnuyu
+    type: boolean
+    dependencies:
+      config:
+        - field.storage.commerce_product.field_na_glavnuyu
   nid:
     label: ID
     datasource_id: 'entity:node'
@@ -120,6 +138,7 @@ tracker_settings:
     indexing_order: fifo
 options:
   cron_limit: 50
+  delete_on_fail: true
   index_directly: true
   track_changes_in_references: true
 server: serversb

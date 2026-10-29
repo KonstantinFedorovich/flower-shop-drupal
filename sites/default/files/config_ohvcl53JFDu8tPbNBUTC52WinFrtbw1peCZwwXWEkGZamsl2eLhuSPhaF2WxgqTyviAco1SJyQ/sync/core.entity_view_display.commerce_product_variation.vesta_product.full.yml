@@ -5,10 +5,6 @@ dependencies:
   config:
     - commerce_product.commerce_product_variation_type.vesta_product
     - core.entity_view_mode.commerce_product_variation.full
-    - field.field.commerce_product_variation.vesta_product.attribute_color
-    - field.field.commerce_product_variation.vesta_product.attribute_size
-    - field.field.commerce_product_variation.vesta_product.field_description
-    - field.field.commerce_product_variation.vesta_product.field_variation_image
     - field.field.commerce_product_variation.vesta_product.weight
   module:
     - blazy
@@ -16,8 +12,6 @@ dependencies:
     - commerce_variation_cart_form
     - ds
     - field_group
-    - photoswipe
-    - text
 third_party_settings:
   ds:
     layout:
@@ -26,6 +20,7 @@ third_party_settings:
       disable_css: false
       entity_classes: all_classes
       settings:
+        label: ''
         classes:
           layout_class: {  }
         wrappers:
@@ -34,26 +29,19 @@ third_party_settings:
         attributes: ''
         link_attribute: ''
         link_custom: ''
-        label: ''
     regions:
       ds_content:
         - list_price
         - group_vatiation
-        - field_variation_image
         - title
         - product_id
         - group_titles
         - sku
         - price
-        - field_description
-        - attribute_color
         - group_attributes
-        - attribute_size
   field_group:
     group_attributes:
-      children:
-        - attribute_color
-        - attribute_size
+      children: {  }
       label: Аттрибуты
       parent_name: group_vatiation
       region: ds_content
@@ -94,7 +82,6 @@ third_party_settings:
       children:
         - group_titles
         - price
-        - field_description
         - group_attributes
       label: Вариация
       parent_name: ''
@@ -119,43 +106,6 @@ targetEntityType: commerce_product_variation
 bundle: vesta_product
 mode: full
 content:
-  attribute_color:
-    type: entity_reference_entity_view
-    label: above
-    settings:
-      view_mode: default
-      link: false
-    third_party_settings: {  }
-    weight: 6
-    region: ds_content
-  attribute_size:
-    type: entity_reference_entity_view
-    label: above
-    settings:
-      view_mode: default
-      link: false
-    third_party_settings: {  }
-    weight: 7
-    region: ds_content
-  field_description:
-    type: text_default
-    label: above
-    settings: {  }
-    third_party_settings: {  }
-    weight: 6
-    region: ds_content
-  field_variation_image:
-    type: photoswipe_responsive_field_formatter
-    label: above
-    settings:
-      photoswipe_thumbnail_style_first: ''
-      photoswipe_thumbnail_style: ''
-      photoswipe_image_style: ''
-      photoswipe_reference_image_field: ''
-      photoswipe_view_mode: ''
-    third_party_settings: {  }
-    weight: 2
-    region: ds_content
   list_price:
     type: commerce_price_default
     label: hidden
@@ -183,12 +133,10 @@ content:
     weight: 3
     region: ds_content
   sku:
-    type: blazy_title
-    label: hidden
+    type: string
+    label: inline
     settings:
-      delimiter: '|'
-      tag: small
-      break: false
+      link_to_entity: false
     third_party_settings: {  }
     weight: 4
     region: ds_content
@@ -199,6 +147,7 @@ content:
       delimiter: '|'
       tag: small
       break: false
+      link_to_entity: false
     third_party_settings: {  }
     weight: 3
     region: ds_content

@@ -4,12 +4,14 @@ status: true
 dependencies:
   config:
     - field.field.node.photogallery.body
-    - field.field.node.photogallery.field_gallery
+    - field.field.node.photogallery.field_galereya
     - field.field.node.photogallery.field_metatags
     - node.type.photogallery
   module:
     - ds
+    - field_group
     - metatag
+    - photoswipe
     - text
     - user
 third_party_settings:
@@ -20,7 +22,9 @@ third_party_settings:
       disable_css: false
       entity_classes: all_classes
       settings:
-        classes: {  }
+        label: ''
+        classes:
+          layout_class: {  }
         wrappers:
           ds_content: div
         outer_wrapper: div
@@ -29,10 +33,36 @@ third_party_settings:
         link_custom: ''
     regions:
       ds_content:
-        - langcode
-        - links
+        - node_title
+        - field_galereya
+        - field_metatags
         - body
-        - field_gallery
+    fields:
+      node_title:
+        plugin_id: node_title
+        weight: 0
+        label: hidden
+        formatter: default
+  field_group:
+    group_up:
+      children: {  }
+      label: up
+      parent_name: ''
+      region: hidden
+      weight: 15
+      format_type: html_element
+      format_settings:
+        classes: group-up
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
 id: node.photogallery.default
 targetEntityType: node
 bundle: photogallery
@@ -43,29 +73,38 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 101
-    region: content
-  field_gallery:
-    type: entity_reference_entity_view
+    weight: 3
+    region: ds_content
+  field_galereya:
+    type: photoswipe_field_formatter
     label: above
     settings:
-      view_mode: default
-      link: false
-    third_party_settings: {  }
-    weight: 102
-    region: content
+      photoswipe_thumbnail_style_first: ''
+      photoswipe_thumbnail_style: ''
+      photoswipe_image_style: ''
+      photoswipe_reference_image_field: ''
+      photoswipe_view_mode: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      ds:
+        ds_limit: ''
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+    weight: 1
+    region: ds_content
   field_metatags:
     type: metatag_empty_formatter
     label: above
     settings: {  }
     third_party_settings: {  }
-    weight: 1
-    region: content
-  links:
-    settings: {  }
-    third_party_settings: {  }
-    weight: 100
-    region: content
+    weight: 2
+    region: ds_content
 hidden:
   langcode: true
+  links: true
   search_api_excerpt: true

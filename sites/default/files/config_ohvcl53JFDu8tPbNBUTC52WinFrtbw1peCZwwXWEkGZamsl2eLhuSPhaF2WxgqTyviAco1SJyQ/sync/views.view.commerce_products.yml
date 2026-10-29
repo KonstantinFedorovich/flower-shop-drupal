@@ -1,6 +1,6 @@
 uuid: 8b60ee19-a379-41ac-88b9-0570f8602b34
 langcode: ru
-status: true
+status: false
 dependencies:
   module:
     - commerce

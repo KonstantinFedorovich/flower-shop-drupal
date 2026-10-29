@@ -6,4 +6,4 @@ currencyCode: RUB
 name: 'российский рубль'
 numericCode: '643'
 symbol: руб.
-fractionDigits: 2
+fractionDigits: 0

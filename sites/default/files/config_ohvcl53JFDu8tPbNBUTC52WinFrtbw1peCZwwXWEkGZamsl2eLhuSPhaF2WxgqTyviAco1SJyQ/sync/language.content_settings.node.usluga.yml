@@ -1,0 +1,11 @@
+uuid: 7c986fb0-b437-4afd-b5fc-d5d1ece80e7a
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.usluga
+id: node.usluga
+target_entity_type_id: node
+target_bundle: usluga
+default_langcode: site_default
+language_alterable: false

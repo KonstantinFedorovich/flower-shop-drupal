@@ -1,0 +1,25 @@
+uuid: e81e7aa5-8ff9-4931-abc1-4616d59b2f24
+langcode: ru
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:0f67101f-aaa7-44c9-8372-8000f799309f'
+  module:
+    - block_content
+  theme:
+    - vesta_theme
+id: vesta_theme_primersetki
+theme: vesta_theme
+region: content
+weight: -7
+provider: null
+plugin: 'block_content:0f67101f-aaa7-44c9-8372-8000f799309f'
+settings:
+  id: 'block_content:0f67101f-aaa7-44c9-8372-8000f799309f'
+  label: 'Пример сетки'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

@@ -7,8 +7,21 @@ dependencies:
     - field.field.node.front.field_metatags
     - node.type.front
   module:
+    - ds
     - metatag
     - user
+third_party_settings:
+  ds:
+    layout:
+      id: layout_onecol
+      library: layout_discovery/onecol
+      disable_css: false
+      entity_classes: all_classes
+      settings:
+        label: ''
+    regions:
+      content:
+        - field_metatags
 id: node.front.default
 targetEntityType: node
 bundle: front

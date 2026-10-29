@@ -1,0 +1,22 @@
+uuid: 4ae91630-1b31-4ec3-a3b9-7ddc316ea6d7
+langcode: ru
+status: true
+dependencies:
+  config:
+    - node.type.usluga
+id: node.usluga.promote
+field_name: promote
+entity_type: node
+bundle: usluga
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

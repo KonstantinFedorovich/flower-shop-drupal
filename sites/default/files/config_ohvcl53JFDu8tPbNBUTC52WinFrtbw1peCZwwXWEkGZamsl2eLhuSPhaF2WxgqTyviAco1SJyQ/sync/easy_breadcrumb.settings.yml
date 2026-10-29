@@ -5,7 +5,7 @@ applies_admin_routes: true
 include_invalid_paths: false
 excluded_paths: ''
 replaced_titles: ''
-custom_paths: "regex!/new/ :: Новости | /news/ :: <title>\r\nregex!/gallery/photo/ :: Галерея | /photogallery/ :: <title>\r\nregex!/node/\\d :: <title>\r\nregex!/checkout/:: Корзина | /cart/ :: <title>"
+custom_paths: 'regex!/checkout/:: Корзина | /cart/ :: <title>'
 include_home_segment: true
 alternative_title_field: field_breadcrumb_title
 home_segment_title: Главная

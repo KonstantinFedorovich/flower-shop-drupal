@@ -12,7 +12,7 @@ dependencies:
 id: vesta_theme_views_block__catalog_block
 theme: vesta_theme
 region: content
-weight: -3
+weight: -1
 provider: null
 plugin: 'views_block:catalog-block'
 settings:

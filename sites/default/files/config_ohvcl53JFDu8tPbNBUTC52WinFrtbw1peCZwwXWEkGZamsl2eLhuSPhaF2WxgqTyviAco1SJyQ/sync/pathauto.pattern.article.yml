@@ -2,17 +2,18 @@ uuid: 245535eb-843f-4aeb-a483-3133078e8de9
 langcode: ru
 status: true
 dependencies:
+  config:
+    - node.type.article
   module:
     - node
 id: article
 label: Статья
 type: 'canonical_entities:node'
-pattern: 'article/[node:title]'
+pattern: '/articles/[node:title]'
 selection_criteria:
-  9078abcc-b8e9-4a47-9b22-341f13d42f48:
+  0edacf55-bcb5-4e2b-a00b-4ad041845f90:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 9078abcc-b8e9-4a47-9b22-341f13d42f48
     context_mapping:
       node: node
     bundles:

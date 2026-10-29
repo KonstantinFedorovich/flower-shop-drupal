@@ -1,0 +1,18 @@
+uuid: 75406986-63e6-46da-a5d1-78c36592cec6
+langcode: ru
+status: true
+dependencies:
+  module:
+    - commerce_product
+id: commerce_product.field_na_glavnuyu
+field_name: field_na_glavnuyu
+entity_type: commerce_product
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

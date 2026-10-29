@@ -1,0 +1,23 @@
+uuid: 1666cabd-c26e-4e03-838b-a7415bbd092d
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.o_nas
+    - field.storage.block_content.field_ssylka
+  module:
+    - link
+id: block_content.o_nas.field_ssylka
+field_name: field_ssylka
+entity_type: block_content
+bundle: o_nas
+label: Ссылка
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

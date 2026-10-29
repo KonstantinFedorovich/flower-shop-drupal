@@ -1,0 +1,23 @@
+uuid: 1d4074d1-fbea-430d-9e3a-fc8f5682cdbe
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_service_price
+    - node.type.services
+id: node.services.field_service_price
+field_name: field_service_price
+entity_type: node
+bundle: services
+label: Цена
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

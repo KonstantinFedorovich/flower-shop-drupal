@@ -1,0 +1,25 @@
+uuid: 86c43f68-28f0-44a9-8e39-74e495436fcf
+langcode: ru
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:0e79d089-c4bf-4a54-b636-e9d1de0defc8'
+  module:
+    - block_content
+  theme:
+    - vesta_theme
+id: vesta_theme_zagolovokobratnoysvyazi
+theme: vesta_theme
+region: feedback
+weight: -13
+provider: null
+plugin: 'block_content:0e79d089-c4bf-4a54-b636-e9d1de0defc8'
+settings:
+  id: 'block_content:0e79d089-c4bf-4a54-b636-e9d1de0defc8'
+  label: 'Заголовок обратной связи'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

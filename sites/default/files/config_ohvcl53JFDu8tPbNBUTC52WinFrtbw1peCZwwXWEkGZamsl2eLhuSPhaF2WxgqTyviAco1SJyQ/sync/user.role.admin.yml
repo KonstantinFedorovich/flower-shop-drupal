@@ -39,6 +39,7 @@ dependencies:
     - consumers
     - contact
     - contextual
+    - domain_verification_upload
     - entity_reference_revisions
     - externalauth
     - file
@@ -290,6 +291,7 @@ permissions:
   - 'update own customer profile'
   - 'update own online commerce_store'
   - 'update own vesta_product commerce_product'
+  - 'upload domain verification files'
   - 'use admin toolbar search'
   - 'view about revisions'
   - 'view all media revisions'

@@ -9,7 +9,7 @@ dependencies:
 id: vesta_theme_strokanavigacii
 theme: vesta_theme
 region: content
-weight: -7
+weight: -5
 provider: null
 plugin: system_breadcrumb_block
 settings:

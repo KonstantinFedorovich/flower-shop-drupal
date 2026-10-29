@@ -7,13 +7,13 @@ dependencies:
 _core:
   default_config_hash: s2r0cDIeBQnHE0ZSrwQjLePDN47Xaa6NAGi_WK1bQ74
 name: product_teaser
-label: 'Product Teaser [286x280]'
+label: 'Product Teaser'
 effects:
   43936e24-964f-4004-8a54-e1c788602981:
     uuid: 43936e24-964f-4004-8a54-e1c788602981
     id: focal_point_scale_and_crop
     weight: 2
     data:
-      width: 286
-      height: 280
+      width: 317
+      height: 416
       crop_type: focal_point

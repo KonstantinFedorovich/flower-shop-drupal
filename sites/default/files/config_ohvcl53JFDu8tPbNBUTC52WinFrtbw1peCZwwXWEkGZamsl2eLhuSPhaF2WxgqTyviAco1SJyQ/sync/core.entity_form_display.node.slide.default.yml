@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.slide.body
     - field.field.node.slide.field_image
     - field.field.node.slide.field_metatags
+    - field.field.node.slide.field_poryadok_slayda
     - field.field.node.slide.field_slide_link
     - field.field.node.slide.field_slide_title
     - image.style.thumbnail
@@ -52,6 +53,13 @@ content:
     settings:
       sidebar: true
       use_details: true
+    third_party_settings: {  }
+  field_poryadok_slayda:
+    type: number
+    weight: 132
+    region: content
+    settings:
+      placeholder: ''
     third_party_settings: {  }
   field_slide_link:
     type: link_default

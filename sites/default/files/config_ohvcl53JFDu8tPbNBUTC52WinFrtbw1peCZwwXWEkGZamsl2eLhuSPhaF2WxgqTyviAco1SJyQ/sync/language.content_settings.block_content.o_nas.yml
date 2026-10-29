@@ -1,0 +1,11 @@
+uuid: 1ffcdef6-1168-4919-b3d2-356712fb8806
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.o_nas
+id: block_content.o_nas
+target_entity_type_id: block_content
+target_bundle: o_nas
+default_langcode: site_default
+language_alterable: false

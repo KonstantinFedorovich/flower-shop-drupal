@@ -1,0 +1,46 @@
+uuid: e39f4176-cc89-482d-a07d-9cf800b41a82
+langcode: ru
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.full
+    - field.field.node.usluga.body
+    - field.field.node.usluga.field_image
+    - field.field.node.usluga.field_metatags
+    - field.field.node.usluga.field_stoimost
+    - image.style.catalog_teaser_big
+    - node.type.usluga
+  module:
+    - svg_image
+    - user
+id: node.usluga.full
+targetEntityType: node
+bundle: usluga
+mode: full
+content:
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: catalog_teaser_big
+      image_loading:
+        attribute: lazy
+      svg_attributes:
+        width: null
+        height: null
+      svg_render_as_image: true
+    third_party_settings: {  }
+    weight: 1
+    region: ds_content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  body: true
+  field_metatags: true
+  field_stoimost: true
+  langcode: true
+  search_api_excerpt: true

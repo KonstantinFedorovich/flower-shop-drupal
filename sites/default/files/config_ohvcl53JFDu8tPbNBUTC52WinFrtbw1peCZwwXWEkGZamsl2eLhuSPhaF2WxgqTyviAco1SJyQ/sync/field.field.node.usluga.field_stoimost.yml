@@ -1,0 +1,23 @@
+uuid: ef1d3aca-0669-450c-8e4a-53f67a679071
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_stoimost
+    - node.type.usluga
+  module:
+    - commerce_price
+id: node.usluga.field_stoimost
+field_name: field_stoimost
+entity_type: node
+bundle: usluga
+label: Стоимость
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  available_currencies: {  }
+  allow_negative: false
+field_type: commerce_price

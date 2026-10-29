@@ -21,7 +21,7 @@ display:
     display_plugin: default
     position: 0
     display_options:
-      title: 'Журнал изменений заказа'
+      title: 'Order activity'
       fields:
         created:
           id: created
@@ -33,7 +33,7 @@ display:
           entity_type: commerce_log
           entity_field: created
           plugin_id: field
-          label: Дата
+          label: Date
           exclude: false
           alter:
             alter_text: false
@@ -77,7 +77,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: medium
+            date_format: short
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -109,7 +109,7 @@ display:
           entity_type: null
           entity_field: null
           plugin_id: rendered_entity
-          label: Сообщение
+          label: Message
           exclude: false
           alter:
             alter_text: false
@@ -161,11 +161,11 @@ display:
           entity_type: commerce_log
           entity_field: uid
           plugin_id: field
-          label: Пользователь
+          label: User
           exclude: false
           alter:
-            alter_text: false
-            text: ''
+            alter_text: true
+            text: '<span class="commerce-text--muted">By: {{ uid }}</span> '
             make_link: false
             path: ''
             absolute: false
@@ -245,7 +245,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: true
-          content: 'Нет записей журнала.'
+          content: 'No log entries.'
           tokenize: false
       sorts:
         log_id:
@@ -261,7 +261,6 @@ display:
           order: DESC
           expose:
             label: ''
-            field_identifier: log_id
           exposed: false
       arguments:
         source_entity_id:
@@ -350,14 +349,14 @@ display:
           columns:
             created: created
             rendered_entity: rendered_entity
-            uid: uid
-          default: '-1'
+            uid: created
+          default: created
           info:
             created:
               sortable: true
               default_sort_order: desc
               align: ''
-              separator: ''
+              separator: '<br/>'
               empty_column: false
               responsive: ''
             rendered_entity:
@@ -377,7 +376,7 @@ display:
           override: true
           sticky: false
           summary: ''
-          empty_table: false
+          empty_table: true
           caption: ''
           description: ''
       row:
@@ -391,6 +390,7 @@ display:
           replica: false
           query_tags: {  }
       relationships: {  }
+      use_ajax: true
       header:
         commerce_log_admin_comment_form:
           id: commerce_log_admin_comment_form

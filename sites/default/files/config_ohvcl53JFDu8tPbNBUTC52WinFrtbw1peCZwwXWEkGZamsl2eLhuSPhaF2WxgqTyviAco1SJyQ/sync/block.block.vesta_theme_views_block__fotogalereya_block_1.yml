@@ -1,0 +1,24 @@
+uuid: 34f53b0f-7a27-4c72-b79d-9962a6856c34
+langcode: ru
+status: true
+dependencies:
+  config:
+    - views.view.fotogalereya
+  module:
+    - views
+  theme:
+    - vesta_theme
+id: vesta_theme_views_block__fotogalereya_block_1
+theme: vesta_theme
+region: gallery
+weight: 0
+provider: null
+plugin: 'views_block:fotogalereya-block_1'
+settings:
+  id: 'views_block:fotogalereya-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: none
+visibility: {  }

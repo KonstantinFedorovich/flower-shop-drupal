@@ -224,6 +224,8 @@ function set_body_classes(&$variables){
 }
 
 function vesta_core_preprocess_page(&$variables, $hook) {
+    vesta_core_restrict_seller_admin_routes();
+
     $variables['page_is_front'] = is_front_page();
     $variables['page_is_product'] = is_product_page();
     $variables['page_is_view'] = is_view_page();
@@ -306,5 +308,54 @@ function vesta_core_form_commerce_order_item_add_to_cart_form_alter(array &$form
             'query' => ['ajax_form' => 1],
         ]);
         $form['actions']['submit']['#ajax']['options']['query'] = ['ajax_form' => 1];
+    }
+}
+
+/**
+ * Implements hook_ENTITY_TYPE_presave() for user entities.
+ * Автоматически назначает роль 'customer' (Покупатель) новым пользователям при регистрации.
+ */
+function vesta_core_user_presave(\Drupal\user\UserInterface $user) {
+    if ($user->isNew() && !$user->hasRole('customer') && !$user->hasRole('seller') && !$user->hasRole('administrator') && !$user->hasRole('admin')) {
+        $user->addRole('customer');
+    }
+}
+
+/**
+ * Implements hook_user_login().
+ * Перенаправляет пользователя с ролью 'seller' (Продавец) сразу в раздел заказов Commerce.
+ */
+function vesta_core_user_login(\Drupal\Core\Session\AccountInterface $account) {
+    $roles = $account->getRoles();
+    if (in_array('seller', $roles) && !in_array('administrator', $roles) && !in_array('admin', $roles)) {
+        $orders_url = \Drupal\Core\Url::fromRoute('view.commerce_orders.page_1')->toString();
+        $response = new \Symfony\Component\HttpFoundation\RedirectResponse($orders_url);
+        $response->send();
+    }
+}
+
+/**
+ * Ограничивает доступ роли 'seller' (Продавец) к общим обзорным страницам админки,
+ * перенаправляя его в раздел заказов (/admin/commerce/orders).
+ */
+function vesta_core_restrict_seller_admin_routes() {
+    $current_user = \Drupal::currentUser();
+    $roles = $current_user->getRoles();
+
+    if (in_array('seller', $roles) && !in_array('administrator', $roles) && !in_array('admin', $roles)) {
+        $route_name = \Drupal::routeMatch()->getRouteName();
+        $restricted_routes = [
+            'system.admin',
+            'system.admin_config',
+            'system.admin_structure',
+            'system.admin_reports',
+            'commerce.admin_commerce',
+        ];
+        if (in_array($route_name, $restricted_routes)) {
+            $orders_url = \Drupal\Core\Url::fromRoute('view.commerce_orders.page_1')->toString();
+            $response = new \Symfony\Component\HttpFoundation\RedirectResponse($orders_url);
+            $response->send();
+            exit;
+        }
     }
 }

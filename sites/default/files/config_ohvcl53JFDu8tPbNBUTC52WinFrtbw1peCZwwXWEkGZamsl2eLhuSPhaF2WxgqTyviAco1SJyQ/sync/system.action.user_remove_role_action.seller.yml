@@ -1,0 +1,14 @@
+uuid: 802a8d70-304c-4128-9445-45e90ba85456
+langcode: ru
+status: true
+dependencies:
+  config:
+    - user.role.seller
+  module:
+    - user
+id: user_remove_role_action.seller
+label: 'Удалить роль Продавец из выбранных пользователей'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: seller

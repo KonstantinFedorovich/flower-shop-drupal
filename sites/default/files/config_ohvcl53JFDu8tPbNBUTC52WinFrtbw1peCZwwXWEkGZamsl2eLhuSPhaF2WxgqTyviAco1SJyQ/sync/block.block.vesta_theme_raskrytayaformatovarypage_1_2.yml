@@ -1,0 +1,23 @@
+uuid: b29c0aa1-007d-4bd6-a6f9-627936908b34
+langcode: ru
+status: true
+dependencies:
+  config:
+    - views.view.tovary
+  module:
+    - views
+  theme:
+    - vesta_theme
+id: vesta_theme_raskrytayaformatovarypage_1_2
+theme: vesta_theme
+region: filter
+weight: 0
+provider: null
+plugin: 'views_exposed_filter_block:tovary-page_1'
+settings:
+  id: 'views_exposed_filter_block:tovary-page_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: 'Быстрый подбор букета'
+visibility: {  }

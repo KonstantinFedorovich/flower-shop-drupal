@@ -1,0 +1,24 @@
+uuid: 013ea689-3739-4c5b-9061-0974c7e02a70
+langcode: ru
+status: true
+dependencies:
+  config:
+    - views.view.razdely_kataloga_tabs
+  module:
+    - views
+  theme:
+    - vesta_theme
+id: vesta_theme_views_block__razdely_kataloga_tabs_block_1
+theme: vesta_theme
+region: catalog
+weight: -9
+provider: null
+plugin: 'views_block:razdely_kataloga_tabs-block_1'
+settings:
+  id: 'views_block:razdely_kataloga_tabs-block_1'
+  label: Цветы
+  label_display: visible
+  provider: views
+  views_label: Цветы
+  items_per_page: none
+visibility: {  }

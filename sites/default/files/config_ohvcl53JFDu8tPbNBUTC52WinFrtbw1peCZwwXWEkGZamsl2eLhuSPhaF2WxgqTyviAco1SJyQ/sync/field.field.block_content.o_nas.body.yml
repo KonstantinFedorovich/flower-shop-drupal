@@ -1,0 +1,24 @@
+uuid: 3ce384ef-8628-42d9-9955-1d08019a6d5f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.o_nas
+    - field.storage.block_content.body
+  module:
+    - text
+id: block_content.o_nas.body
+field_name: body
+entity_type: block_content
+bundle: o_nas
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

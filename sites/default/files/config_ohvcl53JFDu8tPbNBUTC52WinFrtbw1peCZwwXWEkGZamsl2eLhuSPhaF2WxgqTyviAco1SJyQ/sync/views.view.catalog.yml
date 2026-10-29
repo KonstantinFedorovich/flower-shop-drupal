@@ -6,9 +6,11 @@ dependencies:
     - core.entity_view_mode.taxonomy_term.description
     - core.entity_view_mode.taxonomy_term.teaser
     - field.storage.taxonomy_term.field_catalog_image
+    - field.storage.taxonomy_term.field_izobrazhenie_kategorii
     - image.style.product_teaser
     - system.menu.main
     - taxonomy.vocabulary.catalog
+    - taxonomy.vocabulary.kategorii_tovarov
   module:
     - svg_image
     - taxonomy
@@ -154,18 +156,48 @@ display:
           id: vid
           table: taxonomy_term_field_data
           field: vid
+          relationship: none
+          group_type: group
+          admin_label: ''
           entity_type: taxonomy_term
           entity_field: vid
           plugin_id: bundle
+          operator: in
           value:
             catalog: catalog
+          group: 1
+          exposed: false
           expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
             operator_limit_selection: false
             operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
       style:
         type: default
         options:
-          row_class: ''
+          row_class: col-lg-3
           default_row_class: true
           uses_fields: false
       row:
@@ -374,7 +406,11 @@ display:
           entity_field: parent
           plugin_id: standard
           required: false
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        simple_sitemap_display_extender: {  }
     cache_metadata:
       max-age: -1
       contexts:
@@ -698,16 +734,18 @@ display:
     position: 1
     display_options:
       fields:
-        field_catalog_image:
-          id: field_catalog_image
-          table: taxonomy_term__field_catalog_image
-          field: field_catalog_image
+        tid:
+          id: tid
+          table: taxonomy_term_field_data
+          field: tid
           relationship: none
           group_type: group
           admin_label: ''
+          entity_type: taxonomy_term
+          entity_field: tid
           plugin_id: field
           label: ''
-          exclude: false
+          exclude: true
           alter:
             alter_text: false
             text: ''
@@ -747,14 +785,12 @@ display:
           hide_empty: false
           empty_zero: false
           hide_alter_empty: true
-          click_sort_column: target_id
-          type: image
+          click_sort_column: value
+          type: number_integer
           settings:
-            image_link: content
-            image_style: project_teaser
-            image_loading:
-              attribute: lazy
-          group_column: ''
+            thousand_separator: ''
+            prefix_suffix: true
+          group_column: value
           group_columns: {  }
           group_rows: true
           delta_limit: 0
@@ -778,18 +814,36 @@ display:
           exclude: false
           alter:
             alter_text: false
-            make_link: false
+            text: ''
+            make_link: true
+            path: '/catalog/all?field_kategoriya={{ tid }}'
             absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
             word_boundary: false
             ellipsis: false
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
             strip_tags: false
             trim: false
+            preserve_tags: ''
             html: false
           element_type: ''
           element_class: ''
           element_label_type: ''
           element_label_class: ''
-          element_label_colon: true
+          element_label_colon: false
           element_wrapper_type: ''
           element_wrapper_class: ''
           element_default_classes: true
@@ -812,6 +866,76 @@ display:
           separator: ', '
           field_api_classes: false
           convert_spaces: false
+        field_izobrazhenie_kategorii:
+          id: field_izobrazhenie_kategorii
+          table: taxonomy_term__field_izobrazhenie_kategorii
+          field: field_izobrazhenie_kategorii
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: false
+          alter:
+            alter_text: false
+            text: ''
+            make_link: true
+            path: '/catalog/all?field_kategoriya={{ tid }}'
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: target_id
+          type: image
+          settings:
+            image_link: ''
+            image_style: ''
+            image_loading:
+              attribute: lazy
+            svg_attributes:
+              width: null
+              height: null
+            svg_render_as_image: true
+          group_column: ''
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
       filters:
         status:
           id: status
@@ -830,14 +954,44 @@ display:
           id: vid
           table: taxonomy_term_field_data
           field: vid
+          relationship: none
+          group_type: group
+          admin_label: ''
           entity_type: taxonomy_term
           entity_field: vid
           plugin_id: bundle
+          operator: in
           value:
-            catalog: catalog
+            kategorii_tovarov: kategorii_tovarov
+          group: 1
+          exposed: false
           expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
             operator_limit_selection: false
             operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
         parent_target_id:
           id: parent_target_id
           table: taxonomy_term__parent
@@ -891,14 +1045,16 @@ display:
       style:
         type: default
         options:
-          row_class: ''
+          row_class: col-lg-3
           default_row_class: true
           uses_fields: false
       row:
-        type: 'entity:taxonomy_term'
+        type: fields
         options:
-          relationship: none
-          view_mode: teaser
+          default_field_elements: true
+          inline: {  }
+          separator: ''
+          hide_empty: false
       defaults:
         style: false
         row: false
@@ -913,14 +1069,21 @@ display:
             title: '[view:label] | [site:name]'
             description: '[view:label]'
           tokenize: false
-        simple_sitemap_display_extender: {  }
+        simple_sitemap_display_extender:
+          variants:
+            default:
+              index: true
+              priority: '0.5'
+              changefreq: daily
+              arguments: {  }
+              max_links: 100
       path: catalog
       menu:
         type: normal
         title: Каталог
         description: ''
-        weight: -49
-        enabled: true
+        weight: -47
+        enabled: false
         expanded: true
         menu_name: main
         parent: ''
@@ -933,4 +1096,4 @@ display:
         - url.query_args
         - user.permissions
       tags:
-        - 'config:field.storage.taxonomy_term.field_catalog_image'
+        - 'config:field.storage.taxonomy_term.field_izobrazhenie_kategorii'

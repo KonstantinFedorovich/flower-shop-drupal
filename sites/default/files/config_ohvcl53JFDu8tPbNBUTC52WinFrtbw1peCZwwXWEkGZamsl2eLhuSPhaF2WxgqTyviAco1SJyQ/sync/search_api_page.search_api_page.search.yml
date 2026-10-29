@@ -12,10 +12,33 @@ show_all_when_no_keys: false
 index: index_full
 limit: 10
 searched_fields:
-  title: title
   title_1: title_1
-  title_2: title_2
-style: search_results
-view_mode_configuration: {  }
+style: view_modes
+view_mode_configuration:
+  'entity:commerce_product':
+    default: teaser
+    overrides:
+      vesta_product: ''
+  'entity:node':
+    default: default
+    overrides:
+      about: ''
+      article: ''
+      front: ''
+      news: ''
+      page: ''
+      photogallery: ''
+      services: ''
+      slide: ''
+      usluga: ''
+      webform: ''
+  'entity:taxonomy_term':
+    default: default
+    overrides:
+      brand: ''
+      catalog: ''
+      kategorii_tovarov: ''
+      razmer_buketa: ''
+      rost_cvetka: ''
 show_search_form: true
 parse_mode: direct

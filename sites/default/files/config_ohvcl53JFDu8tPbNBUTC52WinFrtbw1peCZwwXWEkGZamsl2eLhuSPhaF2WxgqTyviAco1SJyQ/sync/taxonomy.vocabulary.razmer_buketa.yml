@@ -1,0 +1,16 @@
+uuid: dcd4b464-f9a4-4daa-bed7-c52648f679c4
+langcode: ru
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Размер букета'
+vid: razmer_buketa
+description: null
+weight: 0
+new_revision: false

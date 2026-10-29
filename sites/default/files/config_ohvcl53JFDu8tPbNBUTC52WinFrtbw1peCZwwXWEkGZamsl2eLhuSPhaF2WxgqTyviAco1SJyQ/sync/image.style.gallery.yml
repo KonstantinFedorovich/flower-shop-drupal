@@ -1,0 +1,15 @@
+uuid: 48d86036-4042-4b4b-a5c3-6570f0e1e1cd
+langcode: ru
+status: true
+dependencies: {  }
+name: gallery
+label: gallery
+effects:
+  d61f43a6-d331-41e5-ac94-e3dd47b26ff1:
+    uuid: d61f43a6-d331-41e5-ac94-e3dd47b26ff1
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 663
+      height: 437
+      anchor: center-center

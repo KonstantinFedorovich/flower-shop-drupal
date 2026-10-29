@@ -5,10 +5,6 @@ dependencies:
   config:
     - commerce_product.commerce_product_variation_type.vesta_product
     - core.entity_view_mode.commerce_product_variation.summary
-    - field.field.commerce_product_variation.vesta_product.attribute_color
-    - field.field.commerce_product_variation.vesta_product.attribute_size
-    - field.field.commerce_product_variation.vesta_product.field_description
-    - field.field.commerce_product_variation.vesta_product.field_variation_image
     - field.field.commerce_product_variation.vesta_product.weight
   module:
     - ds
@@ -20,6 +16,7 @@ third_party_settings:
       disable_css: false
       entity_classes: all_classes
       settings:
+        label: ''
         classes:
           layout_class: {  }
         wrappers:
@@ -28,7 +25,6 @@ third_party_settings:
         attributes: ''
         link_attribute: ''
         link_custom: ''
-        label: ''
     regions:
       ds_content:
         - title
@@ -46,10 +42,7 @@ content:
     weight: 0
     region: ds_content
 hidden:
-  attribute_color: true
-  attribute_size: true
-  field_description: true
-  field_variation_image: true
+  commerce_variation_cart_form: true
   langcode: true
   list_price: true
   price: true

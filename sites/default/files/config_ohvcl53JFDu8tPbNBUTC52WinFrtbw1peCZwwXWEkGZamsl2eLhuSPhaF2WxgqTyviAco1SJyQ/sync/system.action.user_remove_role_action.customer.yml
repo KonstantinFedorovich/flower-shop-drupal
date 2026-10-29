@@ -1,0 +1,14 @@
+uuid: b1fc099b-eec4-4eb7-889f-ff9c9b9eb43b
+langcode: ru
+status: true
+dependencies:
+  config:
+    - user.role.customer
+  module:
+    - user
+id: user_remove_role_action.customer
+label: 'Удалить роль Покупатель из выбранных пользователей'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: customer

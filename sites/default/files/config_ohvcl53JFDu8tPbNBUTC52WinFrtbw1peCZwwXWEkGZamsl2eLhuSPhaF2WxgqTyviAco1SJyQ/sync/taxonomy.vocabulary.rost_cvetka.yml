@@ -1,0 +1,16 @@
+uuid: 8f549751-0c26-4907-ab73-1e051006efa0
+langcode: ru
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Рост цветка'
+vid: rost_cvetka
+description: null
+weight: 0
+new_revision: false

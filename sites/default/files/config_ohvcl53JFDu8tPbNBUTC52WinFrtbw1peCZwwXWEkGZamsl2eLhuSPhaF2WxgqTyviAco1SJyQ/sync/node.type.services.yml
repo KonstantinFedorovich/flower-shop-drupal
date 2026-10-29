@@ -1,0 +1,18 @@
+uuid: ffe030f0-4f44-437a-8c44-f5bf0efe2c05
+langcode: ru
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Услуги
+type: services
+description: null
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

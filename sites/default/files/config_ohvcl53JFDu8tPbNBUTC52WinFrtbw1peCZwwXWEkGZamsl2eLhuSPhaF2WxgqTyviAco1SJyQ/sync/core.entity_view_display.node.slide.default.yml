@@ -6,8 +6,10 @@ dependencies:
     - field.field.node.slide.body
     - field.field.node.slide.field_image
     - field.field.node.slide.field_metatags
+    - field.field.node.slide.field_poryadok_slayda
     - field.field.node.slide.field_slide_link
     - field.field.node.slide.field_slide_title
+    - image.style.slider
     - node.type.slide
   module:
     - ds
@@ -37,10 +39,12 @@ third_party_settings:
     regions:
       ds_content:
         - field_image
+        - field_metatags
         - group_content
         - field_slide_title
         - body
         - field_slide_link
+        - field_poryadok_slayda
   field_group:
     group_content:
       children:
@@ -80,14 +84,21 @@ content:
     label: hidden
     settings:
       image_link: ''
-      image_style: ''
+      image_style: slider
       image_loading:
-        attribute: lazy
+        attribute: eager
       svg_attributes:
         width: null
         height: null
       svg_render_as_image: true
-    third_party_settings: {  }
+    third_party_settings:
+      ds:
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
     weight: 0
     region: ds_content
   field_metatags:
@@ -96,10 +107,19 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 1
-    region: content
+    region: ds_content
+  field_poryadok_slayda:
+    type: number_integer
+    label: visually_hidden
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 5
+    region: ds_content
   field_slide_link:
     type: link
-    label: hidden
+    label: visually_hidden
     settings:
       trim_length: 80
       url_only: false

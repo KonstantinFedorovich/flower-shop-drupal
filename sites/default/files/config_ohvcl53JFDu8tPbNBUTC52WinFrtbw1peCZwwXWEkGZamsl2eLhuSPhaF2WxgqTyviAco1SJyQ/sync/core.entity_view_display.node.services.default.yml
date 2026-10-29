@@ -1,0 +1,103 @@
+uuid: f2203c2c-cd6e-4ad0-a12b-ad7b7543d891
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.node.services.body
+    - field.field.node.services.field_metatags
+    - field.field.node.services.field_service_image
+    - field.field.node.services.field_service_price
+    - image.style.400x400
+    - node.type.services
+  module:
+    - ds
+    - metatag
+    - svg_image
+    - text
+    - user
+third_party_settings:
+  ds:
+    layout:
+      id: ds_2col
+      library: ds/ds_2col
+      disable_css: false
+      entity_classes: all_classes
+      settings:
+        label: ''
+        classes:
+          layout_class: {  }
+        wrappers:
+          left: div
+          right: div
+        outer_wrapper: div
+        attributes: ''
+        link_attribute: ''
+        link_custom: ''
+    regions:
+      left:
+        - field_metatags
+        - field_service_image
+      right:
+        - node_title
+        - field_service_price
+        - body
+    fields:
+      node_title:
+        plugin_id: node_title
+        weight: 2
+        label: hidden
+        formatter: default
+id: node.services.default
+targetEntityType: node
+bundle: services
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: right
+  field_metatags:
+    type: metatag_empty_formatter
+    label: visually_hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: left
+  field_service_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: 400x400
+      image_loading:
+        attribute: lazy
+      svg_attributes:
+        width: 480
+        height: 480
+      svg_render_as_image: true
+    third_party_settings:
+      ds:
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+    weight: 1
+    region: left
+  field_service_price:
+    type: number_integer
+    label: inline
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 3
+    region: right
+hidden:
+  langcode: true
+  links: true
+  search_api_excerpt: true

@@ -1,0 +1,79 @@
+uuid: f5d71452-2c58-4577-8144-f327913c9d6a
+langcode: ru
+status: true
+dependencies:
+  config:
+    - block_content.type.o_nas
+    - field.field.block_content.o_nas.body
+    - field.field.block_content.o_nas.field_field_title_part_1
+    - field.field.block_content.o_nas.field_field_title_part_2
+    - field.field.block_content.o_nas.field_izobrazhenie
+    - field.field.block_content.o_nas.field_ssylka
+    - image.style.thumbnail
+  module:
+    - link
+    - svg_image
+    - text
+id: block_content.o_nas.default
+targetEntityType: block_content
+bundle: o_nas
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 26
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_field_title_part_1:
+    type: string_textfield
+    weight: 29
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_field_title_part_2:
+    type: string_textfield
+    weight: 30
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_izobrazhenie:
+    type: image_image
+    weight: 27
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_ssylka:
+    type: link_default
+    weight: 28
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+hidden: {  }

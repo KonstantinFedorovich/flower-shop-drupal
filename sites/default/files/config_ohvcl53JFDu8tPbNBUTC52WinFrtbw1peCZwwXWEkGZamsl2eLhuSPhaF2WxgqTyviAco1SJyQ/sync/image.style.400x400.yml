@@ -1,0 +1,23 @@
+uuid: 26896713-91ff-44e0-b879-7719026f8904
+langcode: ru
+status: true
+dependencies: {  }
+name: 400x400
+label: 400x400
+effects:
+  d23801c0-5a47-4dac-baf9-bf59ed9e0f7e:
+    uuid: d23801c0-5a47-4dac-baf9-bf59ed9e0f7e
+    id: image_scale_and_crop
+    weight: -9
+    data:
+      width: 400
+      height: 400
+      anchor: center-center
+  6f10c5c6-fdbf-486b-81d9-014260bdd4b0:
+    uuid: 6f10c5c6-fdbf-486b-81d9-014260bdd4b0
+    id: image_scale
+    weight: -10
+    data:
+      width: null
+      height: 400
+      upscale: true

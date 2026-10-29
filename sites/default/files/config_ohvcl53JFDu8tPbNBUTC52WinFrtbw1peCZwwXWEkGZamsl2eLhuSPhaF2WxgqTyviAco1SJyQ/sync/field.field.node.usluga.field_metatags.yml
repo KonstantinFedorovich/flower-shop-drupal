@@ -1,0 +1,21 @@
+uuid: cf31a626-6d9f-48c0-b228-be9b974c08b8
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_metatags
+    - node.type.usluga
+  module:
+    - metatag
+id: node.usluga.field_metatags
+field_name: field_metatags
+entity_type: node
+bundle: usluga
+label: Мета-теги
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

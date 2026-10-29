@@ -7,7 +7,7 @@ dependencies:
 id: vesta_theme_tabs
 theme: vesta_theme
 region: content
-weight: -8
+weight: -6
 provider: null
 plugin: local_tasks_block
 settings:

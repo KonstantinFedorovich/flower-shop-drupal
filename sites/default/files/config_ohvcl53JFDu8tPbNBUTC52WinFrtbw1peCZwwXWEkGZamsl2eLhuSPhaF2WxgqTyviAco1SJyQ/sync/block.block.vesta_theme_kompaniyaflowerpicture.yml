@@ -1,0 +1,25 @@
+uuid: 99fd55da-21d9-4e2f-9408-35445068ff92
+langcode: ru
+status: true
+dependencies:
+  content:
+    - 'block_content:o_nas:008640e2-4111-4ce4-9444-9e88af277367'
+  module:
+    - block_content
+  theme:
+    - vesta_theme
+id: vesta_theme_kompaniyaflowerpicture
+theme: vesta_theme
+region: about
+weight: 0
+provider: null
+plugin: 'block_content:008640e2-4111-4ce4-9444-9e88af277367'
+settings:
+  id: 'block_content:008640e2-4111-4ce4-9444-9e88af277367'
+  label: 'Компания Flower Picture'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

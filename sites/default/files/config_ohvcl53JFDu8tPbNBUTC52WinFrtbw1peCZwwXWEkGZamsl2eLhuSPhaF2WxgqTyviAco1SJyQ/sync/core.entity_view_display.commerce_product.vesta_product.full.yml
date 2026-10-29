@@ -6,12 +6,17 @@ dependencies:
     - commerce_product.commerce_product_type.vesta_product
     - core.entity_view_mode.commerce_product.full
     - field.field.commerce_product.vesta_product.body
-    - field.field.commerce_product.vesta_product.field_harakteristiki
+    - field.field.commerce_product.vesta_product.field_akcii_na_glavnoy
     - field.field.commerce_product.vesta_product.field_image_product_view
+    - field.field.commerce_product.vesta_product.field_kategoriya
     - field.field.commerce_product.vesta_product.field_metatags
-    - field.field.commerce_product.vesta_product.field_princip_raboty
-    - field.field.commerce_product.vesta_product.field_select_catalog
+    - field.field.commerce_product.vesta_product.field_metki_tovara
+    - field.field.commerce_product.vesta_product.field_na_glavnuyu
+    - field.field.commerce_product.vesta_product.field_razmer_buketa
+    - field.field.commerce_product.vesta_product.field_rost_cvetka
+    - field.field.commerce_product.vesta_product.field_sostav_buketa
   module:
+    - blazy
     - commerce_ajax_atc
     - commerce_product
     - ds
@@ -20,8 +25,8 @@ dependencies:
 third_party_settings:
   ds:
     layout:
-      id: ds_1col
-      library: null
+      id: ds_2col_stacked
+      library: ds/ds_2col_stacked
       disable_css: false
       entity_classes: all_classes
       settings:
@@ -29,32 +34,45 @@ third_party_settings:
         classes:
           layout_class: {  }
         wrappers:
-          ds_content: div
+          header: div
+          left: div
+          right: div
+          footer: div
         outer_wrapper: div
         attributes: ''
         link_attribute: ''
         link_custom: ''
     regions:
-      ds_content:
-        - title
-        - variations
-        - group_tabs
+      left:
+        - field_image_product_view
         - group_opisanie
+        - body
+      right:
+        - 'dynamic_token_field:commerce_product-h1_tovara'
+        - field_rost_cvetka
+        - field_razmer_buketa
+        - field_sostav_buketa
+        - variations
+      footer:
+        - group_tabs
         - group_harakteristiki
         - group_princip_raboty
-        - body
-        - field_harakteristiki
-        - field_princip_raboty
+    fields:
+      'dynamic_token_field:commerce_product-h1_tovara':
+        plugin_id: 'dynamic_token_field:commerce_product-h1_tovara'
+        weight: 2
+        label: hidden
+        formatter: default
   field_group:
     group_tabs:
       children:
-        - group_opisanie
+        - body
         - group_harakteristiki
         - group_princip_raboty
       label: Табы
       parent_name: ''
-      region: ds_content
-      weight: 2
+      region: footer
+      weight: 8
       format_type: tabs
       format_settings:
         classes: ''
@@ -63,12 +81,11 @@ third_party_settings:
         direction: horizontal
         width_breakpoint: 1
     group_opisanie:
-      children:
-        - body
+      children: {  }
       label: Описание
-      parent_name: group_tabs
-      region: ds_content
-      weight: 20
+      parent_name: ''
+      region: left
+      weight: 1
       format_type: tab
       format_settings:
         classes: ''
@@ -77,12 +94,11 @@ third_party_settings:
         formatter: open
         description: ''
     group_harakteristiki:
-      children:
-        - field_harakteristiki
+      children: {  }
       label: Характеристики
       parent_name: group_tabs
-      region: ds_content
-      weight: 21
+      region: footer
+      weight: 8
       format_type: tab
       format_settings:
         classes: ''
@@ -91,12 +107,11 @@ third_party_settings:
         formatter: closed
         description: ''
     group_princip_raboty:
-      children:
-        - field_princip_raboty
+      children: {  }
       label: 'Принцип работы'
       parent_name: group_tabs
-      region: ds_content
-      weight: 22
+      region: footer
+      weight: 9
       format_type: tab
       format_settings:
         classes: ''
@@ -114,30 +129,85 @@ content:
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 23
-    region: ds_content
-  field_harakteristiki:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 24
-    region: ds_content
-  field_princip_raboty:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 25
-    region: ds_content
-  title:
-    type: string
+    weight: 7
+    region: left
+  field_image_product_view:
+    type: blazy
     label: hidden
     settings:
-      link_to_entity: false
-    third_party_settings: {  }
+      caption: {  }
+      link: ''
+      by_delta: -1
+      layout: ''
+      view_mode: ''
+      cache: 0
+      admin_uri: ''
+      use_lb: false
+      background: false
+      box_caption: ''
+      box_caption_custom: ''
+      box_media_style: ''
+      loading: lazy
+      preload: false
+      responsive_image_style: ''
+      use_theme_field: false
+      box_style: ''
+      image_style: ''
+      media_switch: ''
+      ratio: ''
+      thumbnail_style: ''
+      grid: ''
+      grid_medium: ''
+      grid_small: ''
+      style: ''
+    third_party_settings:
+      ds:
+        ds_limit: ''
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
     weight: 0
-    region: ds_content
+    region: left
+  field_razmer_buketa:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings:
+      ds:
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+    weight: 4
+    region: right
+  field_rost_cvetka:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings:
+      ds:
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+    weight: 3
+    region: right
+  field_sostav_buketa:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: right
   variations:
     type: commerce_add_to_cart
     label: hidden
@@ -154,14 +224,17 @@ content:
             lb: ''
             lb-col: false
             classes: {  }
-    weight: 1
-    region: ds_content
+    weight: 6
+    region: right
 hidden:
   created: true
-  field_image_product_view: true
+  field_akcii_na_glavnoy: true
+  field_kategoriya: true
   field_metatags: true
-  field_select_catalog: true
+  field_metki_tovara: true
+  field_na_glavnuyu: true
   langcode: true
   search_api_excerpt: true
   stores: true
+  title: true
   uid: true

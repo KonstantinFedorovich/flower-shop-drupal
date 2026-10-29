@@ -1,0 +1,11 @@
+uuid: 767394eb-1800-4dfd-8eeb-66e43f0b7e0f
+langcode: ru
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.razmer_buketa
+id: taxonomy_term.razmer_buketa
+target_entity_type_id: taxonomy_term
+target_bundle: razmer_buketa
+default_langcode: site_default
+language_alterable: false

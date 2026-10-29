@@ -1,0 +1,14 @@
+id: knopka_podrobnee_tovar
+label: 'Кнопка подробнее(товар)'
+ui_limit: ''
+type: token
+type_label: 'Token field'
+entities:
+  commerce_product: commerce_product
+properties:
+  content:
+    value: '<a href="[commerce_product:url]" class="btn btn-outline-danger">Подробнее</a>'
+    format: php
+  force_global_entity: false
+  use_global_entity: false
+  use_global_view_token: false

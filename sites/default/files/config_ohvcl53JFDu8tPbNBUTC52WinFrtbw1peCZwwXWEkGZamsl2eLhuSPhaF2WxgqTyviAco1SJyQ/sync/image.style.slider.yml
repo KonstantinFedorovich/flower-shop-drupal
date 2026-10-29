@@ -1,0 +1,15 @@
+uuid: a56e9c98-79a3-4fc3-b5f0-92ed230ac8e8
+langcode: ru
+status: true
+dependencies: {  }
+name: slider
+label: slider
+effects:
+  386fa77f-f7e2-44b0-bcc7-16609413bc3e:
+    uuid: 386fa77f-f7e2-44b0-bcc7-16609413bc3e
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1920
+      height: 852
+      anchor: center-center

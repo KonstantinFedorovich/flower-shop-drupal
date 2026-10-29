@@ -1,0 +1,60 @@
+uuid: 241d5634-929b-413e-928b-05b9b8d5656e
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.kategorii_tovarov.field_izobrazhenie_kategorii
+    - image.style.product_teaser
+    - taxonomy.vocabulary.kategorii_tovarov
+  module:
+    - blazy
+    - text
+id: taxonomy_term.kategorii_tovarov.default
+targetEntityType: taxonomy_term
+bundle: kategorii_tovarov
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_izobrazhenie_kategorii:
+    type: blazy
+    label: hidden
+    settings:
+      caption:
+        alt: '0'
+        title: '0'
+      link: ''
+      by_delta: -1
+      layout: ''
+      view_mode: ''
+      cache: 0
+      admin_uri: '/admin/structure/taxonomy/manage/kategorii_tovarov/overview/display/default?destination=/catalog&ajax_form=1&_wrapper_format=drupal_ajax&_wrapper_format=drupal_ajax'
+      use_lb: false
+      background: false
+      box_caption: ''
+      box_caption_custom: ''
+      box_media_style: ''
+      loading: ''
+      preload: false
+      responsive_image_style: ''
+      use_theme_field: false
+      box_style: ''
+      image_style: product_teaser
+      media_switch: content
+      ratio: ''
+      thumbnail_style: ''
+      grid: ''
+      grid_medium: ''
+      grid_small: ''
+      style: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

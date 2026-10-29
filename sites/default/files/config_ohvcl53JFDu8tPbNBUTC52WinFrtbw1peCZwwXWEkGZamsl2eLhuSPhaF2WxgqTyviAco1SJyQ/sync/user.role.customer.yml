@@ -1,0 +1,40 @@
+uuid: aeb88eb9-374b-4815-8091-2a4708289354
+langcode: ru
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - filter.format.webform_default
+  module:
+    - comment
+    - commerce_checkout
+    - commerce_order
+    - commerce_payment
+    - commerce_product
+    - contact
+    - file
+    - filter
+    - media
+    - search_api_page
+    - shortcut
+    - system
+id: customer
+label: Покупатель
+weight: 5
+is_admin: null
+permissions:
+  - 'access checkout'
+  - 'access comments'
+  - 'access content'
+  - 'access shortcuts'
+  - 'access site-wide contact form'
+  - 'delete own files'
+  - 'manage own commerce_payment_method'
+  - 'post comments'
+  - 'skip comment approval'
+  - 'use text format basic_html'
+  - 'use text format webform_default'
+  - 'view commerce_product'
+  - 'view media'
+  - 'view own commerce_order'
+  - 'view search api pages'

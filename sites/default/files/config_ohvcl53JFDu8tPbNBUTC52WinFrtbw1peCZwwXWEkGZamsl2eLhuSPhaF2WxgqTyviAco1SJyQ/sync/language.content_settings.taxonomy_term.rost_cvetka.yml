@@ -1,0 +1,11 @@
+uuid: 813a607b-e2e3-487d-b829-813716066dcd
+langcode: ru
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.rost_cvetka
+id: taxonomy_term.rost_cvetka
+target_entity_type_id: taxonomy_term
+target_bundle: rost_cvetka
+default_langcode: site_default
+language_alterable: false

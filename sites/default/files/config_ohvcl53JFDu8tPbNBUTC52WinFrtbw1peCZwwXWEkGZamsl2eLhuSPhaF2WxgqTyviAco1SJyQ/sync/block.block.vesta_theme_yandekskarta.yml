@@ -1,0 +1,25 @@
+uuid: 7e8eea61-39da-401e-82e3-e9f26aa2ff00
+langcode: ru
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:65da989d-9a0e-4067-9ce3-d1762f4d9260'
+  module:
+    - block_content
+  theme:
+    - vesta_theme
+id: vesta_theme_yandekskarta
+theme: vesta_theme
+region: map
+weight: 0
+provider: null
+plugin: 'block_content:65da989d-9a0e-4067-9ce3-d1762f4d9260'
+settings:
+  id: 'block_content:65da989d-9a0e-4067-9ce3-d1762f4d9260'
+  label: 'Яндекс карта'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

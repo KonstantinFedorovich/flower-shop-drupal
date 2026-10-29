@@ -2,17 +2,18 @@ uuid: 1c47bc57-72a9-4c24-b0c3-9e3c37a18ecd
 langcode: ru
 status: true
 dependencies:
+  config:
+    - node.type.photogallery
   module:
     - node
 id: photogallery
 label: Фотогалерея
 type: 'canonical_entities:node'
-pattern: 'gallery/photo/[node:title]'
+pattern: '/photogallery/[node:title]'
 selection_criteria:
-  41592f81-ee6e-432d-8b72-cb56741f6ff8:
+  5d99e2ca-1359-4b04-ae27-6ed69d8a2c25:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 41592f81-ee6e-432d-8b72-cb56741f6ff8
     context_mapping:
       node: node
     bundles:

@@ -1,0 +1,26 @@
+uuid: debc18d2-1e55-4371-9f5f-27f7325ad504
+langcode: ru
+status: true
+dependencies:
+  config:
+    - webform.webform.ostavte_svoi_kontakty_i_my_svyaz
+  module:
+    - webform
+  theme:
+    - vesta_theme
+id: vesta_theme_vebforma
+theme: vesta_theme
+region: feedback
+weight: -12
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: Веб-форма
+  label_display: '0'
+  provider: webform
+  webform_id: ostavte_svoi_kontakty_i_my_svyaz
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility: {  }

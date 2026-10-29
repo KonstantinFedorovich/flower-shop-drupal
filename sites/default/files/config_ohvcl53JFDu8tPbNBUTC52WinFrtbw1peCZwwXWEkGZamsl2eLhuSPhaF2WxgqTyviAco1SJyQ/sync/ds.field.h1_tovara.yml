@@ -1,0 +1,14 @@
+id: h1_tovara
+label: 'h1 Товара'
+ui_limit: ''
+type: token
+type_label: 'Token field'
+entities:
+  commerce_product: commerce_product
+properties:
+  content:
+    value: '<h1 class="h1-product">[commerce_product:title]</h1>'
+    format: php
+  force_global_entity: false
+  use_global_entity: false
+  use_global_view_token: false
