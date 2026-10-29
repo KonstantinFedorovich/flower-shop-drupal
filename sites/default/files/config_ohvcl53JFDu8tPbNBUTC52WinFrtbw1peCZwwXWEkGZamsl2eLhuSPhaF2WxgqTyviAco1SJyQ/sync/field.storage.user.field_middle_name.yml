@@ -1,0 +1,21 @@
+uuid: 6e7603c8-2376-4184-ac1c-a6f9b96a3409
+langcode: ru
+status: true
+dependencies:
+  module:
+    - user
+id: user.field_middle_name
+field_name: field_middle_name
+entity_type: user
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

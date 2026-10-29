@@ -1,0 +1,46 @@
+@import 'base';
+.tr{
+  transition: all .40s ease;
+}
+img:not(.image-style-gallery, .pswp__img){
+  max-width: 100%;
+  height: auto !important;
+}
+.field[data-blazy] {
+  min-width: initial;
+}
+table{
+  img{
+    max-width: initial;
+  }
+}
+.flex{
+  display: flex;
+  flex-wrap: wrap;
+}
+a{
+  color: var(--color);
+  .tr;
+}
+@media (min-width: 1200px) {
+  .container-xl, .container-lg, .container-md, .container-sm, .container {
+    max-width: 1200px;
+  }
+}
+p:last-child{
+  margin-bottom: 0 !important;
+}
+body{
+  padding-top: 0 !important;
+  font-family: 'Inter', sans-serif;
+  color: var(--color2)
+}
+#app{
+  overflow: hidden;
+  .toolbar-fixed &{
+    margin-top: var(--drupal-displace-offset-top);
+  }
+  .desctop-md-max({
+    padding-top: 55px;
+  });
+}

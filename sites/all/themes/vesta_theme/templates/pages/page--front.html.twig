@@ -1,0 +1,77 @@
+{% set page_classes = page_class|join(' ') %}
+<div id="app">
+    {% include directory~'/templates/include/header.twig' %}
+    <main id="main">
+        {% if page.slider %}
+            <div id="slider-block" class="slider-block">
+                {{ page.slider }}
+            </div>
+        {% endif %}
+
+        {% if page.about %}
+            <div class="wrapper_about">
+                <div class="container">
+                    {{ page.about }}
+                </div>
+            </div>
+        {% endif %}
+        
+
+        <div class="wr_front_content">
+            <div class="container">
+                <h1 class="front-h1">{{ page['#title'] }}</h1>
+                {{ page.content }}
+            </div>
+        </div>
+        {% if page.catalog %}
+            <div class="wrapper_catalog">
+                <div class="container">
+                    {{ page.catalog }}
+                </div>
+            </div>
+        {% endif %}
+
+        {% if page.services %}
+            <div class="wrapper wrapper_services">
+                <div class="container">
+                    {{ page.services }}
+                </div>
+            </div>
+        {% endif %}
+        
+        {% if page.gallery %}
+            <div class="wrapper wrapper_gallery">
+                <div class="container">
+                    {{ page.gallery }}
+                </div>
+            </div>
+        {% endif %}
+
+        {% if page.sale %}
+            <div class="wrapper wrapper_sale">
+                <div class="container">
+                    {{ page.sale }}
+                </div>
+            </div>
+        {% endif %}
+
+        {% if page.filter %}
+            <div class="wrapper wrapper_filter">
+                <div class="container">
+                    {{ page.filter }}
+                </div>
+            </div>
+
+        {% endif %}
+        {% if page.feedback %}
+            <div class="wrapper wrapper_feedback">
+                <div class="container">
+                    {{ page.feedback }}
+                </div>
+            </div>
+        {% endif %}
+        {% include directory~'/templates/include/wr-contacts.twig' %}
+    </main> 
+
+    {% include directory~'/templates/include/footer.twig' %}
+</div>

@@ -1,0 +1,101 @@
+{#
+/**
+ * @file
+ *
+ * Default product template.
+ *
+ * Available variables:
+ * - attributes: HTML attributes for the wrapper.
+ * - product: The rendered product fields.
+ *   Use 'product' to print them all, or print a subset such as
+ *   'product.title'. Use the following code to exclude the
+ *   printing of a given field:
+ *   @code
+ *   {{ product|without('title') }}
+ *   @endcode
+ * - product_entity: The product entity.
+ * - product_url: The product URL.
+ * - title_prefix: Additional output populated by modules, intended to be
+ *   displayed in front of the main title tag that appears in the template.
+ * - title_suffix: Additional output populated by modules, intended to be
+ *   displayed after the main title tag that appears in the template.
+ *
+ * @ingroup themeable
+ */
+#}
+
+
+{#{{ dump(product) }}#}
+
+<div{{ attributes.addClass('product-full') }}>
+{{ title_suffix  }}
+<div class="row">
+    <div class="col-lg-4 order-2 order-lg-1">
+        <div class="group-full-img position-relative mt-5 mt-lg-0">
+            {{ product.field_image_product_view }}
+        </div>
+        <div class="group-thumb-img">
+
+        </div>
+    </div>
+    <div class="col-lg-8 order-lg-2 order-1">
+        <h1 class="h1-product">{{ product.title }}</h1>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="block-params">
+                    {{ product.field_kratkie_harakteristiki }}
+                </div>
+            </div>
+            <div class="col-md-6 mt-4 mt-md-0">
+                <div class="group-variation">
+                    {{ product.variation_field_nalichie_tovara }}
+                    {{ product.variation_sku }}
+                    <div class="group-price">
+                        {% if product.variation_field_staraya_cena %}<div class="group_oldprice d-flex align-items-end">{{ product.variation_field_staraya_cena}} <div class="f-skidka"></div></div>{% endif %}
+                        <div class="mt-3 mb-4 d-flex align-items-end">{{ product.variation_price }} {% if product.variation_field_edenica_izm[0]['#markup'] %}<div class="f-ed-izm">/за {{ product.variation_field_edenica_izm }} </div>{% endif %}</div>
+                    </div>
+                    {{ product.variations }}
+                    <div class="field_one_click mt-3">
+                        <button type="button" class="btn btn-outline-primary w-100" data-bs-toggle="modal" data-bs-target="#oneClickModal">Купить в один клик</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<ul class="nav nav-tabs" id="productTab" role="tablist">
+    {% if product.body %}<li class="nav-item" role="presentation">
+      <button class="nav-link active" id="product-desc-tab" data-bs-toggle="tab" data-bs-target="#product-desc-tab-pane" type="button" role="tab" aria-controls="product-desc-tab-pane" aria-selected="true">Описание</button>
+    </li>{% endif %}
+    {% if product.field_harakteristiki %}<li class="nav-item" role="presentation">
+      <button class="nav-link" id="productparam-tab" data-bs-toggle="tab" data-bs-target="#productparam-tab-pane" type="button" role="tab" aria-controls="productparam-tab-pane" aria-selected="false">Характеристики</button>
+    </li>{% endif %}
+    {% if dokumentaciya_block %}<li class="nav-item" role="presentation">
+      <button class="nav-link" id="productdoc-tab" data-bs-toggle="tab" data-bs-target="#productdoc-tab-pane" type="button" role="tab" aria-controls="productdoc-tab-pane" aria-selected="false">Документация</button>
+    </li>{% endif %}
+  </ul>
+  <div class="tab-content" id="productTabContent">
+    {% if product.body %}
+    <div class="tab-pane fade show active" id="product-desc-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0"><div class="h1-product">Описание</div>{{ product.body }}</div>
+    {% endif %}
+    {% if product.field_harakteristiki %}
+    <div class="tab-pane fade" id="productparam-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0"><div class="h1-product">Характеристики</div>{{ product.field_harakteristiki }}</div>
+    {% endif %}
+    {% if dokumentaciya_block %}
+    <div class="tab-pane fade" id="productdoc-tab-pane" role="tabpanel" aria-labelledby="contact-tab" tabindex="0"><div class="h1-product">Документация</div>{{ dokumentaciya_block|raw }}</div>
+    {% endif %}
+  </div>
+
+  
+
+    
+{#    <div class="body">#}
+{#        {{ product.body }}#}
+{#    </div>#}
+{#    <div>#}
+{#        {{- product|without('field_header','body') -}}#}
+{#    </div>#}
+</div>

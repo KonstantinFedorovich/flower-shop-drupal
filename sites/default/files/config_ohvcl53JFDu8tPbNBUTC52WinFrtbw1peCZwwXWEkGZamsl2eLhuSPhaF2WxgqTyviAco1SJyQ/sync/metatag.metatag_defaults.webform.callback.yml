@@ -1,0 +1,9 @@
+uuid: a52755ba-9cdd-4af3-9325-b52c43bc997e
+langcode: ru
+status: true
+dependencies: {  }
+id: webform.callback
+label: 'Webform: Обратная связь'
+tags:
+  description: '[current-page:title]'
+  title: '[current-page:title]'

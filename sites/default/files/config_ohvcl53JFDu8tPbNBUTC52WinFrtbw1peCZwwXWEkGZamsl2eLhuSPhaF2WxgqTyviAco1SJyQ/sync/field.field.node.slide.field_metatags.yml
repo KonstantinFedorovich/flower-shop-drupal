@@ -1,0 +1,21 @@
+uuid: 63e09a43-be93-430c-9ecd-067f71480d8b
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_metatags
+    - node.type.slide
+  module:
+    - metatag
+id: node.slide.field_metatags
+field_name: field_metatags
+entity_type: node
+bundle: slide
+label: Мета-теги
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

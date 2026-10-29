@@ -1,0 +1,20 @@
+uuid: 0c13586b-80b5-4c2a-ac8b-40c321439194
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.user.field_surname
+  module:
+    - user
+id: user.user.field_surname
+field_name: field_surname
+entity_type: user
+bundle: user
+label: Фамилия
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

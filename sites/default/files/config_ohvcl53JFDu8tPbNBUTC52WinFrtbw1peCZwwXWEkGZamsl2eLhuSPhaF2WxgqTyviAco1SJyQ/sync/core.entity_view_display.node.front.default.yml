@@ -1,0 +1,28 @@
+uuid: c783bd77-ddfd-4490-8742-0ed277d6abce
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.field.node.front.body
+    - field.field.node.front.field_metatags
+    - node.type.front
+  module:
+    - metatag
+    - user
+id: node.front.default
+targetEntityType: node
+bundle: front
+mode: default
+content:
+  field_metatags:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  body: true
+  langcode: true
+  links: true
+  search_api_excerpt: true

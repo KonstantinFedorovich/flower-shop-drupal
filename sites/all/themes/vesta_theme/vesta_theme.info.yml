@@ -1,0 +1,25 @@
+name: vesta_theme
+type: theme
+base theme: stable9
+description: 'Тема Vesta'
+core_version_requirement: ^10 || ^11
+libraries:
+  - vesta_theme/global_library
+regions:
+  callback: 'Обратная связь'
+  search: 'Поиск'
+  cart: 'Корзина'
+  navigation: 'Навигация'
+  slider: 'Слайдер'
+  content: 'Контент'
+  about: 'О компании'
+  catalog: 'catalog'
+  services: 'services'
+  gallery: 'gallery'
+  sale: 'sale'
+  filter: 'filter'
+  feedback: 'feedback' 
+  benefits: 'Преимущества'
+  map: 'Карта'
+  footer_contacts: 'Контакты подвал'
+  callbackmodal: 'Модалка для формы'

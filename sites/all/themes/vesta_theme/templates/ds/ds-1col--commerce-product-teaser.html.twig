@@ -1,0 +1,35 @@
+<{{ ds_content_wrapper }}{{ attributes.addClass('ds-1col', 'clearfix', 'product-card') }}>
+
+  {{ title_suffix.contextual_links }}
+  
+
+  <div class="group-img">
+    {{ ds_content.field_image_product_view }}
+    
+
+    <div class="product-badges">
+      {{ ds_content.field_metki_tovara }}
+    </div>
+  </div>
+    <div class="product-title">
+    {{ ds_content.title }}
+  </div>
+  
+<div class="product-prices"> 
+  <div class="current-price">{{ variation_price }}</div>
+  
+  {% if variation_list_price %}
+    <div class="old-price">{{ variation_list_price }}</div>
+  {% endif %}
+</div>
+
+  <div class="group-btn">
+    <div class="btn-cart-wrapper">
+      {{ variations }}
+    </div>
+    <div class="btn-more-wrapper">
+      {{ ds_content['dynamic_token_field:commerce_product-knopka_podrobnee_tovar'] }}
+    </div>
+  </div>
+
+</{{ ds_content_wrapper }}>

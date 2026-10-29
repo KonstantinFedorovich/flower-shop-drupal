@@ -1,0 +1,7 @@
+mail_login_email_only_title: 'Электронная почта'
+mail_login_email_only_description: 'Введите ваш адрес электронной почты.'
+mail_login_password_only_description: 'Введите ваш пароль.'
+mail_login_password_reset_username_title: 'Имя пользователя или email-адрес'
+mail_login_password_reset_username_description: 'Инструкция по сбросу пароля будет отправлена на ваш зарегистрированный email-адрес.'
+mail_login_password_reset_email_only_title: 'Электронная почта'
+mail_login_password_reset_email_only_description: 'Инструкция по сбросу пароля будет отправлена на ваш зарегистрированный email-адрес.'

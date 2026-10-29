@@ -1,0 +1,167 @@
+uuid: a2af12e4-6704-4f02-ba7f-7664a6187f9a
+langcode: ru
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.vesta_product
+    - core.entity_view_mode.commerce_product.full
+    - field.field.commerce_product.vesta_product.body
+    - field.field.commerce_product.vesta_product.field_harakteristiki
+    - field.field.commerce_product.vesta_product.field_image_product_view
+    - field.field.commerce_product.vesta_product.field_metatags
+    - field.field.commerce_product.vesta_product.field_princip_raboty
+    - field.field.commerce_product.vesta_product.field_select_catalog
+  module:
+    - commerce_ajax_atc
+    - commerce_product
+    - ds
+    - field_group
+    - text
+third_party_settings:
+  ds:
+    layout:
+      id: ds_1col
+      library: null
+      disable_css: false
+      entity_classes: all_classes
+      settings:
+        label: ''
+        classes:
+          layout_class: {  }
+        wrappers:
+          ds_content: div
+        outer_wrapper: div
+        attributes: ''
+        link_attribute: ''
+        link_custom: ''
+    regions:
+      ds_content:
+        - title
+        - variations
+        - group_tabs
+        - group_opisanie
+        - group_harakteristiki
+        - group_princip_raboty
+        - body
+        - field_harakteristiki
+        - field_princip_raboty
+  field_group:
+    group_tabs:
+      children:
+        - group_opisanie
+        - group_harakteristiki
+        - group_princip_raboty
+      label: Табы
+      parent_name: ''
+      region: ds_content
+      weight: 2
+      format_type: tabs
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        direction: horizontal
+        width_breakpoint: 1
+    group_opisanie:
+      children:
+        - body
+      label: Описание
+      parent_name: group_tabs
+      region: ds_content
+      weight: 20
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: open
+        description: ''
+    group_harakteristiki:
+      children:
+        - field_harakteristiki
+      label: Характеристики
+      parent_name: group_tabs
+      region: ds_content
+      weight: 21
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+    group_princip_raboty:
+      children:
+        - field_princip_raboty
+      label: 'Принцип работы'
+      parent_name: group_tabs
+      region: ds_content
+      weight: 22
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+id: commerce_product.vesta_product.full
+targetEntityType: commerce_product
+bundle: vesta_product
+mode: full
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 23
+    region: ds_content
+  field_harakteristiki:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 24
+    region: ds_content
+  field_princip_raboty:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 25
+    region: ds_content
+  title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: ds_content
+  variations:
+    type: commerce_add_to_cart
+    label: hidden
+    settings:
+      combine: true
+    third_party_settings:
+      commerce_ajax_atc:
+        enable_ajax: true
+      ds:
+        ds_limit: ''
+        ft:
+          id: default
+          settings:
+            lb: ''
+            lb-col: false
+            classes: {  }
+    weight: 1
+    region: ds_content
+hidden:
+  created: true
+  field_image_product_view: true
+  field_metatags: true
+  field_select_catalog: true
+  langcode: true
+  search_api_excerpt: true
+  stores: true
+  uid: true

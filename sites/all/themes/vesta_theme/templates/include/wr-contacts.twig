@@ -1,0 +1,49 @@
+<div class="wrapper wrapper_contacts">
+<div class="container">
+<div class="row">
+<div class="col-lg-5">
+    <div class="block-title">Контакты</div>
+    {% if get_phone %}
+        <div class="contact-item d-flex">
+            <img src="{{ directory ~ '/image/phone.svg' }}" width="18" height="14" alt="">
+            <div class="c-el text-start">
+                <a href="tel:{{ get_phone }}">{{ get_phone }}</a>
+            </div>
+        </div>
+    {% endif %}
+<div class="contact-item d-flex">
+    <img src="{{ directory ~ '/image/Phone2.svg' }}" width="18" height="14" alt="">
+    <div class="c-el text-start">
+        <a href="tel:8(985)4213835">8 (985) 421 38 35</a>   
+        {% if get_phone_3 %}, <a href="tel:{{ get_phone_3 }}">{{ get_phone_3 }}</a>{% endif %}
+    </div>
+</div>
+    {% if get_mail %}
+        <div class="contact-item d-flex">
+            <img src="{{ directory ~ '/image/mail.svg' }}" width="18" height="14" alt="">
+            <div class="c-el text-start">
+                <a href="mailto:{{ get_mail }}">{{ get_mail }}</a>
+            </div>
+        </div>
+    {% endif %}
+    {% if get_adres_contacts1 %}
+        <div class="contact-item d-flex adres">
+            <img src="{{ directory ~ '/image/map.svg' }}" width="18" height="21" alt="">
+            {{ get_adres_contacts1 }}
+        </div>
+    {% endif %}
+    {% if get_adres_contacts2 %}
+        <div class="contact-item d-flex adres">
+            <img src="{{ directory ~ '/image/map.svg' }}" width="18" height="21" alt="">
+            {{ get_adres_contacts2 }}
+        </div>
+    {% endif %}
+</div>
+<div class="col-lg-7">
+    {% if page.map %}
+        {{ page.map }}
+    {% endif %}
+</div>
+</div>
+</div>
+</div>

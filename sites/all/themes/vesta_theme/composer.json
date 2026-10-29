@@ -1,0 +1,25 @@
+{
+  "name": "drupal/vesta_theme",
+  "description": "Тема Vesta",
+  "type": "drupal-theme",
+  "homepage": "https://github.com/danila-k-open/vesta_theme",
+  "license": "MIT License",
+  "minimum-stability": "dev",
+  "authors": [
+    {
+      "name": "Danila",
+      "homepage": "https://github.com/danila-k-open",
+      "role": "Maintainer"
+    }
+  ],
+  "prefer-stable": true,
+  "repositories": {
+    "drupal": {
+      "type": "composer",
+      "url": "https://packages.drupal.org/8"
+    }
+  },
+  "require": {
+    "drupal/bootstrap4_modal": "^2.0"
+  }
+}

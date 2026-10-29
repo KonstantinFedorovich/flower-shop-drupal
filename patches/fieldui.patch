@@ -1,0 +1,12 @@
+diff --git a/field_group.libraries.yml b/field_group.libraries.yml
+index cef15b0..b901c7a 100644
+--- a/field_group.libraries.yml
++++ b/field_group.libraries.yml
+@@ -5,6 +5,7 @@ field_ui:
+     component:
+       css/field_group.field_ui.css: {}
+   dependencies:
++    - field_ui/drupal.field_ui
+     - core/jquery
+     - core/drupal
+     - core/once

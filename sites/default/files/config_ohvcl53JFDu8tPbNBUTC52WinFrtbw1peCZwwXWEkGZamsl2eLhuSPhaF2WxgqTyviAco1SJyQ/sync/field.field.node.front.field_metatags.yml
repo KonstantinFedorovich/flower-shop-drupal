@@ -1,0 +1,21 @@
+uuid: 9160cb45-d40f-4bc1-98c7-8f469d3d7bca
+langcode: ru
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_metatags
+    - node.type.front
+  module:
+    - metatag
+id: node.front.field_metatags
+field_name: field_metatags
+entity_type: node
+bundle: front
+label: Мета-теги
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

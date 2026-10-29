@@ -1,0 +1,17 @@
+diff --git a/commerce_ajax_atc.module b/commerce_ajax_atc.module
+index 7a909fc..ac7c289 100644
+--- a/commerce_ajax_atc.module
++++ b/commerce_ajax_atc.module
+@@ -313,9 +313,10 @@ function commerce_ajax_atc_render_cart_block() {
+     return '';
+   }
+   $cart_block = reset($cart_blocks);
+-  $build = $cart_block->getPlugin()->build();
++  //$build = $cart_block->getPlugin()->build();
+ 
+-  return \Drupal::service('renderer')->render($build);
++  //return \Drupal::service('renderer')->render($build);
++  return $entity_type_manager->getViewBuilder('block')->view($cart_block);
+ }
+ 
+ /**

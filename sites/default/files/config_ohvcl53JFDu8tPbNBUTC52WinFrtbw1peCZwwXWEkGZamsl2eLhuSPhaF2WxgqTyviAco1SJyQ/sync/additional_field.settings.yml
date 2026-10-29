@@ -1,0 +1,15 @@
+phone_number: '+79123456789'
+mail: testmail@mail.ru
+additional_info: ''
+table:
+  -
+    variable_name: teststring
+    variable_value: test
+viber: ''
+whatsapp: ' https://wa.me/'
+vk: 'https://vk.com/'
+telegram: 'https://t.me/'
+index: ''
+city: ''
+street: ''
+house: ''

@@ -1,0 +1,99 @@
+<footer id="footer" class="site-footer py-5">
+  <div class="container">
+    <div class="row">
+      
+      <div class="col-lg-2 d-flex flex-column align-items-start">
+        <a href="/" class="mb-4">
+          {% if logo %}
+            <img src="{{ logo }}" alt="Логотип" width="140" style="object-fit: contain;">
+          {% else %}
+            {{ site_name }}
+          {% endif %}
+        </a>
+        <div class="copyright text-muted" style="font-size: 14px;">
+            Все права защищены<br>
+            <a href="/politika-konfidencialnosti" class="text-muted text-decoration-none mt-1 d-block">Политика конфиденциальности</a>
+        </div>
+      </div>
+
+      <div class="col-lg-2 footer-nav">
+        <ul class="footer-custom-menu">
+            <li><a href="/" class="fw-bold">Главная</a></li>
+            <li><a href="/about">О нас</a></li>
+            <li><a href="/catalog">Каталог</a></li>
+            <li><a href="/reviews">Отзывы</a></li>
+            <li><a href="/kontakty">Контакты</a></li>
+        </ul>
+      </div>
+
+        <div class="col-lg-3 footer-nav footer-flowers-nav"> <div class="d-flex gap-4">
+            <ul class="footer-custom-menu">
+                <li><a href="/catalog/rozy">Розы</a></li>
+                <li><a href="/node/198">Кустовые розы</a></li>
+                <li><a href="/node/197">Хризантемы</a></li>
+                <li><a href="/node/199">Альстрамерии</a></li>
+            </ul>
+            <ul class="footer-custom-menu">
+                <li><a href="/node/200">Сезонные букеты</a></li>
+                <li><a href="/node/201">Горшковые цветы</a></li>
+                <li><a href="/node/202">Композиции</a></li>
+            </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-3 text-dark">
+        {% if get_adres %}
+            <div class="contact-item mb-3 d-flex align-items-start gap-2">
+                <img src="/{{ directory ~ '/image/map.svg' }}" width="16" height="19" alt="" class="mt-1">
+                <span>{{ get_adres }}</span>
+            </div>
+        {% endif %}
+        {% if get_adres_2 %}
+            <div class="contact-item d-flex align-items-start gap-2">
+                <img src="/{{ directory ~ '/image/map.svg' }}" width="16" height="19" alt="" class="mt-1">
+                <span>{{ get_adres_2 }}</span>
+            </div>
+        {% endif %}
+      </div>
+
+      <div class="col-lg-2 d-flex flex-column align-items-start gap-2 footer-contacts"> <div class="d-flex align-items-center gap-2">
+            {% if get_tg %}<a href="{{ get_tg }}" target="_blank"><img src="/{{ directory ~ '/image/telegram.svg' }}" width="16" height="19" alt=""></a>{% endif %}
+            {% if get_phone %}<a href="tel:{{ get_phone }}" class="text-decoration-none text-dark">{{ get_phone }}</a>{% endif %}
+        </div>
+        
+        <div class="d-flex align-items-start gap-2 mt-2">
+            {% if get_whatsapp %}<a href="{{ get_whatsapp }}" target="_blank" class="mt-1"><img src="/{{ directory ~ '/image/whatsapp.svg' }}" width="16" height="19" alt=""></a>{% endif %}
+            <div class="d-flex flex-column" style="line-height: 1.4;">
+                <a href="tel:+79854213835" class="text-decoration-none text-dark">8 (985) 421 38 35</a>
+                <a href="tel:+79653884237" class="text-decoration-none text-dark">8 (965) 388 42 37</a>
+            </div>
+        </div>
+        
+        {% if get_mail %}
+            <div class="contact-item d-flex align-items-center gap-2 mb-3 mt-2">
+                <img src="/{{ directory ~ '/image/mail.svg' }}" width="18" height="14" alt="">
+                <a href="mailto:{{ get_mail }}" class="text-decoration-none text-dark">{{ get_mail }}</a>
+            </div>
+        {% endif %}
+
+        <a href="/form/callback" class="btn-custom-callback use-ajax w-100 text-center" data-dialog-type="bootstrap4_modal" data-dialog-options="{&quot;dialogClasses&quot;:&quot;modal-dialog-centered&quot;}">Обратный звонок</a>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<div class="modal fade" id="callBackModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="modal-title fs-5" id="exampleModalLabel">Обратный звонок</div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+        </div>
+      </div>
+    </div>
+</div>
+
+<button id="scrollToTop"><img src="/{{ directory ~ '/image/arrow-top.svg' }}" alt="Наверх" title="Наверх"></button>

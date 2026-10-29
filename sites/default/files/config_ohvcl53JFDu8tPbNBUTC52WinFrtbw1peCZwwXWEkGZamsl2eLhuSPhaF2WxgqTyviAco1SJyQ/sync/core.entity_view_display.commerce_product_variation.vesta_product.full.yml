@@ -1,0 +1,209 @@
+uuid: d04851f3-655f-40ce-8bb8-12759e394c38
+langcode: ru
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_variation_type.vesta_product
+    - core.entity_view_mode.commerce_product_variation.full
+    - field.field.commerce_product_variation.vesta_product.attribute_color
+    - field.field.commerce_product_variation.vesta_product.attribute_size
+    - field.field.commerce_product_variation.vesta_product.field_description
+    - field.field.commerce_product_variation.vesta_product.field_variation_image
+    - field.field.commerce_product_variation.vesta_product.weight
+  module:
+    - blazy
+    - commerce_price
+    - commerce_variation_cart_form
+    - ds
+    - field_group
+    - photoswipe
+    - text
+third_party_settings:
+  ds:
+    layout:
+      id: ds_1col
+      library: null
+      disable_css: false
+      entity_classes: all_classes
+      settings:
+        classes:
+          layout_class: {  }
+        wrappers:
+          ds_content: div
+        outer_wrapper: div
+        attributes: ''
+        link_attribute: ''
+        link_custom: ''
+        label: ''
+    regions:
+      ds_content:
+        - list_price
+        - group_vatiation
+        - field_variation_image
+        - title
+        - product_id
+        - group_titles
+        - sku
+        - price
+        - field_description
+        - attribute_color
+        - group_attributes
+        - attribute_size
+  field_group:
+    group_attributes:
+      children:
+        - attribute_color
+        - attribute_size
+      label: Аттрибуты
+      parent_name: group_vatiation
+      region: ds_content
+      weight: 7
+      format_type: html_element
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+    group_titles:
+      children:
+        - title
+        - sku
+      label: Заголовки
+      parent_name: group_vatiation
+      region: ds_content
+      weight: 4
+      format_type: html_element
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+    group_vatiation:
+      children:
+        - group_titles
+        - price
+        - field_description
+        - group_attributes
+      label: Вариация
+      parent_name: ''
+      region: ds_content
+      weight: 1
+      format_type: html_element
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        element: div
+        show_label: false
+        label_element: h3
+        label_element_classes: ''
+        attributes: ''
+        effect: none
+        speed: fast
+  commerce_variation_cart_form:
+    combine: true
+id: commerce_product_variation.vesta_product.full
+targetEntityType: commerce_product_variation
+bundle: vesta_product
+mode: full
+content:
+  attribute_color:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 6
+    region: ds_content
+  attribute_size:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 7
+    region: ds_content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: ds_content
+  field_variation_image:
+    type: photoswipe_responsive_field_formatter
+    label: above
+    settings:
+      photoswipe_thumbnail_style_first: ''
+      photoswipe_thumbnail_style: ''
+      photoswipe_image_style: ''
+      photoswipe_reference_image_field: ''
+      photoswipe_view_mode: ''
+    third_party_settings: {  }
+    weight: 2
+    region: ds_content
+  list_price:
+    type: commerce_price_default
+    label: hidden
+    settings:
+      strip_trailing_zeroes: false
+      currency_display: symbol
+    third_party_settings: {  }
+    weight: 0
+    region: ds_content
+  price:
+    type: commerce_price_default
+    label: hidden
+    settings:
+      strip_trailing_zeroes: false
+      currency_display: symbol
+    third_party_settings: {  }
+    weight: 5
+    region: ds_content
+  product_id:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: ds_content
+  sku:
+    type: blazy_title
+    label: hidden
+    settings:
+      delimiter: '|'
+      tag: small
+      break: false
+    third_party_settings: {  }
+    weight: 4
+    region: ds_content
+  title:
+    type: blazy_title
+    label: hidden
+    settings:
+      delimiter: '|'
+      tag: small
+      break: false
+    third_party_settings: {  }
+    weight: 3
+    region: ds_content
+hidden:
+  commerce_variation_cart_form: true
+  langcode: true
+  search_api_excerpt: true
+  weight: true

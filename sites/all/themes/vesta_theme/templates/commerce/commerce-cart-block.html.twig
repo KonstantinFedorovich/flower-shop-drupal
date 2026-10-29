@@ -1,0 +1,22 @@
+<div{{ attributes}}>
+    <div class="cart-block--summary">
+        <a class="cart-block--link__expand d-flex align-items-center" href="{{ url }}">
+            <span class="cart-block--summary__icon position-relative"><img src="/{{ directory ~ '/image/cart.png' }}" alt="Корзина" title="Корзина">
+                 <span class="cart-block--summary__count position-absolute d-flex align-items-center justify-content-center fw-bold">{{ count }}</span>
+            </span>
+{#            <span class="cart-block--summarty__title">Корзина</span>#}
+        </a>
+    </div>
+    {#    {% if content %}#}
+    {#        <div class="cart-block--contents">#}
+    {#            <div class="cart-block--contents__inner">#}
+    {#                <div class="cart-block--contents__items">#}
+    {#                    {{ content }}#}
+    {#                </div>#}
+    {#                <div class="cart-block--contents__links">#}
+    {#                    {{ links }}#}
+    {#                </div>#}
+    {#            </div>#}
+    {#        </div>#}
+    {#    {% endif %}#}
+</div>

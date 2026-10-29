@@ -1,0 +1,85 @@
+{#
+/**
+ * @file
+ * Display Suite 2 column stacked template.
+ *
+ * Available variables:
+ * - outer_wrapper: outer wrapper element
+ * - header_wrapper: wrapper element around header region
+ * - left_wrapper: wrapper element around left region
+ * - right_wrapper: wrapper element around right region
+ * - footer_wrapper: wrapper element around footer region
+ * - attributes: layout attributes
+ * - header_attributes: attributes for header region
+ * - left_attributes: attributes for left region
+ * - right_attributes: attributes for right region
+ * - footer_attributes: attributes for footer region
+ * - header: content of header region
+ * - left: content of left region
+ * - right: content of right region
+ * - footer: content of footer region
+ */
+#}
+<{{ outer_wrapper }}{{ attributes.addClass('ds-2col-stacked', 'clearfix') }}>
+
+  {{ title_suffix.contextual_links }}
+
+  <{{ header_wrapper }}{{ header_attributes.addClass('group-header') }}>
+    {{ header }}
+  </{{ header_wrapper }}>
+
+  <{{ left_wrapper }}{{ left_attributes.addClass('group-left') }}>
+    {{ left }}
+  </{{ left_wrapper }}>
+
+  <{{ right_wrapper }}{{ right_attributes.addClass('group-right') }}>
+    {% if variation_sku %}{{variation_sku}} {% endif %}
+    {{content['dynamic_token_field:commerce_product-h1_tovara']}}
+    {% if variation_list_price['#items'] %}
+    <div class="row"> 
+      <div class="col-lg-6">{{ variation_price }}</div>
+      <div class="col-lg-6 col-old-price">{{ variation_list_price }}</div>
+    </div>
+    {%else%}
+    {{ variation_price }}
+    {% endif %}
+    {{ variation_attributes }}
+    {% if right.field_razmer_buketa %}{{right.field_razmer_buketa}}{% endif %}
+    {% if right.field_rost_cvetka %}{{right.field_rost_cvetka}}{% endif %}
+    {% if right.field_sostav_buketa %}{{right.field_sostav_buketa}}{% endif %}
+    {% if right.variations %}{{right.variations}}{% endif %}
+   {# {{ right }} #}
+  </{{ right_wrapper }}>
+
+  <{{ footer_wrapper }}{{ footer_attributes.addClass('group-footer') }}>
+    {{ footer }}
+  </{{ footer_wrapper }}>
+
+</{{ outer_wrapper }}>
+<script>
+    jQuery(document).ready(function($) {
+      // 1. Принудительно вставляем кнопку "1 клик"
+      var $actions = $('.commerce-product--view-mode-full .form-actions');
+      if ($actions.length && !$actions.find('.button--buy-now').length) {
+        $actions.prepend('<button type="button" class="btn-buy-one-click button--buy-now">Купить в 1 клик</button>');
+      }
+      
+      // 2. Оживляем клик по ней
+      $(document).off('click', '.btn-buy-one-click').on('click', '.btn-buy-one-click', function(e) {
+        e.preventDefault();
+        alert('Здесь будет вызов формы быстрого заказа!');
+      });
+    });
+  </script>
+  <script>
+  // Бессмертный инжектор кнопки
+  var btnTimer = setInterval(function() {
+    var actions = document.querySelector('.commerce-product--view-mode-full .form-actions');
+    if (actions) {
+      if (!actions.querySelector('.btn-buy-one-click')) {
+        actions.insertAdjacentHTML('afterbegin', '<button type="button" class="btn-buy-one-click button--buy-now" onclick="alert(\'Тут будет попап 1 клик!\'); return false;">Купить в 1 клик</button>');
+      }
+      clearInterval(btnTimer); // Отключаем таймер, дело сделано
+    }
+  }, 500);
+</script>

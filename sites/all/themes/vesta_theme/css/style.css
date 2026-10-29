@@ -1,0 +1,3981 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+.container, 
+.layout-container,
+.region-content {
+    max-width: 1600px !important; 
+}
+.ui-dialog {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    max-width: calc(100% - 20px);
+    max-height: calc(100% - 20px);
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+/*HEADER STYLES*/
+#footer .ajax-progress,
+#header .ajax-progress {
+    display: none;
+}
+
+.header-bottom {
+    background: #ccc;
+}
+
+.toolbar .toolbar-tab .toolbar-icon {
+    padding: 0.75em 1.5em 0.75em 2.5em;
+}
+
+/* *** contextual-region *** */
+.contextual-region .contextual {
+    display: none;
+    top: -8px;
+    right: 8px;
+}
+
+.contextual-region .contextual-region .contextual {
+    top: 8px;
+}
+
+.contextual-region:hover .contextual {
+    display: block;
+}
+
+.contextual-region .contextual .trigger {
+    width: 22px !important;
+    height: 22px !important;
+    background-size: 14px 14px;
+}
+
+.cart-block--summary .cart-block--summary__count {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #fff;
+    background: #ccc;
+    color: #fff;
+    top: -3px;
+    right: -9px;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+#header-mob {
+    top: 0;
+    width: 100%;
+    background: #d9d9d9;
+    color: #000;
+    padding: 5px 5px;
+    z-index: 50;
+}
+
+#header-mob.toolbar-horizontal #header-mob {
+    top: 0;
+}
+
+#header-mob > * {
+    padding: 0 10px;
+}
+
+#header-mob a {
+    color: #000;
+}
+
+.offcanvas {
+    --bs-offcanvas-bg: #d9d9d9;
+}
+
+.offcanvas .offcanvas-title {
+    color: #000;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.region-navigation .nav > .nav-item:hover .dropdown-menu {
+    display: block;
+    top: 100%;
+    left: 0;
+}
+
+
+/*HEADER STYLES*/
+
+/* SLICK STYLES */
+div#slider-block .view.view-slayder.view-id-slayder .view-content .node--type-slide .content {
+    position: absolute;
+    top: 0;
+    bottom: calc(1vw + 12px);
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+}
+
+.slick-prev, .slick-next {
+    font-size: 0;
+    line-height: 0;
+    position: absolute;
+    top: calc(50% - 10px);
+    display: block;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    -webkit-transform: translate(0, -50%);
+    -ms-transform: translate(0, -50%);
+    transform: translate(0, -50%);
+    cursor: pointer;
+    color: transparent;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+button.slick-prev.slick-arrow {
+    left: 25px;
+}
+
+button.slick-next.slick-arrow {
+    right: 25px;
+}
+
+ul.slick-dots {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    list-style: none;
+    margin: 10px 0;
+}
+
+ul.slick-dots li button {
+    background: #686868;
+    border-radius: 50%;
+    border: none;
+    padding: 0;
+    width: 10px;
+    font-size: 0;
+    height: 10px;
+    display: block;
+}
+
+ul.slick-dots li button::before {
+    display: none;
+}
+
+ul.slick-dots li.slick-active button {
+    background: #272727;
+}
+
+button.slick-arrow {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+button.slick-arrow::before {
+    content: '';
+    display: block;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-size: 0;
+}
+
+button.slick-prev.slick-arrow::before {
+    background-image: url("/sites/all/themes/vesta_theme/image/arrow-top.svg");
+    transform: rotate(-90deg);
+}
+
+button.slick-next.slick-arrow::before {
+    background-image: url("/sites/all/themes/vesta_theme/image/arrow-top.svg");
+    transform: rotate(90deg);
+}
+
+#scrollToTop {
+    width: 48px;
+    height: 48px;
+    background: none;
+    text-indent: 0;
+    font-size: 0;
+    border: 0px;
+    outline: 0px;
+    display: flex;
+    bottom: 120px;
+    cursor: pointer;
+    position: fixed;
+    right: 75px;
+    z-index: 10;
+    transition: 0.2s;
+    padding: 0;
+}
+
+/* SLICK STYLES */
+
+/* PRODUCT PAGE STYLES*/
+.product-teaser {
+    display: flex;
+    gap: 50px;
+}
+
+.product-teaser .product-teaser-image {
+    max-width: 500px;
+}
+
+.product-teaser .product-teaser-image .field.field--name-field-variation-image.field--type-image .elements .current-slide.slick-initialized.slick-slider {
+    margin: 0 0 10px;
+}
+
+.product-teaser .product-teaser-image .field.field--name-field-variation-image.field--type-image .elements .current-slide.slick-initialized.slick-slider .slick-list.draggable .slick-track .element.slick-slide img {
+    max-width: 500px;
+    min-width: 500px;
+    max-height: 500px;
+    min-height: 500px;
+    object-fit: cover;
+}
+
+.product-teaser .product-teaser-image .field.field--name-field-variation-image.field--type-image .elements .nav-slide.slick-initialized.slick-slider .slick-list.draggable {
+    margin: 0 -5px;
+}
+
+.product-teaser .product-teaser-image .field.field--name-field-variation-image.field--type-image .elements .nav-slide.slick-initialized.slick-slider .slick-list.draggable .slick-track .element.slick-slide {
+    margin: 0 5px;
+    max-width: 118px;
+    min-width: 118px;
+    max-height: 118px;
+    min-height: 118px;
+}
+
+.product-teaser .product-teaser-image .field.field--name-field-variation-image.field--type-image .elements .nav-slide.slick-initialized.slick-slider .slick-list.draggable .slick-track .element.slick-slide img {
+    max-width: 118px;
+    min-width: 118px;
+    max-height: 118px;
+    min-height: 118px;
+    object-fit: cover;
+}
+
+.product-teaser .product-teaser-info {
+    max-width: 500px;
+}
+
+.product-view-full button.slick-prev.slick-arrow {
+    left: -25px;
+}
+
+.product-view-full button.slick-next.slick-arrow {
+    right: -25px;
+}
+
+
+.node--view-mode-full .field--name-body img {
+    margin: 0 10px;
+}
+
+/* PRODUCT PAGE STYLES*/
+
+
+/* *** ADAPTIVE *** */
+@media screen and (max-width: 1199px) {
+}
+
+@media screen and (max-width: 991px) {
+    #offcanvasNav .nav .dropdown-menu {
+        display: none;
+        position: static;
+        border: 0px solid;
+        background: transparent;
+        padding: 10px 0;
+        border-bottom: 1px solid #BDBDBD;
+    }
+
+    #offcanvasNav li.nav-item {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 767px) {
+}
+
+@media screen and (max-width: 576px) {
+}
+/* =========================================
+   ШАПКА (HEADER)
+========================================= */
+
+/* --- Кнопки иконок (поиск, корзина) --- */
+.header-icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #E29D93; 
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    padding: 0;
+}
+
+.header-icon-btn:hover {
+    background-color: #d17880; 
+    color: white;
+}
+
+/* --- Счетчик корзины --- */
+.cart-counter {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: white;
+    color: #e38e96;
+    font-size: 12px;
+    font-weight: bold;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* --- Кнопка "Обратный звонок" в шапке --- */
+.btn-custom-callback {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #E25446;
+    background: transparent;
+    border: 1px solid #E25446;
+    border-radius: 10px;
+    padding: 8px 24px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-custom-callback:hover {
+    background-color: #E25446;
+    color: #ffffff;
+}
+
+/* --- КОНТАКТЫ И ТЕЛЕФОН (Manrope Regular 16px) --- */
+#header .contact-item,
+#header .contact-item.mb-2,
+#header .contact-item a.text-dark {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important; /* Строго Regular, убираем любую жирность */
+    color: #000000 !important;
+    text-decoration: none !important;
+}
+
+
+#header .contact-item a.text-dark:hover {
+    color: #E25446 !important; /* Фирменный красный при наведении на телефон/почту */
+}
+
+/* --- НАВИГАЦИЯ (Меню) --- */
+#header .col-nav {
+    display: flex;
+    justify-content: center;
+}
+
+#header .col-nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px !important;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#header .col-nav ul li a,
+#header .col-nav a {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 18px !important;
+    color: #000000 !important; 
+    text-decoration: none !important;
+    transition: color 0.3s ease;
+    white-space: nowrap;
+}
+
+#header .col-nav ul li a:hover,
+#header .col-nav a:hover {
+    color: #E25446 !important;
+}
+
+/* Жирный шрифт для 3-го пункта меню (исправлена опечатка с пробелом) */
+#header .col-nav ul li:nth-child(3) a {
+    font-weight: 700 !important;
+}
+/* Убираем жирность для пунктов в выпадающем меню "Цветы" */
+#header .col-nav ul li .dropdown-menu li a {
+    font-weight: 400 !important;
+    font-size: 18px !important;
+    padding: 8px 20px;
+    text-transform: none; /* Убирает капс, если он вдруг применился */
+}
+
+/* Стили при наведении на пункты выпадающего списка */
+#header .col-nav ul li .dropdown-menu li a:hover {
+    background-color: #f8f9fa; /* Легкий фон при наведении */
+    color: #E25446 !important;
+}
+/* =========================================
+   ВЫПАДАЮЩИЙ ПОИСК В ШАПКЕ (Поиск по Enter)
+   ========================================= */
+
+/* 1. Смена иконки (Лупа/Крестик) */
+.js-search-btn {
+    position: relative;
+    z-index: 100;
+}
+.js-search-btn.active .icon-zoom { display: none !important; }
+.js-search-btn.active .icon-close { display: block !important; }
+
+/* 2. Контейнер выезжающего поля */
+#header .region-search {
+    position: absolute;
+    right: 63px;
+    top: 50%;
+    transform: translateY(-50%); 
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    width: 450px;
+    z-index: 90;
+}
+#header .region-search.active {
+    opacity: 1;
+    visibility: visible;
+}
+#header .region-search form {
+    margin: 0;
+    width: 100%;
+}
+
+/* 3. Поле ввода (Лупа справа) */
+#header .region-search input[type="text"],
+#header .region-search input[type="search"] {
+    width: 450px !important;
+    min-width: 450px !important;
+    height: 48px;
+    padding: 0 45px 0 20px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    
+    /* Декоративная лупа фоном */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23888888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'%3E%3C/line%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center; 
+    background-size: 20px;
+}
+
+
+#header .region-search .form-actions,
+#header .region-search .form-submit,
+#header .region-search input[type="submit"],
+#header .region-search button[type="submit"] {
+    display: none !important;
+}
+
+.header-contacts .col-lg-5 .contact-item {
+    min-width: 224px;
+    max-width: 250px;}
+
+#header .col-nav ul {
+    gap: 30px !important;}
+
+#header .col-nav ul li a {
+    padding: 0 !important;
+}
+
+/* Сброс стандартных стилей списка */
+#footer .footer-custom-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px; /* Расстояние между ссылками */
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+#footer .footer-custom-menu li {
+    display: block;
+    width: 100%;
+}
+
+/* Стилизация ссылок */
+#footer .footer-custom-menu a {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px; /* Чуть меньше, чтобы смотрелось аккуратно, как на макете */
+    font-weight: 400;
+    line-height: 1.2;
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Эффект при наведении */
+#footer .footer-custom-menu a:hover,
+#footer .text-dark:hover {
+    color: #E25446 !important;
+}
+
+/* Жирный шрифт для ссылки "Главная" (класс fw-bold делает это из Bootstrap, но добавим на всякий) */
+#footer .footer-custom-menu a.fw-bold {
+    font-weight: 700;
+}
+
+/* Добавляем легкую границу над надписью разработчика (как на макете) */
+#footer .border-top {
+    border-top: 1px solid #eaeaea !important;
+}
+#footer .contact-item {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 400; /* Это и есть Regular */
+    line-height: 1.4; /* Добавил немного воздуха, чтобы длинные адреса легко читались */
+    color: #000000;
+}
+/* --- 1. СТИЛИ ДЛЯ КОНТАКТОВ (Manrope Regular 16) --- */
+#footer .footer-contacts,
+#footer .footer-contacts a {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    font-weight: 400; /* Regular */
+    color: #000000;
+    text-decoration: none;
+}
+
+#footer .footer-contacts a:hover {
+    color: #E25446 !important; /* Возвращаем фирменный красный при наведении */
+}
+
+@media (min-width: 992px) {
+    #footer .footer-flowers-nav {
+        margin-left: -30px; 
+    }
+}
+#footer .footer-contacts .btn-custom-callback {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #E25446 !important;
+    border: 1px solid #E25446;
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+#footer .footer-contacts .btn-custom-callback:hover {
+    background-color: #c94337;   /* Чуть темнее при наведении */
+    color: #ffffff !important;   /* Чтобы текст не стал красным или черным */
+}
+
+
+#slider-block .slick-arrow,
+#slider-block .slick-prev,
+#slider-block .slick-next {
+    display: block !important;
+    position: absolute !important;
+    top: 0 !important;
+    width: 50% !important;
+    height: 100% !important;
+    
+    /* ТОЧЕЧНОЕ ИЗМЕНЕНИЕ: Было 50, ставим 15. 
+       Выше текста (10), но ниже шапки (100+) */
+    z-index: 15 !important; 
+    transform: none !important;
+    background: transparent !important;
+    color: transparent !important;
+    border: none !important;
+    outline: none !important;
+    cursor: pointer !important;
+    font-size: 0 !important;
+}
+
+#slider-block .slick-prev { left: 0 !important; }
+#slider-block .slick-next { right: 0 !important; }
+
+#slider-block .slick-arrow::before {
+    display: none !important;
+}
+
+/* Растягиваем слайды */
+#slider-block .views-row {
+    position: relative;
+    width: 100%;
+}
+#slider-block .views-row img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.wrapper_about {
+    background-color: #fcece8;
+    padding: 80px 0;
+    overflow: hidden;
+}
+.block-content--type-o-nas .title-light,
+.block-content--type-o-nas .title-bold {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 36px !important; /* Размер как в макете */
+    text-transform: uppercase !important;
+    color: #1a1a1a !important;
+    display: inline-block !important; /* Выстраиваем в одну линию */
+    margin-bottom: 25px !important;
+}
+
+/* "КОМПАНИЯ" - тонким */
+.block-content--type-o-nas .title-light {
+    font-weight: 400 !important; 
+    margin-right: 8px !important; /* Пробел перед вторым словом */
+}
+
+/* "FLOWER PICTURE" - жирным */
+.block-content--type-o-nas .title-bold {
+    font-weight: 800 !important; 
+}
+
+/* "Подробнее" */
+.wrapper_about .field--name-field-ssylka a {
+    min-width: 265px !important;
+    text-align: center;
+    font-family: 'Manrope', sans-serif !important;
+    display: inline-block !important;
+    border: 1.5px solid #E25446 !important; /* Контурная кнопка */
+    color: #E25446 !important;
+    border-radius: 10px !important; /* Круглые края */
+    padding: 12px 35px !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    text-decoration: none !important;
+    margin-top: 30px !important;
+    background: transparent !important;
+    transition: all 0.3s ease !important;
+}
+@media (max-width: 480px) {
+    .block-content--type-o-nas .field--name-field-ssylka a {
+        min-width: 200px !important; /* Немного уменьшаем на маленьких телефонах */
+        font-size: 12px !important;
+    }
+}
+
+.block-content--type-o-nas .field--name-field-ssylka a:hover {
+    background-color: #e59c98 !important; /* Заливка при наведении */
+    color: #ffffff !important;
+}
+
+.wrapper_about .field--name-block-description,
+.wrapper_about .field--name-block-description div {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 40px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    color: #1a1a1a !important;
+    margin-bottom: 25px !important;
+}
+
+
+
+.block-content--type-o-nas p, 
+.block-content--type-o-nas .field--name-body p {
+    max-width: 571px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 20px !important;
+    line-height: 1.6 !important;
+    color: #333333 !important;
+    margin-bottom: 50px !important; 
+}
+
+/* Убираем лишний отступ у самого последнего абзаца, 
+   чтобы он не увеличивал общий отступ до кнопки */
+.block-content--type-o-nas p:last-child,
+.block-content--type-o-nas .field--name-body p:last-child {
+    margin-bottom: 0px !important;
+}
+
+/* 5. Правая колонка: стилизуем картинку */
+.wrapper_about .row > .col-lg-6:last-child img {
+    width: 663px;
+    height: 564px;
+    border-radius: 10px; /* Закругляем углы как на макете */
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+    margin-left: -100px !important; 
+    display: block !important;
+}
+.wrapper_about {
+    position: relative;
+}
+
+.wrapper_about .row > .col-lg-6:first-child {
+    border-left: 3px solid #000000 !important; /* Линия сама подстроится под высоту текста! */
+    padding-left: 92px !important; /* Отступ текста от линии */
+    margin-bottom: 40px;
+}
+
+
+@media (max-width: 991px) {
+    .wrapper_about .row > .col-lg-6:first-child {
+        margin-bottom: 40px;
+        padding-left: 20px;
+    }
+}
+.wrapper_about .col-lg-6:first-child a:hover {
+    background-color: #e59c98 !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.title-light, 
+.title-bold {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 40px !important;
+    text-transform: uppercase !important;
+    line-height: 1.2;
+}
+
+/* Настраиваем первое слово и рисуем полоску на нем */
+.title-light {
+    font-weight: 500 !important;
+    display: block !important;
+    margin-bottom: 25px !important;
+}
+
+
+.title-bold {
+    font-weight: 800 !important;
+    display: block !important;
+    margin-bottom: 25px !important;
+}
+
+/* Главная обертка карточки */
+.product-card {
+    max-width: 317px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- 1. КАРТИНКА И МЕТКИ --- */
+.product-card .group-img {
+    position: relative; 
+    width: 100%;
+    max-width: 317px;
+    height: 416px;
+    margin-bottom: 20px;
+}
+
+/* Сама фотография */
+.product-card .group-img {
+    position: relative !important; 
+    width: 100% !important;
+    max-width: 317px !important;
+    height: 416px !important;
+    margin-bottom: 0px !important; 
+}
+
+/* Обертка для меток (New, Хит) */
+.product-card .product-badges {
+    position: absolute !important;
+    top: 10px !important;
+    right: 10px !important;
+    z-index: 10 !important; 
+}
+
+.product-card .product-badges .field,
+.product-card .product-badges .field__items {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 5px !important; 
+    margin: 0 !important;
+    padding: 0 !important;
+}
+/* Внешний вид плашки метки */
+.product-card .product-badges .field__item {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 54px !important;
+    height: 29px !important;
+    background-color: #E25446 !important;
+    color: #FFFFFF !important;
+    border-radius: 5px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 16px !important;
+    line-height: 1 !important;
+    text-align: center !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* --- 2. ЗАГОЛОВОК --- */
+.product-card .product-title,
+.product-card .product-title a {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 20px !important;
+    color: #000000 !important;
+    margin-bottom: 13px !important; 
+    margin-left: 18px !important;   
+    text-decoration: none !important;
+    text-align: left !important;
+    line-height: 1.1 !important;
+    display: block !important;
+}
+/* --- 3. ЦЕНЫ (Новая и Старая) --- */
+.product-card .product-prices {
+    display: flex !important;
+    align-items: center !important; 
+    gap: 50px !important;           
+    margin-bottom: 20px !important; 
+    margin-left: 36px !important;   
+}
+
+/* Новая цена */
+.product-card .product-prices .current-price,
+.product-card .product-prices .current-price * {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important; /* Bold */
+    font-size: 20px !important;
+    color: #E25446 !important;
+    line-height: 1;
+}
+
+/* Старая цена */
+.product-card .product-prices .old-price,
+.product-card .product-prices .old-price * {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important; /* Regular */
+    font-size: 20px !important;
+    color: #8D7A79 !important;
+    text-decoration: line-through !important;
+    line-height: 1;
+}
+
+
+.product-card .group-btn {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 15px !important; 
+    margin-top: auto !important; 
+    margin-left: 36px !important;
+    margin-bottom: 45px !important 
+}
+
+/* Сбрасываем возможные отступы формы Друпала */
+.product-card .btn-cart-wrapper form {
+    margin: 0;
+}
+
+/* Кнопка 1: "В корзину" (Красный фон, белый текст) */
+.product-card .btn-cart-wrapper .form-submit,
+.product-card .btn-cart-wrapper button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 600 !important; /* SemiBold */
+    font-size: 16px !important;
+    color: #FFFFFF !important;
+    background-color: #B53C30 !important;
+    border: 1px solid #B53C30 !important;
+    border-radius: 10px !important;
+    padding: 0 20px;
+    height: 45px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.product-card .btn-cart-wrapper .form-submit:hover,
+.product-card .btn-cart-wrapper button:hover {
+    background-color: #922f25 !important;
+    border-color: #922f25 !important;
+}
+
+
+.product-card .btn-more-wrapper a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    color: #B53C30 !important;
+    background-color: #FFFFFF !important;
+    border: 1px solid #B53C30 !important;
+    border-radius: 10px !important;
+    padding: 0 20px;
+    height: 45px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.product-card .btn-more-wrapper a:hover {
+    background-color: #B53C30 !important;
+    color: #FFFFFF !important;
+}
+.view-razdely-kataloga-tabs .view-content {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    max-width: 1170px !important;
+    height: 64px !important;
+    border: 1.5px solid #E25446 !important;
+    border-radius: 10px !important;
+    margin: 0 auto 40px auto !important; 
+    padding: 0 10px !important;
+    box-sizing: border-box !important;
+}
+
+
+.view-razdely-kataloga-tabs .views-row {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.view-razdely-kataloga-tabs .views-field-name a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 44px !important;
+    padding: 0 20px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 18px !important;
+    color: #333333 !important; 
+    text-decoration: none !important;
+    border-radius: 10px !important;
+    transition: all 0.3s ease !important;
+    white-space: nowrap !important;
+}
+
+.view-razdely-kataloga-tabs .views-field-name a:hover {
+    color: #E25446 !important;
+}
+
+.view-razdely-kataloga-tabs .views-field-name a.active {
+    background-color: #E25446 !important;
+    color: #FFFFFF !important;
+}
+.block-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 40px !important;
+    line-height: 55px !important;
+    color: #000000 !important;
+    text-transform: uppercase !important;
+    
+    margin-top: 150px !important;
+    margin-bottom: 45px !important;
+    
+    text-align: left !important; 
+
+    width: 100% !important;
+    max-width: 1170px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+.view-id-tovary.view-display-id-block_2 .view-filters {
+    height: 0 !important;
+    overflow: hidden !important;
+}
+/* Отключаем Bootstrap-колонки и переходим на Grid для удобного контроля */
+.view-id-tovary .view-content.row {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr); /* На ПК - 4 товара в ряд */
+    gap: 20px; /* Расстояние между карточками */
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.view-id-tovary .view-content.row::before,
+.view-id-tovary .view-content.row::after {
+    display: none !important;
+}
+
+/* Сбрасываем стандартные стили Bootstrap .col-lg-3 */
+.view-id-tovary .view-content.row > .views-row.col-lg-3 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+.view-id-tovary .view-content.row > .views-row {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+
+
+#block-vesta-theme-views-block-uslugi-block-1 .view-content {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 30px !important;
+    margin-bottom: 50px !important;
+}
+
+/* 2. Сама карточка услуги (Flex-контейнер для выравнивания высоты) */
+.node--type-usluga {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important; 
+}
+
+/* 3. Блок с картинкой (UP) */
+.node--type-usluga .up {
+    width: 100% !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    margin-bottom: 15px !important;
+}
+
+.node--type-usluga .up img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: cover !important;
+    display: block !important;
+    transition: transform 0.4s ease !important;
+}
+
+.node--type-usluga .field--name-node-title,
+.node--type-usluga .field--name-field-stoimost,
+.node--type-usluga .field--name-node-link {
+    margin-left: 18px !important;
+}
+
+/* 4. Нижняя часть (DOWN) - Текст и кнопка */
+.node--type-usluga .down {
+    display: flex !important;
+    flex-direction: column !important;
+    flex-grow: 1 !important;
+    align-items: flex-start !important;
+    padding-left: 18px !important;
+}
+
+/* 5. Название услуги */
+.node--type-usluga .field--name-node-title {
+    margin-bottom: 8px !important;
+}
+
+.node--type-usluga .field--name-node-title a {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 20px !important; 
+    font-weight: 500 !important;
+    color: #222222 !important;
+    text-decoration: none !important;
+    line-height: 1.3 !important;
+    transition: color 0.3s ease !important;
+}
+
+.node--type-usluga .field--name-node-title a:hover {
+    color: #E25446 !important;
+}
+
+/* 6. Цена услуги */
+.node--type-usluga .field--name-field-stoimost {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    color: #E25446 !important; 
+    margin-bottom: 20px !important;
+}
+
+/* 7. Кнопка "Подробнее" */
+.node--type-usluga .down .btn-outline-danger {
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 198px !important;
+    height: 42px !important;
+    padding: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #E25446 !important;
+    background-color: transparent !important;
+    border: 1px solid #E25446 !important;
+    border-radius: 6px !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+    margin-top: auto !important; 
+    margin-bottom: 18px !important;
+}
+.node--type-usluga .field--name-node-link a.btn-outline-danger {
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 198px !important;
+    height: 42px !important;
+    box-sizing: border-box !important;
+    
+    padding: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    
+    color: #E25446 !important;
+    background-color: transparent !important;
+    border: 1.5px solid #E25446 !important;
+    border-radius: 10px !important;
+    
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+    margin-top: auto !important; 
+}
+
+.node--type-usluga .field--name-node-link a.btn-outline-danger:hover {
+    background-color: #B53C30 !important;
+    color: #FFFFFF !important;
+    border-color: #B53C30 !important;
+}
+
+#block-vesta-theme-views-block-uslugi-block-1 .view-footer {
+    text-align: center !important;
+    margin-top: 30px !important;
+}
+#block-vesta-theme-views-block-uslugi-block-1 .view-footer a.btn-outline-danger {
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 265px !important;
+    height: 42px !important;
+    box-sizing: border-box !important;
+    padding: 0 !important; 
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 600 !important; 
+    color: #E25446 !important;
+    background-color: transparent !important;
+    border: 1.5px solid #E25446 !important;
+    border-radius: 6px !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+}
+#block-vesta-theme-views-block-uslugi-block-1 .view-footer a.btn-outline-danger:hover {
+    background-color: #B53C30 !important;
+    color: #FFFFFF !important;
+    border-color: #B53C30 !important;
+}
+
+/* =========================================
+   РАЗДЕЛ "ФОТОГАЛЕРЕЯ"
+   ========================================= */
+
+.view-id-fotogalereya.view-display-id-block_1 .item-list ul {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 30px !important;
+    
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 0 50px 0 !important;
+}
+
+/* 2. Контейнер каждой фотографии (элемент списка li) */
+.view-id-fotogalereya.view-display-id-block_1 .item-list ul li {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* 3. Оформление самих фотографий (одинаковый размер и закругления) */
+.view-id-fotogalereya.view-display-id-block_1 .item-list ul li img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 663 / 437 !important;
+    object-fit: cover !important;
+    border-radius: 10px !important; /* Закругление углов из твоей Фигмы */
+    display: block !important;
+    transition: transform 0.4s ease !important;
+}
+
+/* 4. Обертка-ссылка для Photoswipe */
+.view-id-fotogalereya.view-display-id-block_1 .item-list ul li .photoswipe-gallery a {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: 10px !important;
+    overflow: hidden !important; /* Обрезает картинку, если она зумируется при ховере */
+}
+.view-id-fotogalereya_new.view-display-id-block_1 .item-list ul li .photoswipe-gallery a:hover img {
+    transform: scale(1.1) !important;
+}
+
+/* Центрируем кнопку */
+.view-id-fotogalereya.view-display-id-block_1 .view-footer .text-center {
+    text-align: center !important;
+}
+
+/* Стили самой кнопки */
+.view-id-fotogalereya.view-display-id-block_1 .view-footer a.btn-outline-danger {
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    
+    /* РАЗМЕРЫ ПО МАКЕТУ */
+    width: 265px !important;
+    height: 42px !important;
+    box-sizing: border-box !important;
+    
+    padding: 0 !important; 
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important; 
+    font-weight: 600 !important; 
+    
+    color: #E25446 !important;
+    background-color: transparent !important;
+    border: 1.5px solid #E25446 !important;
+    border-radius: 10px !important;
+    
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+}
+
+/* ХОВЕР для кнопки галереи */
+.view-id-fotogalereya.view-display-id-block_1 .view-footer a.btn-outline-danger:hover {
+    background-color: #B53C30 !important;
+    color: #FFFFFF !important;
+    border-color: #B53C30 !important;
+}
+
+#block-vesta-theme-views-block-tovary-block-3 .field--name-title {
+    margin-top: 12px !important;
+}
+
+/* =========================================
+   КРУПНЫЕ ЧЕРНЫЕ СТРЕЛКИ SLICK (СНАРУЖИ)
+   Для блока товаров №3
+   ========================================= */
+
+/* 1. Делаем родительский контейнер относительным, чтобы стрелки позиционировались от него */
+#block-vesta-theme-views-block-tovary-block-3 .view-content {
+    position: relative !important;
+}
+
+/* 2. Стили для кнопок стрелок (размер 142x142 из Figma, позиционирование по центру) */
+#block-vesta-theme-views-block-tovary-block-3 .slick-arrow {
+    width: 142px !important;
+    height: 142px !important;
+    z-index: 10 !important;
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important; /* Центрируем по вертикали */
+    
+    border: none !important;
+    background: transparent !important;
+    
+    /* Скрываем стандартный текст Slick (Previous/Next) */
+    font-size: 0 !important;
+    line-height: 0 !important;
+    color: transparent !important;
+}
+
+/* 3. Оформляем иконки. Используем фоновые изображения для точности (как в Figma) */
+#block-vesta-theme-views-block-tovary-block-3 .slick-arrow::before {
+    display: none !important; /* Скрываем стандартные иконки Slick ::before */
+}
+
+/* Добавляем SVG-иконки (шевроны) как фоновые изображения */
+#block-vesta-theme-views-block-tovary-block-3 .slick-prev {
+    /* Левая стрелка: отступ 40px влево от фотографий */
+    left: -182px !important; /* Размер 142px + отступ 40px */
+    
+    background-image: url("data:image/svg+xml;utf8,<svg width='142' height='142' viewBox='0 0 142 142' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M90.5 119.5L42.5 71.5L90.5 23.5' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></svg>") !important;
+    background-size: 100% !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
+#block-vesta-theme-views-block-tovary-block-3 .slick-next {
+    /* Правая стрелка: отступ 40px вправо от фотографий */
+    right: -182px !important; /* Размер 142px + отступ 40px */
+    
+    background-image: url("data:image/svg+xml;utf8,<svg width='142' height='142' viewBox='0 0 142 142' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M51.5 119.5L99.5 71.5L51.5 23.5' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></svg>") !important;
+    background-size: 100% !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
+/* 4. Ховер: пусть стрелки немного подсвечиваются */
+#block-vesta-theme-views-block-tovary-block-3 .slick-arrow:hover {
+    opacity: 0.7 !important;
+    transition: opacity 0.3s ease !important;
+}
+
+/* Скрываем стрелки, если элементов мало (slick-disabled) */
+#block-vesta-theme-views-block-tovary-block-3 .slick-disabled {
+    display: none !important;
+}
+
+/* =========================================
+   ФОРМА ПОДБОРА БУКЕТА (BEF) - ЖЕЛЕЗОБЕТОННАЯ БАЗА + ФИГМА
+   ========================================= */
+
+/* Гарантируем порядок рамок: Категории слева (1), Стоимость справа (2) */
+#edit-field-kategoriya--wrapper { order: 1 !important; }
+#edit-number--wrapper { order: 2 !important; }
+#edit-number--wrapper { order: 3 !important; }
+.block-views-exposed-filter-blocktovary-page-1 .form-actions { order: 4 !important; }
+
+/* 1. Общая обертка формы: делаем флекс */
+.block-views-exposed-filter-blocktovary-page-1 form,
+.block-views-exposed-filter-blocktovary-page-1 form > div {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important; 
+    gap: 20px !important; 
+}
+
+/* 2. Заголовок самого блока */
+.block-views-exposed-filter-blocktovary-page-1 .block-title {
+    font-size: 40px !important; 
+    width: 100% !important;
+}
+
+/* 3. Блоки "Вопрос 1" и "Вопрос 2" (рамки) */
+.block-views-exposed-filter-blocktovary-page-1 fieldset.fieldgroup {
+    flex: 0 0 663px !important; 
+    max-width: 663px !important; 
+    border: 1.5px solid #E25446 !important;
+    border-radius: 10px !important;
+    padding: 30px 40px !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+}
+
+/* 4. Центрируем заголовки внутри рамок */
+.block-views-exposed-filter-blocktovary-page-1 fieldset legend {
+    width: 100% !important;
+    text-align: center !important;
+    margin-bottom: 25px !important; 
+    border: none !important; 
+}
+
+/* 5. Настраиваем шрифты для заголовков рамок */
+.block-views-exposed-filter-blocktovary-page-1 .fieldset-legend {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    color: #333333 !important;
+    display: inline-flex !important; 
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* 6. Внедряем "ВОПРОС 1" и "ВОПРОС 2" жирным шрифтом через CSS */
+#edit-field-kategoriya--wrapper .fieldset-legend::before {
+    content: "ВОПРОС 1";
+    font-weight: 800 !important; 
+    color: #1a1a1a !important;
+    margin-right: 15px !important; 
+    text-transform: uppercase !important;
+}
+
+#edit-number--wrapper .fieldset-legend::before {
+    content: "ВОПРОС 2";
+    font-weight: 800 !important;
+    color: #1a1a1a !important;
+    margin-right: 15px !important;
+    text-transform: uppercase !important;
+}
+
+/* 7. Обертка для радио-кнопок: Сетка по центру рамки */
+.block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper,
+.block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper .form-radios,
+.block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper .bef-checkboxes {
+    display: grid !important;
+    grid-template-columns: max-content max-content !important; /* Сужаем колонки по ширине текста */
+    justify-content: center !important; /* Центрируем саму сетку внутри рамки */
+    row-gap: 14px !important;    
+    column-gap: 40px !important; /* Развигаем колонки как в макете */
+    width: 100% !important;
+}
+
+/* Растворяем лишние div от Друпала */
+.block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper > div:not(.js-form-item) {
+    display: contents !important;
+}
+
+/* Сбрасываем лишние стили для пунктов */
+.block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper .js-form-item {
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important; 
+}
+
+/* =========================================
+   КАСТОМНЫЕ РАДИО-КНОПКИ (КРУЖОЧКИ)
+   ========================================= */
+
+.block-views-exposed-filter-blocktovary-page-1 input[type="radio"],
+.block-views-exposed-filter-blocktovary-page-1 input[type="checkbox"] {
+    display: none !important;
+}
+
+.block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper label {
+    position: relative !important;
+    padding-left: 35px !important;
+    cursor: pointer !important;
+    font-size: 16px !important;
+    color: #333 !important;
+    display: inline-block !important;
+    line-height: 22px !important;
+    white-space: nowrap !important;
+}
+
+/* СОСТОЯНИЕ: НЕАКТИВНО (Маленький и бледный) */
+.block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper label::before {
+    content: '' !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 50% !important;
+    transform: translateY(-50%) scale(0.8) !important; /* Уменьшаем до 80% размера */
+    width: 22px !important;
+    height: 22px !important;
+    border-radius: 50% !important;
+    background-color: #F0CFCB !important;
+    opacity: 0.43 !important; /* Та самая насыщенность/прозрачность 43% */
+    transition: all 0.2s ease-in-out !important;
+}
+
+/* СОСТОЯНИЕ: ВЫБРАНО (Яркий, полный размер, с белой точкой) */
+.block-views-exposed-filter-blocktovary-page-1 input[type="radio"]:checked + label::before,
+.block-views-exposed-filter-blocktovary-page-1 input[type="checkbox"]:checked + label::before {
+    opacity: 1 !important; /* Полная яркость */
+    transform: translateY(-50%) scale(1) !important; /* Возвращаем полный размер */
+    background-color: #F0CFCB !important; /* Твой основной акцентный цвет */
+}
+
+/* =========================================
+   КНОПКА "ПОДОБРАТЬ"
+   ========================================= */
+
+.block-views-exposed-filter-blocktovary-page-1 .form-actions {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    text-align: center !important;
+    margin-top: 20px !important;
+    padding: 0 !important;
+    border: none !important;
+}
+
+.block-views-exposed-filter-blocktovary-page-1 input[type="submit"],
+.block-views-exposed-filter-blocktovary-page-1 button[type="submit"] {
+    background: transparent !important;
+    color: #E25446 !important;
+    border: 1px solid #E25446 !important;
+    border-radius: 30px !important;
+    padding: 12px 60px !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+}
+
+.block-views-exposed-filter-blocktovary-page-1 input[type="submit"]:hover,
+.block-views-exposed-filter-blocktovary-page-1 button[type="submit"]:hover {
+    background: #E25446 !important;
+    color: #fff !important;
+}
+/* ОТЗЫВЫ*/
+/* 1. Отступ всего блока от формы подбора букета */
+#block-vesta-theme-otzyvy {
+    margin-top: 80px !important; /* Дадим воздух между блоками */
+    margin-bottom: 80px !important;
+    width: 100% !important;
+}
+
+/* 3. Сам виджет Яндекса (iframe) */
+#block-vesta-theme-otzyvy iframe {
+    display: block !important;
+    width: 100% !important;
+    
+    /* ХИТРОСТЬ: Убираем огромную ширину 1352px.
+       Ставим ту ширину, которую Яндекс реально занимает.
+       На твоем скрине инспектора стоит 760px, используем его за основу. */
+    max-width: 760px !important; 
+    
+    height: 754px !important;     /* Твоя высота из макета */
+    margin: 0 auto !important;    /* Центрируем весь блок по горизонтали */
+    
+    /* Одеваем узкий отцентрированный iframe в рамку */
+    border: 1.5px solid #E25446 !important;
+    border-radius: 10px !important;
+    box-sizing: border-box !important;
+    
+    background: #fff !important; 
+}
+/* =========================================
+   БЛОК ОБРАТНОЙ СВЯЗИ (ТОЧНЫЕ РАЗМЕРЫ И ШРИФТЫ ИЗ FIGMA)
+   ========================================= */
+
+/* 1. ФОН И СЕТКА */
+.region-feedback {
+    position: relative !important;
+    background: transparent !important; /* Убрали картинку отсюда */
+    
+    /* Трюк: Растягиваем на всю ширину экрана */
+    width: 100vw !important;
+    left: 50% !important;
+    right: 50% !important;
+    margin-left: -50vw !important;
+    margin-right: -50vw !important;
+    
+    overflow: hidden !important;
+    display: grid !important;
+    grid-template-columns: 1fr minmax(0, 679px) minmax(0, 679px) 1fr !important;
+    grid-template-rows: 60px 1fr !important;
+    padding: 100px 20px !important;
+    box-sizing: border-box !important;
+    z-index: 1 !important;
+}
+.region-feedback::after {
+    content: "" !important;
+    position: absolute !important;
+    
+    /* МАГИЯ ЗДЕСЬ: Опускаем картинку вниз на 160px. 
+       Меняй эту цифру (например, 140px или 180px), чтобы подогнать идеально! */
+    top: 160px !important; 
+    
+    left: 0 !important;
+    width: 100% !important;
+    height: 593px !important; /* Строгая высота картинки из Figma */
+    
+    /* ТВОЯ КАРТИНКА */
+    background: url('/sites/all/themes/vesta_theme/image/bg-roses.jpg') center/cover no-repeat !important;
+    
+    z-index: -2 !important; /* Прячем в самый низ */
+}
+/* 2. БЕЛАЯ ПЛАШКА (Строго 1358x515) */
+.region-feedback::before {
+    content: "" !important;
+    grid-column: 2 / 4 !important;
+    grid-row: 1 / 3 !important;
+    
+    width: 100% !important;
+    max-width: 1358px !important;
+    min-height: 515px !important; /* Точная высота из макета */
+    
+    background: rgba(255, 255, 255, 0.78) !important;
+    border: 1px solid #F9E2DF !important;
+    border-radius: 10px !important;
+    z-index: 0 !important;
+    justify-self: center !important;
+    margin-top: -30px !important;
+}
+
+/* Поднимаем контент над белым фоном */
+#block-vesta-theme-zagolovokobratnoysvyazi,
+#block-vesta-theme-vebforma,
+#block-vesta-theme-tekstobratnoysvyazi {
+    z-index: 1 !important;
+}
+
+/* 3. ЗАГОЛОВОК (Отступ 96px, по левому краю, Manrope 32px) */
+#block-vesta-theme-zagolovokobratnoysvyazi {
+    grid-column: 2 / 4 !important;
+    grid-row: 1 !important; /* Стоит в первом (узком) ряду */
+    text-align: left !important;
+    padding-left: 96px !important; /* Тот самый отступ 96px */
+    margin: 0 !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    justify-self: start !important;
+    
+    /* Добавляем z-index, чтобы заголовок не спрятался за фон */
+    z-index: 10 !important;
+}
+
+#block-vesta-theme-zagolovokobratnoysvyazi p,
+#block-vesta-theme-zagolovokobratnoysvyazi span {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 400 !important; /* Regular */
+    color: #000 !important;
+    text-transform: uppercase !important;
+    margin: 0 !important;
+    display: block !important;
+    line-height: 1.2 !important;
+}
+
+/* 4. ФОРМА ОБРАТНОЙ СВЯЗИ (Левая колонка) */
+#block-vesta-theme-vebforma form {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+}
+
+#block-vesta-theme-vebforma {
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+    padding-left: 37px !important;
+    padding-right: 40px !important;
+    padding-top: 13px !important; /* Было 60px */
+    padding-bottom: 60px !important;
+    box-sizing: border-box !important;
+}
+
+/* Поля ввода (Имя, Телефон...) */
+#block-vesta-theme-vebforma input[type="text"],
+#block-vesta-theme-vebforma input[type="email"],
+#block-vesta-theme-vebforma input[type="tel"] {
+    width: 100% !important;
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid #E25446 !important; /* ВСЕГДА КРАСНАЯ ПОЛОСОЧКА */
+    border-radius: 0 !important;
+    padding: 10px 0 !important;
+    margin-bottom: 30px !important;
+    
+    /* Шрифты для инпутов: Manrope 16px, цвет 52% */
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important; /* Regular */
+    color: rgba(0, 0, 0, 0.52) !important; /* Тот самый Black 52% */
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Чтобы placeholder тоже был нужного цвета 52% */
+#block-vesta-theme-vebforma input::placeholder {
+    color: rgba(0, 0, 0, 0.52) !important;
+}
+#block-vesta-theme-vebforma label:not(.webform-terms-of-service):not(.option) {
+    display: none !important;
+}
+#block-vesta-theme-vebforma .js-form-type-checkbox,
+#block-vesta-theme-vebforma .js-form-type-webform-markup,
+#block-vesta-theme-vebforma .webform-terms-of-service {
+    width: calc(100% - 285px) !important; /* Занимает всю оставшуюся ширину рядом с кнопкой */
+    order: 11 !important; /* Магия: ставим ПОСЛЕ кнопки (11 больше 10) */
+    margin-top: 10px !important;
+}
+/* Текст согласия (Manrope 14px, lh 150%, color 52%) */
+#block-vesta-theme-vebforma .js-form-type-checkbox label,
+#block-vesta-theme-vebforma .js-form-type-checkbox .description,
+#block-vesta-theme-vebforma .js-form-type-webform-markup p,
+#block-vesta-theme-vebforma .js-form-type-webform-markup span,
+#block-vesta-theme-vebforma .webform-terms-of-service,
+#block-vesta-theme-vebforma .webform-element-description {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: rgba(0, 0, 0, 0.52) !important; /* Черный прозрачный 52% */
+    margin: 0 !important;
+    display: block !important;
+}
+
+/* 5. ТЕКСТ (Правая колонка, Manrope 22px, lh 150%) */
+#block-vesta-theme-tekstobratnoysvyazi {
+    grid-column: 3 !important;
+    grid-row: 2 !important;
+    padding-right: 96px !important;
+    padding-left: 40px !important;
+    /* ИСПРАВЛЕНИЕ: Подняли контент симметрично */
+    padding-top: 13px !important; /* Было 60px */
+    padding-bottom: 60px !important;
+    box-sizing: border-box !important;
+}
+
+#block-vesta-theme-tekstobratnoysvyazi,
+#block-vesta-theme-tekstobratnoysvyazi p,
+#block-vesta-theme-tekstobratnoysvyazi li {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 22px !important;
+    font-weight: 400 !important; /* Regular */
+    line-height: 1.5 !important; /* 150% */
+    color: #000 !important;
+    margin-top: 0 !important;
+}
+
+/* Скрываем системные подписи полей формы (оставляем только линии) */
+#block-vesta-theme-vebforma label:not(.webform-terms-of-service) {
+    display: none !important;
+}
+
+/* Кнопка "Отправить" и текст рядом */
+#block-vesta-theme-vebforma .form-actions {
+    width: 265px !important;
+    order: 10 !important; /* Принудительно опускаем в самый низ */
+    margin: 10px 19px 0 0 !important; /* 19px - это тот самый отступ справа до текста! */
+    padding: 0 !important;
+}
+
+#block-vesta-theme-vebforma input[type="submit"],
+#block-vesta-theme-vebforma button[type="submit"] {
+    width: 265px !important;
+    height: 42px !important; /* Жесткая высота из Figma */
+    padding: 0 !important; /* Сбрасываем лишние внутренние отступы */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important; /* Центрируем текст внутри кнопки */
+    
+    background: transparent !important;
+    color: #E25446 !important;
+    border: 1px solid #E25446 !important;
+    border-radius: 30px !important;
+    
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+}
+#block-vesta-theme-vebforma input[type="submit"]:hover,
+#block-vesta-theme-vebforma button[type="submit"]:hover {
+    background: #E25446 !important;
+    color: #fff !important;
+}
+
+/* =========================================
+   БЛОК КОНТАКТЫ
+   ========================================= */
+
+/* 1. Общий фон секции (растягивается на весь экран) */
+.wrapper_contacts {
+    background: linear-gradient(to top, rgba(230, 178, 171, 0.64) 0%, rgba(255, 255, 255, 0.64) 100%) !important;
+    
+    padding: 80px 0 100px 0 !important; 
+}
+
+/* 2. ЗАГОЛОВОК "КОНТАКТЫ" */
+.wrapper_contacts .block-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 40px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    color: #000 !important;
+    
+    /* Твои точные замеры */
+    margin-bottom: 45px !important; /* Отступ вниз до первого номера */
+    margin-left: 59px !important;   /* Сдвиг вправо на 59px от линии иконок */
+    
+    text-align: left !important; /* Оставляем левое выравнивание, сдвиг делает margin */
+    border: none !important;
+}
+
+/* 3. ЭЛЕМЕНТЫ СПИСКА (Иконка + Текст) */
+.wrapper_contacts .contact-item {
+    margin-bottom: 25px !important;
+    display: flex !important;
+    align-items: flex-start !important; /* Выравниваем по верхнему краю, если адрес в две строки */
+    gap: 15px !important; /* Отступ между иконкой и текстом */
+}
+
+/* Настраиваем иконки, чтобы они не плющились */
+.wrapper_contacts .contact-item img {
+    width: 22px !important; 
+    height: auto !important;
+    flex-shrink: 0 !important; /* Запрещаем иконке сжиматься */
+    margin-top: 3px !important; /* Чуть опускаем иконку, чтобы она была ровно по центру первой строки текста */
+}
+
+/* Стилизуем сам текст и ссылки внутри контактов */
+.wrapper_contacts .c-el,
+.wrapper_contacts .c-el a {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 18px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: #000 !important;
+    text-decoration: none !important;
+    transition: color 0.3s ease !important;
+    word-break: break-word !important; /* На случай длинных email */
+}
+
+/* При наведении на кликабельные контакты (телефон, почта) - делаем их фирменным красным */
+.wrapper_contacts .c-el a:hover {
+    color: #E25446 !important; 
+}
+
+/* 4. КАРТА (Правая колонка) */
+.wrapper_contacts .col-lg-7 {
+    display: flex !important;
+    align-items: stretch !important;
+}
+
+/* Задаем карте жесткие размеры из макета (430px) и скругляем углы */
+.wrapper_contacts .col-lg-7 iframe,
+.wrapper_contacts .col-lg-7 ymaps,
+.wrapper_contacts .col-lg-7 > div {
+    width: 100% !important;
+    min-height: 430px !important; /* Высота из Figma */
+    height: 100% !important;
+    border-radius: 10px !important; /* Легкое закругление углов, как у других блоков */
+    border: none !important;
+    overflow: hidden !important;
+}
+
+.wrapper_contacts .contact-item.adres {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    max-width: 422px !important ;
+    line-height: 1.4 !important;
+    color: #000 !important;
+    align-items: flex-start !important;
+}
+/* =========================================
+   ИНДИВИДУАЛЬНЫЕ ОТСТУПЫ МЕЖДУ КОНТАКТАМИ
+   ========================================= */
+
+.wrapper_contacts .col-lg-5 .contact-item:nth-child(2) {
+    margin-bottom: 20px !important;
+}
+.wrapper_contacts .col-lg-5 .contact-item:nth-child(3) {
+    margin-bottom: 33px !important;
+}
+.wrapper_contacts .col-lg-5 .contact-item:nth-child(4) {
+    margin-bottom: 34px !important;
+}
+.wrapper_contacts .col-lg-5 .contact-item:nth-child(5) {
+    margin-bottom: 16px !important;
+}
+.wrapper_contacts .col-lg-5 .contact-item:nth-child(6) {
+    margin-bottom: 0 !important;
+}
+
+#block-vesta-theme-yandekskarta .block-title{
+    display:none;
+}
+
+/* =========================================
+   КАРТОЧКА ТОВАРА (FULL VIEW)
+   ========================================= */
+
+/* 1. ГЛАВНАЯ СЕТКА И ФОНОВАЯ НАДПИСЬ */
+.commerce-product--view-mode-full.ds-2col-stacked {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    margin-top: 40px !important;
+    margin-bottom: 80px !important;
+    position: relative !important; /* Для вертикального текста */
+    z-index: 1 !important;
+}
+
+/* Фоновая надпись "FLOWER PICTURE" (Секретный штрих из макета!) */
+.commerce-product--view-mode-full.ds-2col-stacked::after {
+    content: "FLOWER PICTURE" !important;
+    position: absolute !important;
+    right: -100px !important;
+    top: 30% !important;
+    transform: rotate(90deg) !important;
+    transform-origin: right top !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 120px !important;
+    font-weight: 800 !important;
+    color: rgba(230, 178, 171, 0.15) !important; /* Очень бледный розовый */
+    z-index: -1 !important;
+    white-space: nowrap !important;
+    pointer-events: none !important;
+}
+
+/* 2. ЛЕВАЯ КОЛОНКА (Фотография) */
+.commerce-product--view-mode-full .group-left {
+    flex: 0 1 45% !important; /* Занимает 45% ширины */
+    max-width: 550px !important;
+}
+.commerce-product--view-mode-full .group-left img {
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 10px !important;
+    box-shadow: 0 10px 30px rgba(0,0,0, 0.05) !important;
+}
+
+/* 3. ПРАВАЯ КОЛОНКА (Информация) */
+.commerce-product--view-mode-full .group-right {
+    flex: 0 1 50% !important; /* Занимает 50% ширины */
+    padding-top: 20px !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+/* Артикул */
+.commerce-product--view-mode-full .field--name-sku {
+    font-size: 14px !important;
+    color: rgba(0, 0, 0, 0.52) !important;
+    margin-bottom: 15px !important;
+}
+.commerce-product--view-mode-full .field--name-sku .field__label { display: inline !important; font-weight: 400 !important; }
+.commerce-product--view-mode-full .field--name-sku .field__item { display: inline !important; }
+
+/* Заголовок H1 */
+.commerce-product--view-mode-full .h1-product {
+    font-size: 36px !important;
+    font-weight: 400 !important;
+    text-transform: uppercase !important;
+    color: #000 !important;
+    margin-bottom: 25px !important;
+    line-height: 1.2 !important;
+}
+
+/* Цена */
+.commerce-product--view-mode-full .field--name-price {
+    font-size: 28px !important;
+    font-weight: 600 !important;
+    color: #000 !important;
+    margin-bottom: 30px !important;
+}
+
+/* Характеристики (Размер, Состав) */
+.commerce-product--view-mode-full .group-right .field__label {
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    color: #000 !important;
+    margin-top: 20px !important;
+    margin-bottom: 5px !important;
+}
+.commerce-product--view-mode-full .group-right .field__item,
+.commerce-product--view-mode-full .group-right .field__item p {
+    font-size: 18px !important;
+    font-weight: 400 !important;
+    color: #000 !important;
+    margin: 0 !important;
+}
+
+/* 4. ФОРМА ДОБАВЛЕНИЯ В КОРЗИНУ (Кнопки и количество) */
+/* =========================================
+   ФОРМА ДОБАВЛЕНИЯ В КОРЗИНУ (Полная карточка)
+   ========================================= */
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 20px !important; 
+    margin-top: 40px !important; /* Этот отступ не сломает Акции */
+}
+
+/* Прячем слово "Количество" */
+.commerce-order-item-add-to-cart-form .form-item-quantity-0-value > label {
+    display: none !important;
+}
+
+/* Прячем любые системные/лишние плюсы и минусы, которые вылезли за пределы рамки */
+.commerce-order-item-add-to-cart-form > a.c-plus-minus,
+.commerce-order-item-add-to-cart-form .form-item-quantity-0-value > .c-plus-minus {
+    display: none !important;
+}
+
+/* Стилизация виджета количества (+-) */
+.plm-group {
+    border: 1px solid #E25446 !important;
+    border-radius: 30px !important;
+    height: 42px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 0 10px !important;
+    background: transparent !important;
+}
+.c-plus-minus {
+    color: #E25446 !important;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    text-decoration: none !important;
+    padding: 0 10px !important;
+    cursor: pointer !important;
+    user-select: none !important;
+    display: inline-block !important; /* Возвращаем видимость нашим правильным кнопкам */
+}
+.c-plus-minus:hover { color: #c44033 !important; }
+
+.plm-group input {
+    border: none !important;
+    background: transparent !important;
+    width: 40px !important;
+    text-align: center !important;
+    color: #E25446 !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    outline: none !important;
+    /* Убираем стрелочки у инпута */
+    -moz-appearance: textfield !important;
+}
+.plm-group input::-webkit-outer-spin-button,
+.plm-group input::-webkit-inner-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0 !important;
+}
+
+/* =========================================
+   КНОПКИ ("Купить в 1 клик" и "В корзину")
+   ========================================= */
+/* Выстраиваем кнопки в ряд */
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions {
+    display: flex !important;
+    gap: 15px !important;
+    width: 100% !important;
+    align-items: center !important;
+}
+
+/* 1. Стили для РЕАЛЬНОЙ кнопки "Купить в 1 клик" от модуля (ЗАЛИТАЯ КРАСНАЯ) */
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions .button--buy-now,
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions button[name="buy_now"],
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions button[value*="Купить"] {
+    background: #E25446 !important;
+    color: #fff !important;
+    border: 1px solid #E25446 !important;
+    border-radius: 30px !important;
+    height: 42px !important;
+    padding: 0 30px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    order: 1 !important; /* Принудительно ставим её ПЕРВОЙ (слева) */
+    text-transform: none !important;
+}
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions .button--buy-now:hover,
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions button[name="buy_now"]:hover,
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions button[value*="Купить"]:hover {
+    background: #c44033 !important;
+    border-color: #c44033 !important;
+}
+
+/* 2. Кнопка "В корзину" (ПРОЗРАЧНАЯ С КРАСНОЙ РАМКОЙ) */
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions .button--add-to-cart {
+    background: transparent !important;
+    color: #E25446 !important;
+    border: 1px solid #E25446 !important;
+    border-radius: 30px !important;
+    height: 42px !important;
+    padding: 0 30px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+    order: 2 !important; /* Ставим её ВТОРОЙ (справа) */
+    text-transform: none !important;
+    cursor: pointer !important;
+}
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-actions .button--add-to-cart:hover {
+    background: #E25446 !important;
+    color: #fff !important;
+}
+
+/* 5. НИЖНЯЯ ЧАСТЬ (ОПИСАНИЕ - Вкладки) */
+.commerce-product--view-mode-full .group-footer {
+    flex: 1 1 100% !important;
+    margin-top: 80px !important;
+    max-width: 800px !important; /* Ограничиваем ширину текста для удобства чтения */
+}
+
+/* Сбрасываем страшные стили друпаловских табов */
+.commerce-product--view-mode-full .horizontal-tabs-pane {
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+}
+.commerce-product--view-mode-full .horizontal-tabs-pane summary {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 400 !important;
+    text-transform: uppercase !important;
+    color: #000 !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 0 20px 0 !important;
+    margin: 0 !important;
+}
+/* Прячем стрелочку у details/summary */
+.commerce-product--view-mode-full .horizontal-tabs-pane summary::marker,
+.commerce-product--view-mode-full .horizontal-tabs-pane summary::-webkit-details-marker {
+    display: none !important;
+}
+/* Текст описания */
+.commerce-product--view-mode-full .field--name-body p {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+    color: rgba(0, 0, 0, 0.8) !important;
+    margin-bottom: 15px !important;
+}
+
+/* =========================================
+   1. СТИЛИ ДЛЯ SLICK SLIDER (Только полная карточка)
+   ========================================= */
+.commerce-product--view-mode-full .field--name-field-image-product-view {
+    position: relative !important;
+}
+.commerce-product--view-mode-full .field--name-field-image-product-view .slick-arrow {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background: rgba(255, 255, 255, 0.8) !important;
+    border: 1px solid #eee !important;
+    border-radius: 50% !important;
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 20px !important;
+    color: #000 !important;
+    z-index: 10 !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+.commerce-product--view-mode-full .field--name-field-image-product-view .slick-prev { left: 10px !important; }
+.commerce-product--view-mode-full .field--name-field-image-product-view .slick-next { right: 10px !important; }
+.commerce-product--view-mode-full .field--name-field-image-product-view .slick-arrow:hover { background: #fff !important; }
+
+/* =========================================
+   2. ОТКЛЮЧАЕМ СЧЕТЧИК В АКЦИЯХ И КАТАЛОГЕ
+   ========================================= */
+/* Прячем везде (Акции, Каталог и т.д.) */
+.commerce-order-item-add-to-cart-form .plm-group,
+.commerce-order-item-add-to-cart-form .field--name-quantity,
+.commerce-order-item-add-to-cart-form .form-item-quantity-0-value {
+    display: none !important;
+}
+/* Возвращаем ТОЛЬКО внутри полной карточки товара */
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .plm-group {
+    display: inline-flex !important;
+}
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .field--name-quantity,
+.commerce-product--view-mode-full .commerce-order-item-add-to-cart-form .form-item-quantity-0-value {
+    display: block !important;
+}
+
+/* =========================================
+   3. ЖИРНЫЙ ТЕКСТ ДЛЯ РАЗМЕРА И РОСТА
+   ========================================= */
+.commerce-product--view-mode-full .field--name-field-razmer-buketa .field__item,
+.commerce-product--view-mode-full .field--name-field-rost-cvetka .field__item {
+    font-weight: 700 !important;
+    color: #000 !important;
+}
+
+/* =========================================
+   4. ОПИСАНИЕ ТОВАРА (Скрываем табы и делаем дизайн)
+   ========================================= */
+/* Прячем верхний ряд кнопок табов Друпала */
+.commerce-product--view-mode-full .horizontal-tabs-list {
+    display: none !important;
+}
+/* Убиваем серую рамку, фон и отступы у системных контейнеров */
+.commerce-product--view-mode-full .horizontal-tabs,
+.commerce-product--view-mode-full .horizontal-tabs-panes,
+.commerce-product--view-mode-full .horizontal-tabs-pane {
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+/* Искусственно создаем заголовок "ОПИСАНИЕ" */
+.commerce-product--view-mode-full .field--name-body::before {
+    content: "ОПИСАНИЕ";
+    display: block !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 400 !important;
+    color: #000 !important;
+    margin-bottom: 20px !important;
+    text-transform: uppercase !important;
+}
+/* Настраиваем сам текст описания */
+.commerce-product--view-mode-full .field--name-body p,
+.commerce-product--view-mode-full .field--name-body {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 20px !important;
+    line-height: 1.6 !important;
+    color: rgba(0, 0, 0, 0.8) !important;
+    margin-top: 0 !important;
+}
+
+/* =========================================
+   ГЛАВНЫЙ СЛАЙДЕР (По макету из Figma)
+   ========================================= */
+
+/* Обертка каждого слайда становится якорем для текста */
+.view-id-slayder .views-row .ds-1col {
+    position: relative !important;
+    display: block !important;
+}
+
+/* Настраиваем саму картинку фона */
+.view-id-slayder .field--name-field-image img {
+    width: 100% !important;
+    height: 852px !important; /* Можно изменить высоту под макет */
+    object-fit: cover !important; 
+    display: block !important;
+    /* Убрали затемнение, так как теперь есть белая плашка для контраста */
+}
+
+/* Блок с текстом: полупрозрачное белое окошечко */
+.view-id-slayder .content.container {
+    position: absolute !important;
+    /* УБИРАЕМ ЦЕНТРИРОВАНИЕ */
+    top: auto !important; 
+    bottom: 5% !important; /* Регулируй это число, чтобы поднять/опустить от нижнего края */
+    left: 0 !important; 
+    
+    /* ОТМЕНЯЕМ СДВИГ ВВЕРХ */
+    transform: none !important; 
+    border-radius: 10px !important; 
+    margin: 0 !important; 
+    z-index: 10 !important;
+    
+    width: 90% !important;
+    max-width: 945px !important; 
+    background: rgba(255, 255, 255, 0.78) !important; 
+    backdrop-filter: blur(10px) !important; 
+    -webkit-backdrop-filter: blur(10px) !important; 
+    
+    /* Отступы внутри */
+    padding: 70px 40px 70px 10vw !important; 
+    
+    text-align: left !important; 
+    box-sizing: border-box !important;}
+/* =========================================
+   СКРЫВАЕМ ЛИШНИЙ МУСОР (Кнопку и цифры)
+   ========================================= */
+.view-id-slayder .field--name-field-slide-link,
+.view-id-slayder .field--name-field-poryadok-slayda {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    height: 0 !important;
+    width: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Стилизуем заголовок слайда */
+.view-id-slayder .field--name-field-slide-title p,
+.view-id-slayder .field--name-field-slide-title {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 42px !important; /* Сделали крупнее */
+    font-weight: 800 !important;
+    color: #1a1a1a !important; /* Темный цвет, как в макете */
+    text-transform: uppercase !important; /* Автоматически делаем все буквы заглавными */
+    margin-bottom: 25px !important;
+    line-height: 1.2 !important;
+}
+
+/* Стилизуем описание слайда */
+.view-id-slayder .field--name-body p,
+.view-id-slayder .field--name-body {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 20px !important;
+    color: #333333 !important; /* Темно-серый цвет */
+    margin-bottom: 35px !important;
+    line-height: 1.6 !important;
+    text-shadow: none !important; /* Убрали тень, на белом она грязно смотрится */
+}
+
+/* Стилизуем кнопку (в слоях видел "Подобрать/Подробнее") */
+.view-id-slayder .field--name-field-slide-link a {
+    display: inline-block !important;
+    padding: 14px 50px !important;
+    background: transparent !important; 
+    color: #E25446 !important; /* Твой фирменный цвет */
+    border: 1px solid #E25446 !important;
+    text-decoration: none !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    border-radius: 30px !important; 
+    transition: all 0.3s ease !important;
+}
+
+.view-id-slayder .field--name-field-slide-link a:hover {
+    background: #E25446 !important; 
+    color: #ffffff !important;
+    transform: translateY(-2px) !important; /* Легкий прыжок при наведении */
+}
+
+/* Твой кусок с плюсами/минусами (оставил как было) */
+.commerce-product--view-mode-full .field--name-quantity .btn-plus,
+.commerce-product--view-mode-full .field--name-quantity .btn-minus {
+    display: none !important;
+}
+/* =========================================
+   СТРАНИЦА КАТАЛОГА (Карточки категорий)
+   ========================================= */
+
+/* Делаем отступы между карточками в сетке */
+.view-id-catalog .views-row {
+    margin-bottom: 30px !important;
+}
+
+/* Превращаем карточку в Flex-контейнер */
+.view-id-catalog .taxonomy-term {
+    display: flex !important;
+    flex-direction: column !important;
+    background: #ffffff !important;
+    border-radius: 10px !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05) !important; /* Легкая тень */
+    overflow: hidden !important;
+    height: 100% !important; /* Чтобы все карточки в ряду были одной высоты */
+    transition: all 0.3s ease !important;
+}
+
+/* Эффект при наведении на карточку категории */
+.view-id-catalog .taxonomy-term:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12) !important;
+    transform: translateY(-5px) !important; /* Слегка приподнимается */
+}
+
+/* 1. Картинка (поднимаем наверх) */
+.view-id-catalog .taxonomy-term .content {
+    order: 1 !important; /* Ставим картинку первой */
+    width: 100% !important;
+}
+
+.view-id-catalog .field--name-field-izobrazhenie-kategorii img {
+    width: 100% !important;
+    height: 350px !important; /* Фиксируем высоту, чтобы сетка была ровной */
+    object-fit: cover !important; /* Картинка красиво обрезается, не сплющиваясь */
+    border-radius: 10px 10px 0 0 !important;
+    display: block !important;
+}
+
+/* 2. Заголовок (опускаем вниз) */
+.view-id-catalog .taxonomy-term h2 {
+    order: 2 !important; /* Ставим текст под картинку */
+    margin: 20px 0 !important;
+    padding: 0 15px !important;
+    text-align: center !important;
+}
+
+/* Стилизуем сам текст названия (Manrope) */
+.view-id-catalog .taxonomy-term h2 a {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 22px !important;
+    font-weight: 600 !important;
+    color: #000000 !important;
+    text-decoration: none !important;
+    transition: color 0.3s ease !important;
+}
+
+/* Цвет текста при наведении */
+.view-id-catalog .taxonomy-term h2 a:hover {
+    color: #E25446 !important; /* Твой фирменный коралловый/красный цвет */
+}
+
+/* =========================================
+   СТРАНИЦА КОРЗИНЫ (Стилизация таблицы и итогов)
+   ========================================= */
+
+/* 1. Общие стили таблицы корзины */
+.view-commerce-cart-form .table-responsive {
+    background: #ffffff !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
+    padding: 20px !important;
+    margin-bottom: 30px !important;
+}
+
+.view-commerce-cart-form table.table {
+    margin-bottom: 0 !important;
+    border-collapse: separate !important;
+    border-spacing: 0 15px !important; /* Делаем отступы между строками товаров */
+}
+
+/* Скрываем системные полосатые фоны от Bootstrap */
+.view-commerce-cart-form table.table-striped tbody tr:nth-of-type(odd) {
+    background-color: transparent !important;
+}
+
+/* 2. Заголовки таблицы */
+.view-commerce-cart-form table thead th {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    color: #888888 !important;
+    text-transform: uppercase !important;
+    border-bottom: 1px solid #eeeeee !important;
+    border-top: none !important;
+    padding-bottom: 15px !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* 3. Строка с товаром (Ячейки) */
+.view-commerce-cart-form table tbody td {
+    vertical-align: middle !important;
+    border-top: none !important;
+    border-bottom: 1px solid #f5f5f5 !important;
+    padding: 20px 10px !important;
+}
+
+/* Стили картинки в корзине */
+.view-commerce-cart-form .views-field-field-image-product-view img {
+    border-radius: 8px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+}
+
+/* Название товара */
+.view-commerce-cart-form .views-field-title a {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 18px !important;
+    color: #000000 !important;
+    text-decoration: none !important;
+    transition: color 0.3s ease !important;
+}
+
+.view-commerce-cart-form .views-field-title a:hover {
+    color: #E25446 !important;
+}
+
+/* Цена и Итого */
+.view-commerce-cart-form .views-field-unit-price__number,
+.view-commerce-cart-form .views-field-total-price__number {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 18px !important;
+    color: #000000 !important;
+}
+
+/* 4. Кнопка "Удалить" */
+.view-commerce-cart-form .delete-order-item {
+    background: transparent !important;
+    border: none !important;
+    color: #999999 !important;
+    font-size: 14px !important;
+    text-decoration: underline !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    transition: color 0.3s ease !important;
+}
+
+.view-commerce-cart-form .delete-order-item:hover {
+    color: #E25446 !important;
+    background: transparent !important;
+}
+
+/* 5. Блок с итоговой суммой (Total) */
+.view-commerce-cart-form [data-drupal-selector="order-total-summary"] {
+    background: #f9f9f9 !important;
+    border-radius: 12px !important;
+    padding: 30px !important;
+    margin-bottom: 30px !important;
+    text-align: right !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.order-total-line {
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+    margin-bottom: 15px !important;
+    font-size: 16px !important;
+    color: #666666 !important;
+}
+
+.order-total-line-label {
+    margin-right: 20px !important;
+}
+
+/* Главная итоговая сумма */
+.order-total-line__total {
+    border-top: 1px solid #dddddd !important;
+    padding-top: 15px !important;
+    font-weight: 700 !important;
+    font-size: 24px !important;
+    color: #000000 !important;
+}
+
+/* 6. Кнопки в самом низу (Обновить и Оформить) */
+.view-commerce-cart-form .form-actions {
+    display: flex !important;
+    justify-content: flex-end !important;
+    gap: 20px !important;
+    margin-top: 20px !important;
+}
+
+/* Кнопка "Оформление заказа" */
+.view-commerce-cart-form #edit-checkout {
+    background: #E25446 !important; /* Твой фирменный цвет */
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 50px !important;
+    padding: 15px 40px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    text-transform: uppercase !important;
+    box-shadow: 0 4px 15px rgba(226, 84, 70, 0.3) !important;
+    transition: all 0.3s ease !important;
+}
+
+.view-commerce-cart-form #edit-checkout:hover {
+    background: #c94436 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 20px rgba(226, 84, 70, 0.4) !important;
+}
+
+/* Кнопка "Обновить корзину" (Делаем ее контурной, чтобы не отвлекала от главной) */
+.view-commerce-cart-form #edit-submit {
+    background: transparent !important;
+    color: #888888 !important;
+    border: 1px solid #cccccc !important;
+    border-radius: 50px !important;
+    padding: 15px 30px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+.view-commerce-cart-form #edit-submit:hover {
+    color: #000000 !important;
+    border-color: #999999 !important;
+}
+
+/* =========================================
+   ВЫПАДАЮЩЕЕ МЕНЮ (DROPDOWN) ДЛЯ ШАПКИ
+   ========================================= */
+
+/* Делаем родителя относительным, чтобы позиционировать подменю */
+.nav-item.dropdown {
+    position: relative !important;
+}
+
+/* Скрываем выпадающее меню по умолчанию */
+.nav-item.dropdown .dropdown-menu {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    
+    /* Обнуляем вертикальный отступ сетки, чтобы контролировать его через padding */
+    gap: 0px 40px !important; 
+    
+    /* Оставляем общие отступы плашки */
+    padding: 18px 22px !important; 
+    
+    /* ... остальные твои стили (background, position и т.д.) ... */
+    visibility: hidden !important;
+    opacity: 0 !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 50% !important;
+    transform: translateX(-50%) translateY(10px) !important;
+    background: rgba(240, 207, 203, 0.95) !important;
+    backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(240, 207, 203, 0.84) !important;
+    border-radius: 8px !important;
+    min-width: 300px !important;
+    transition: all 0.3s ease !important;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+    visibility: visible !important;
+    opacity: 1 !important;
+    transform: translateX(-50%) translateY(0) !important;
+}
+
+/* Стили для ссылок внутри */
+.nav-item.dropdown .dropdown-menu .dropdown-item {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important; /* 16px обычно лучше для Manrope в меню */
+    
+    /* Убираем гигантский padding, оставляем минимальный для кликабельности */
+    padding: 0px 0 !important;
+    
+    font-weight: 400 !important; 
+    color: #333 !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease !important;
+    text-align: left; /* Выравнивание текста внутри колонки */
+}
+
+.nav-item.dropdown .dropdown-menu .dropdown-item:hover {
+    color: #E25446 !important; /* Фирменный красный при наведении */
+    background: transparent !important; /* Убиваем синий фон Bootstrap */
+}
+
+/* Прячем дефолтную стрелочку Bootstrap у пункта "Цветы" (если она не нужна) */
+.nav-link.dropdown-toggle::after {
+    display: none !important;
+}
+
+/* =========================================
+   КАТАЛОГ КАТЕГОРИЙ (Плитка на /catalog)
+   ========================================= */
+
+/* Делаем каждую колонку гибкой, чтобы менять порядок элементов */
+.view-id-catalog .views-row {
+    margin-bottom: 40px !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* 1. КАРТИНКА (Ставим её наверх через order) */
+.view-id-catalog .views-field-field-izobrazhenie-kategorii {
+    order: 1 !important; /* Картинка первая */
+}
+
+/* Обертка картинки: скругляем углы и прячем то, что вылезает при зуме */
+.view-id-catalog .views-field-field-izobrazhenie-kategorii a {
+    display: block !important;
+    overflow: hidden !important;
+    border-radius: 12px !important; /* Мягкие углы */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05) !important; /* Легкая тень */
+}
+
+/* Сама картинка: задаем жесткую высоту, чтобы все карточки были ровными */
+.view-id-catalog .views-field-field-izobrazhenie-kategorii img {
+    width: 100% !important;
+    height: 320px !important; /* Высота всех картинок будет одинаковой */
+    object-fit: cover !important; /* Фото красиво обрезается, а не плющится */
+    transition: transform 0.4s ease !important; /* Плавность для анимации */
+}
+
+/* 2. НАЗВАНИЕ КАТЕГОРИИ (Ставим вниз) */
+.view-id-catalog .views-field-name {
+    order: 2 !important; /* Текст второй */
+    text-align: center !important;
+    padding-top: 15px !important;
+}
+
+/* Стилизуем ссылку-название */
+.view-id-catalog .views-field-name a {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    color: #333333 !important; /* Темно-серый цвет */
+    text-decoration: none !important;
+    text-transform: uppercase !important; /* Капсом смотрится дороже */
+    letter-spacing: 0.5px !important;
+    transition: color 0.3s ease !important;
+}
+
+/* 3. ЭФФЕКТЫ ПРИ НАВЕДЕНИИ МЫШИ НА ВСЮ КАРТОЧКУ */
+
+/* Картинка плавно увеличивается */
+.view-id-catalog .views-row:hover .views-field-field-izobrazhenie-kategorii img {
+    transform: scale(1.05) !important; 
+}
+
+/* Текст красится в твой фирменный красный */
+.view-id-catalog .views-row:hover .views-field-name a {
+    color: #E25446 !important; 
+}
+
+#block-vesta-theme-page-title .field--name-title {
+    display: none !important;
+}
+
+/* Скрываем старый текстовый блок с телефоном и почтой, 
+   чтобы он не дублировал данные из нового шаблона */
+#block-vesta-theme-bloknastranicekontakty {
+    display: none !important;
+}
+
+/* Контейнер для всех строк */
+.view-id-uslugi .view-content {
+    display: flex;
+    flex-wrap: wrap; /* Чтобы на мобилках переносились */
+    gap: 20px;       /* Расстояние между карточками */
+    justify-content: flex-start; /* Выравнивание по левому краю */
+}
+
+/* Настройка каждой карточки (строки) */
+.view-id-uslugi .views-row {
+    flex: 0 1 calc(25% - 20px); /* 3 карточки в ряд (минус отступ) */
+    min-width: 280px;               /* Чтобы карточки не становились слишком узкими */
+    margin-bottom: 20px;
+}
+
+/* Для планшетов (2 в ряд) */
+@media (max-width: 992px) {
+    .view-id-uslugi .views-row {
+        flex: 0 1 calc(50% - 20px);
+    }
+}
+
+/* Для телефонов (1 в ряд) */
+@media (max-width: 576px) {
+    .view-id-uslugi .views-row {
+        flex: 0 1 100%;
+    }
+}
+/* Скрываем заголовок только на главной странице */
+.path-frontpage .field--name-node-title h1 {
+    display: none !important;
+}
+
+/* Если остается лишний отступ сверху, можно обнулить его у блока */
+.path-frontpage #block-vesta-theme-page-title {
+    margin-bottom: 0;
+    padding: 0;
+}
+
+/* Скрываем поле заголовка именно на главной странице */
+.path-frontpage .field--name-title {
+    display: none !important;
+}
+
+/* На всякий случай, если он обернут в заголовок блока */
+.path-frontpage .page-title, 
+.path-frontpage h1.page-title {
+    display: none !important;
+}
+/* Убираем гигантский отступ только для самого первого заголовка в главном контенте */
+.wrapper_contacts .col-lg-5 .block-title {
+    margin-top: 40px; 
+}
+.wrapper_contacts .block-title {
+    margin-top: 20px !important;  
+    margin-bottom: 45px !important;  
+    margin-left: 59px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 40px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    color: #000 !important;
+    text-align: left !important;
+    border: none !important;
+}
+/* ========================================= */
+/* СТРАНИЦА "О НАС" (ABOUT)                  */
+/* ========================================= */
+
+/* 1. Главный заголовок (H1) */
+#block-vesta-theme-page-title h1 {
+    font-family: 'Manrope', sans-serif !important;
+    /* Тут можно добавить font-size: 36px !important; если он сейчас слишком мелкий/крупный */
+}
+
+/* 2. Подложка для текста: наш фирменный градиент */
+.view-id-about .node--type-about {
+    /* Тот самый пудровый градиент из каталога */
+    background: linear-gradient(0deg, #FFFFFF 0%, #E6B2AB 30%, rgba(255, 255, 255, 0.96) 100%) !important;
+    padding: 40px !important; /* Даем тексту много "воздуха" по краям */
+    border-radius: 15px !important; /* Скругляем углы плашки */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important; /* Мягкая тень для объема */
+    margin-bottom: 40px !important;
+}
+
+/* 3. Сам текст статьи: Manrope, 16px и удобный интервал */
+.view-id-about .node--type-about .field--name-body p {
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.7 !important; /* Увеличенный межстрочный интервал для легкого чтения */
+    color: #303030 !important; /* Приятный темный цвет (не чистый черный, чтобы глаза не уставали) */
+    margin-bottom: 15px !important;
+}
+
+
+/* АДАПТИВ */ 
+
+/* --- АДАПТИВ ТАБОВ (РАЗДЕЛЫ КАТАЛОГА) --- */
+@media (max-width: 992px) {
+    .view-razdely-kataloga-tabs .item-list ul {
+        display: flex;
+        flex-wrap: nowrap; /* Запрещаем перенос строк */
+        overflow-x: auto;  /* Включаем горизонтальный скролл */
+        -webkit-overflow-scrolling: touch; /* Плавный скролл на iOS */
+        padding-bottom: 10px; /* Место под ползунок (если браузер его рисует) */
+        gap: 15px; /* Расстояние между табами */
+    }
+    
+    .view-razdely-kataloga-tabs .item-list ul li {
+        white-space: nowrap; /* Чтобы текст внутри таба не переносился на 2 строчки */
+    }
+    
+    /* Прячем системный ползунок скролла для красоты (опционально) */
+    .view-razdely-kataloga-tabs .item-list ul::-webkit-scrollbar {
+        height: 4px;
+    }
+    .view-razdely-kataloga-tabs .item-list ul::-webkit-scrollbar-thumb {
+        background-color: #F0CFCB; 
+        border-radius: 10px;
+    }
+}
+
+
+
+
+
+/* =================================================al
+   МАСШТАБИРУЕМАЯ СЕТКА (ADAPTIVE SYSTEM)
+   ================================================== */
+
+/* 0. Ультра-широкие экраны (1400px и выше) */
+@media (min-width: 1400px) {
+    .container, .wrapper .container {
+        max-width: 1320px !important; /* Делаем контент чуть шире, чем стандартные 1200 */
+    }
+    .block-views-exposed-filter-blocktovary-page-1 fieldset.fieldgroup {
+    width: 663px !important;
+    height: 275px !important;
+    max-width: none !important; /* Убиваем возможные ограничения от базовой темы */
+    box-sizing: border-box !important; /* Чтобы внутренние отступы не ломали наши 663px */
+}
+
+/* На всякий случай выравниваем кнопку "Подобрать", чтобы она красиво висела под ними */
+.block-views-exposed-filter-blocktovary-page-1 .form-actions {
+    width: 100% !important;
+    text-align: center !important;
+    margin-top: 20px !important;
+}
+}
+
+/* 1. Диапазон: от 992px до 1200px (Ноутбуки) */
+@media (max-width: 1200px) {
+    /* FLOWER PICTURE */
+    /* 1. Уменьшаем составной заголовок */
+    .block-content--type-o-nas .title-light,
+    .block-content--type-o-nas .title-bold {
+        font-size: 20px !important; /* Уменьшаем размер (было, скорее всего, 40px+) */
+        line-height: 1.2 !important;
+    }
+
+    /* 2. Делаем основной текст компактнее */
+    .block-content--type-o-nas .field--name-body p,
+    .block-content--type-o-nas .field--name-body span {
+        max-width: 300px !important;
+        font-size: 12px !important;  
+        line-height: 1.35 !important;
+    }
+
+    /* 3. "Двигаем" текст влево, увеличивая отступ между колонками */
+    .block-content--type-o-nas .col-lg-6:first-child {
+        padding-right: 0px !important; /* Создаем воздух между текстом и фото */
+    }
+
+    .block-content--type-o-nas .field--name-field-izobrazhenie {
+        display: flex !important;
+        justify-content: flex-end !important; /* Толкаем всё содержимое вправо */
+        width: 100% !important;
+    }
+    /* 4. Аккуратно сжимаем картинку и прижимаем её к правому краю */
+    .block-content--type-o-nas .field--name-field-izobrazhenie img {
+        max-width: 90% !important; /* Картинка займет только 85% своей колонки */
+        height: auto !important;
+        margin-top: auto !important;
+        margin-left: auto !important; /* Толкаем её вправо */
+        display: block !important;
+    }
+    
+    /* Делаем кнопку чуть меньше */
+    .block-content--type-o-nas .field--name-field-ssylka a {
+        font-size: 14px !important;
+        padding: 10px 25px !important;
+    }
+    /* Уменьшаем шрифты с 40 до 35px, как в твоем видео */
+    .block-title { font-size: 35px !important; }
+    /* filter i kartochki */
+    .view-id-razdely_kataloga_tabs .view-content {
+        display: flex !important;
+        flex-wrap: nowrap !important; /* Запрещаем перенос строк */
+        overflow-x: auto !important; /* Включаем горизонтальную прокрутку */
+        -webkit-overflow-scrolling: touch; /* Плавный скролл для iPhone/iPad */
+        gap: 10px; /* Расстояние между кнопками */
+        padding-bottom: 10px; /* Отступ снизу, чтобы скроллбар не наезжал */
+        
+        /* Прячем визуальную полосу прокрутки, чтобы было эстетично */
+        scrollbar-width: none; 
+        -ms-overflow-style: none;
+    }
+    .view-id-razdely_kataloga_tabs .view-content::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .view-id-razdely_kataloga_tabs .views-row {
+        flex: 0 0 auto !important; /* Не даем табам сплющиваться */
+        width: auto !important;
+    }
+    .view-id-tovary .view-content.row {
+        grid-template-columns: repeat(3, 1fr); 
+    }
+        .block-views-exposed-filter-blocktovary-page-1 fieldset.fieldgroup {
+    height: 275px !important;
+    max-width: none !important; /* Убиваем возможные ограничения от базовой темы */
+    box-sizing: border-box !important; /* Чтобы внутренние отступы не ломали наши 663px */
+}
+/* ========================================= */
+    /* УСЛУГИ: 2 КОЛОНКИ НА ПЛАНШЕТАХ И НОУТБУКАХ*/
+    /* ========================================= */
+    
+    /* 1. Обращаемся к обертке карточек и делаем из нее сетку */
+    .view-id-uslugi .view-content {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important; /* Строго 2 одинаковые колонки */
+        gap: 20px !important; /* Воздух между карточками (по вертикали и горизонтали) */
+    }
+
+    /* 2. Настраиваем саму карточку, чтобы она не сопротивлялась */
+    .view-id-uslugi .views-row {
+        width: 100% !important; /* Занимает все место внутри своей ячейки сетки */
+        max-width: 100% !important;
+        margin: 0 !important; /* Убиваем старые отступы */
+        padding: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 3. Картинки: делаем так, чтобы они масштабировались и не плющились */
+    .view-id-uslugi .node--type-usluga img {
+        width: 100% !important;
+        height: auto !important;
+        object-fit: cover !important; /* Картинка будет красиво заполнять ширину без искажений пропорций */
+        border-radius: 8px !important; /* На скрине видно легкое скругление, восстанавливаем его */
+    }
+    
+    /* 4. Кнопки "Подробнее": растягиваем на всю ширину карточки для красоты на тач-устройствах */
+    .view-id-uslugi .group-down a.btn {
+        width: 100% !important;
+        text-align: center !important;
+        box-sizing: border-box !important;
+        margin-top: 10px !important;
+    }
+    /* ========================================= */
+    /* ТИСКИ ДЛЯ КАРТОЧЕК УСЛУГ (чтобы не брыкались) */
+    /* ========================================= */
+
+    /* 1. Запрещаем самой карточке вылазить за пределы ячейки сетки */
+    .view-id-uslugi .views-row,
+    .view-id-uslugi .node--type-usluga {
+        min-width: 0 !important; /* КРИТИЧЕСКИЙ ХАК ДЛЯ GRID: отключает распирание контентом */
+        width: 100% !important;
+        overflow: hidden !important; /* Обрезаем все, что пытается вылезти */
+    }
+
+    /* 2. Укрощаем картинки: сносим хардкод 317px */
+    .view-id-uslugi .node--type-usluga .group-up,
+    .view-id-uslugi .node--type-usluga .group-img,
+    .view-id-uslugi .node--type-usluga .media,
+    .view-id-uslugi .node--type-usluga img {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+    
+    /* 3. Подгоняем картинки по высоте, чтобы карточки были ровными */
+    .view-id-uslugi .node--type-usluga img {
+        height: 250px !important; /* Можешь покрутить эту цифру (200px, 300px), чтобы смотрелось гармонично */
+        object-fit: cover !important;
+    }
+
+    /* 4. Защищаем текстовые блоки (заголовок и цена) от вылезания */
+    .view-id-uslugi .node--type-usluga .group-down,
+    .view-id-uslugi .node--type-usluga .field--name-node-title a,
+    .view-id-uslugi .node--type-usluga .field--name-field-stoimost {
+        max-width: 100% !important;
+        white-space: normal !important; /* Разрешаем тексту переноситься на 2 строчки */
+        word-wrap: break-word !important; /* Переносим длинные слова */
+    }
+}
+
+/* 2. Диапазон: от 768px до 992px (Планшеты) */
+@media (max-width: 992px) {
+    .block-title { font-size: 30px !important; }
+    #header .wr-navigation .row {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Вытаскиваем Поиск и Корзину ПЕРЕД меню, прямо под кнопку звонка */
+    #header .col-cart-search {
+        order: -1; /* Поднимаем наверх */
+        width: 100% !important;
+        justify-content: flex-end !important; /* Прижимаем вправо, как и звонок */
+        padding-right: 15px; /* Отступ от края экрана */
+        margin-top: 10px;
+        margin-bottom: 10px;
+        gap: 15px; /* Расстояние между корзиной и лупой */
+    }
+
+    /* Само меню уходит вниз под иконки */
+    #header .col-nav {
+        order: 2;
+        width: 100% !important;
+        padding-left: 0 !important;
+        justify-content: center !important;
+    }
+    /* Включаем мобильную шапку здесь */
+
+    /* Blok o nas(flower picture) */
+    .block-content--type-o-nas.row {
+        display: flex !important;
+        flex-direction: row !important; /* Выстраиваем строго в линию */
+        flex-wrap: nowrap !important;   /* Запрещаем перенос колонок! */
+        align-items: flex-start !important; /* Центрируем по вертикали (или flex-start, если нужно по верхнему краю) */
+    }
+
+    /* 2. Левая колонка (Текст) — отдаем ей 65% экрана */
+    .block-content--type-o-nas > .col-lg-6:first-child {
+        width: 65% !important;
+        flex: 0 0 65% !important;
+        max-width: 65% !important;
+        padding-right: 15px !important; /* Отступ от картинки */
+    }
+
+    /* 3. Правая колонка (Картинка) — отдаем оставшиеся 35% экрана */
+    .block-content--type-o-nas > .col-lg-6:last-child {
+        width: 35% !important;
+        flex: 0 0 35% !important;
+        max-width: 35% !important;
+        display: flex !important;
+        justify-content: flex-end !important; /* Жестко прижимаем картинку к правому краю */
+        padding-left: 0 !important;
+    }
+
+    /* 4. Настраиваем саму картинку, чтобы она не сломала верстку */
+    .block-content--type-o-nas .field--name-field-izobrazhenie img {
+        max-width: 100% !important; /* Занимает доступное место в своих 35% */
+        height: auto !important;
+        object-fit: contain !important; 
+    }
+
+    /* 5. Делаем текст еще мельче, чтобы он влез в узкую колонку на телефонах */
+    .block-content--type-o-nas .title-light,
+    .block-content--type-o-nas .title-bold {
+        font-size: 20px !important;
+    }
+    .block-content--type-o-nas .field--name-body p {
+        font-size: 12px !important;
+        line-height: 1.3 !important;
+    }
+    .block-content--type-o-nas .field--name-field-ssylka a {
+        padding: 8px 15px !important;
+        font-size: 12px !important;
+    }
+    .view-id-tovary .view-content.row {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 15px !important;
+    }
+    /* Акции */
+    /* 1. Освобождаем место для стрелок по бокам, чтобы они не перекрывали товары */
+    .view-display-id-block_3 .slick-list {
+        margin: 0 25px !important; /* Делаем отступы справа и слева от карусели */
+    }
+    .view-display-id-block_3 .slick-prev { left: -10px !important; z-index: 10; }
+    .view-display-id-block_3 .slick-next { right: -10px !important; z-index: 10; }
+
+    /* 2. Добавляем "воздух" между слайдами (у Slick по умолчанию они слипаются) */
+    .view-display-id-block_3 .slick-slide {
+        padding: 0 5px !important;
+    }
+
+    /* 3. Укрощаем картинку Blazy, чтобы не рвала слайд вширь */
+    .view-display-id-block_3 .product-card .media__element,
+    .view-display-id-block_3 .product-card img {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        object-fit: cover !important;
+    }
+
+    /* 4. Убираем лишние отступы внутри самой белой карточки */
+    .view-display-id-block_3 .product-card {
+        padding: 8px !important;
+        height: 50% !important;
+    }
+
+    /* 5. Экстремально сжимаем шрифты для узких слайдов */
+    .view-display-id-block_3 .product-title a { font-size: 11px !important; line-height: 1.1 !important; }
+    .view-display-id-block_3 .current-price { font-size: 13px !important; font-weight: bold !important; }
+    .view-display-id-block_3 .old-price { font-size: 10px !important; }
+    .view-display-id-block_3 .product-badges .field__item { padding: 2px 4px !important; font-size: 9px !important; }
+
+    /* 6. Кнопки и количество выстраиваем в ровную колонку */
+    .view-display-id-block_3 .group-btn {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 4px !important;
+        margin-top: 5px !important;
+    }
+    .view-display-id-block_3 .btn-more-wrapper a, 
+    .view-display-id-block_3 .form-submit.btn {
+        width: 100% !important;
+        padding: 5px !important;
+        font-size: 10px !important;
+        text-align: center !important;
+        margin: 0 !important;
+    }
+
+    /* 7. Масштабируем блок плюса/минуса, скрываем текст "Количество" */
+    .view-display-id-block_3 .plm-group {
+        transform: scale(0.7) !important;
+        transform-origin: left center !important;
+        margin-bottom: 2px !important;
+    }
+    .view-display-id-block_3 .form-item-quantity-0-value label { display: none !important; }
+    /* 1. Главный контейнер формы: заставляем всё внутри выстроиться в колонку */
+    .block-views-exposed-filter-blocktovary-page-1 .form--inline {
+        display: flex !important;
+        flex-direction: column !important; /* Строго друг под другом */
+        width: 100% !important;
+        gap: 20px !important; /* Отступ между первым и вторым вопросом */
+    }
+
+    /* 2. Убиваем фиксированную ширину 663px у рамок (fieldset) */
+    .block-views-exposed-filter-blocktovary-page-1 fieldset.fieldgroup {
+        flex: 0 0 100% !important;     /* Растягиваем на всю доступную ширину */
+        max-width: 100% !important; 
+        width: 100% !important;
+        margin: 0 !important; /* Убиваем боковые отступы, из-за которых блок съезжал */
+        box-sizing: border-box !important;
+    }
+    
+    /* Опционально: если на планшете сама форма всё равно слишком широкая */
+    .block-views-exposed-filter-blocktovary-page-1 {
+        width: 90% !important;
+        max-width: 600px !important;
+        margin: 0 auto !important; /* Центрируем */
+    }
+}
+
+/* 3. Диапазон: от 575px до 768px (Большие телефоны) */
+@media (max-width: 768px) {
+/* 1. Задаем новую высоту 600px для всех оберток слайдера */
+    .view-id-slayder .slick-track,
+    .view-id-slayder .slick-list,
+    .view-id-slayder .views-row {
+        height: 500px !important; 
+    }
+
+    /* 2. Заставляем картинку заполнять 600px без сплющивания (обрезает края) */
+    .view-id-slayder .image-style-slider {
+        height: 500px !important;
+        width: 100% !important;
+        object-fit: cover !important; 
+        object-position: center !important; 
+    }
+
+    /* 3. Готовим родителя, чтобы текст никуда не "улетел" */
+    .view-id-slayder .ds-1col {
+        position: relative;
+        height: 100%;
+    }
+
+    /* 4. Наш классический прямоугольник (слева и внизу) */
+    .view-id-slayder .content.container {
+        position: absolute !important;
+        bottom: 30px !important;     /* Слегка приподняли, т.к. высота теперь больше */
+        left: 15px !important;       /* Прижат влево */
+        transform: none !important;  
+        
+        width: auto !important;
+        max-width: 85% !important;   /* Чтобы не упирался в правый край */
+        padding: 20px !important;    /* Классические отступы */
+        
+        background: rgba(255, 255, 255, 0.9) !important; /* Строгий белый фон */
+        border-radius: 10px !important; /* Строгие углы */
+        margin: 0 !important;
+        z-index: 10;
+    }
+
+    /* 5. Уменьшаем заголовок под новый размер */
+    .view-id-slayder .field--name-field-slide-title,
+    .view-id-slayder .field--name-field-slide-title p,
+    .view-id-slayder .field--name-field-slide-title span {
+        font-size: 16px !important;  
+        line-height: 1.2 !important;
+        margin-bottom: 10px !important;
+    }
+
+    /* 6. Уменьшаем текст описания */
+    .view-id-slayder .field--name-body,
+    .view-id-slayder .field--name-body p,
+    .view-id-slayder .field--name-body span {
+        font-size: 10px !important;  
+        line-height: 1.4 !important;
+        margin-bottom: 15px !important;
+    }
+
+    /* 7. Кнопка "Подробнее" */
+    .view-id-slayder .field--name-field-slide-link a {
+        font-size: 14px !important;
+        padding: 10px 20px !important;
+        display: inline-block !important;
+    }
+    .block-title { font-size: 26px !important; }
+    /* Сокращаем отступы между блоками со 150px до 80px */
+
+    /*Flower Picture */
+    .block-content--type-o-nas > .col-lg-6:first-child {
+        padding-left: 0 !important; /* Убираем левый отступ колонки */
+        /* Если этого окажется мало, раскомментируй строку ниже, чтобы "вытащить" текст еще левее за счет отрицательного отступа: */
+        transform: translateX(-85px); 
+    
+        /* Вариант Б: Относительное позиционирование */
+        /* position: relative; */
+        /* left: -100px; */
+    }
+    .block-content--type-o-nas .field--name-body p,
+    .block-content--type-o-nas .field--name-body span {
+        font-size: 10px !important; /* Делаем меньше (было 12px) */
+        line-height: 1.25 !important;
+        max-width: 100% !important; /* Позволяем тексту занять всю доступную ширину своей колонки */
+    }
+           .block-content--type-o-nas .title-light,
+    .block-content--type-o-nas .title-bold {
+        font-size: 16px !important; /* Уменьшаем размер (было, скорее всего, 40px+) */
+        line-height: 1.2 !important;
+    }
+
+    .block-content--type-o-nas > .col-lg-6:first-child {
+        width: 60% !important;
+        flex: 0 0 60% !important;
+        max-width: 60% !important;
+    }
+    .block-content--type-o-nas > .col-lg-6:last-child {
+        width: 40% !important;
+        flex: 0 0 40% !important;
+        max-width: 40% !important;
+    }
+    /* filter i kartochki */
+    /* akcii */
+    /* 1. Отключаем смещение карусели и превращаем трек в flex-сетку */
+    .view-id-tovary.view-display-id-block_3 .slick-track {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        width: 100% !important;
+        transform: none !important; /* Убиваем скролл слайдера */
+        gap: 10px !important; /* Дырка между товарами */
+    }
+
+    /* 2. Убираем "ленту" слайдера, чтобы карточки могли падать на новую строку */
+    .view-id-tovary.view-display-id-block_3 .slick-list {
+        overflow: visible !important;
+        padding: 0 !important;
+        height: auto !important;
+    }
+
+    /* 3. Скрываем фейковые слайды (Slick делает их для бесконечной прокрутки) и стрелки */
+    .view-id-tovary.view-display-id-block_3 .slick-cloned,
+    .view-id-tovary.view-display-id-block_3 .slick-arrow {
+        display: none !important;
+    }
+
+    /* 4. ЖЕСТКО задаем размер слайдам (по 2 в ряд) и отменяем инлайн-ширину в 90px */
+    .view-id-tovary.view-display-id-block_3 .slick-slide {
+        width: calc(50% - 5px) !important; /* Ровно половина экрана минус половина gap */
+        flex: 0 0 calc(50% - 5px) !important;
+        float: none !important;
+        margin: 0 !important;
+        height: auto !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    /* 5. Настраиваем саму белую карточку и картинку внутри */
+    .view-id-tovary.view-display-id-block_3 .product-card {
+        padding: 8px !important;
+        height: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+    }
+    .view-id-tovary.view-display-id-block_3 .product-card .media__element,
+    .view-id-tovary.view-display-id-block_3 .product-card img {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        object-fit: cover !important;
+    }
+
+    /* 6. Ужимаем шрифты и кнопки под новый узкий размер */
+    .view-id-tovary.view-display-id-block_3 .product-title a { font-size: 11px !important; line-height: 1.1 !important; }
+    .view-display-id-block_3 .current-price { font-size: 12px !important; font-weight: bold !important; }
+    .view-id-tovary.view-display-id-block_3 .old-price { font-size: 10px !important; text-decoration: line-through; }
+    
+    .view-id-tovary.view-display-id-block_3 .group-btn {
+        margin-top: auto !important; /* Прижимает кнопки к самому низу карточки */
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 5px !important;
+    }
+    .view-id-tovary.view-display-id-block_3 .btn-more-wrapper a, 
+    .view-id-tovary.view-display-id-block_3 .form-submit.btn {
+        width: 100% !important; 
+        padding: 5px !important; 
+        font-size: 10px !important; 
+        margin: 0 !important; 
+        text-align: center !important;
+    }
+    
+    .view-id-tovary.view-display-id-block_3 .plm-group {
+        transform: scale(0.7) !important; 
+        transform-origin: left center !important; 
+        margin-bottom: 5px !important;
+    }
+    .view-id-tovary.view-display-id-block_3 .form-item-quantity-0-value label { display: none !important; }
+    .view-id-tovary.view-display-id-block_3 .product-badges .field__item { padding: 2px 4px !important; font-size: 9px !important; }
+    .view-id-tovary .product-card .group-img {
+        width: 100% !important;
+        max-width: 100% !important; /* Отменяем 317px */
+        height: auto !important;    /* Сносим те самые 416px! */
+        margin-bottom: 10px !important; /* Возвращаем небольшой отступ до заголовка */
+        
+        /* Идеальный трюк: задаем пропорции, чтобы все карточки были одной высоты, 
+           даже если сами фотки немного разные по размеру (3 ширины к 4 высоты) */
+        aspect-ratio: 3 / 4 !important; 
+        overflow: hidden !important; 
+    }
+    /* ========================================= */
+    /* 1. ЦЕНЫ: ОДНА ПОД ДРУГОЙ И МЕНЬШЕ         */
+    /* ========================================= */
+    .view-id-tovary.view-display-id-block_3 .product-prices {
+        display: flex !important;
+        flex-direction: column !important; /* Ставим строго вертикально */
+        align-items: center !important; /* Центрируем */
+        gap: 2px !important; /* Минимальное расстояние между ценами */
+        margin-bottom: 5px !important;
+    }
+    
+    /* Новая цена */
+    .view-id-tovary.view-display-id-block_3 .current-price,
+    .view-id-tovary.view-display-id-block_3 .current-price div {
+        font-size: 14px !important; /* Уменьшили кардинально */
+        line-height: 1 !important;
+        font-weight: bold !important;
+    }
+    
+    /* Старая цена (зачеркнутая) */
+    .view-id-tovary.view-display-id-block_3 .old-price,
+    .view-id-tovary.view-display-id-block_3 .old-price div {
+        font-size: 11px !important; /* Делаем совсем мелкой */
+        line-height: 1 !important;
+    }
+
+
+    /* ========================================= */
+    /* 2. КНОПКИ: В ОДИН РЯД И МИКРОСКОПИЧЕСКИЕ  */
+    /* ========================================= */
+    .view-id-tovary.view-display-id-block_3 .group-btn {
+        display: flex !important;
+        flex-direction: row !important; /* Возвращаем в одну линию! */
+        justify-content: space-between !important;
+        align-items: stretch !important;
+        gap: 4px !important; /* Дырка между кнопками */
+        width: 100% !important;
+        margin-top: auto !important; /* Прижимаем к низу карточки */
+    }
+    
+    /* Обертки кнопок и форма корзины: даем им равные права (по 50%) */
+    .view-id-tovary.view-display-id-block_3 .btn-cart-wrapper,
+    .view-id-tovary.view-display-id-block_3 .btn-more-wrapper,
+    .view-id-tovary.view-display-id-block_3 .btn-cart-wrapper form {
+        width: 100% !important;
+        display: flex !important;
+    }
+    
+    /* Сами кнопки */
+    .view-id-tovary.view-display-id-block_3 .btn-more-wrapper a, 
+    .view-id-tovary.view-display-id-block_3 .form-submit.btn {
+        width: 100% !important; 
+        padding: 5px 2px !important; /* Делаем отступы крошечными */
+        font-size: 9px !important; /* Экстремально мелкий шрифт, чтобы влезли слова */
+        margin: 0 !important; 
+        text-align: center !important;
+        white-space: nowrap !important; /* ЗАПРЕЩАЕМ словам переноситься на новую строку! */
+        border-radius: 4px !important;
+    }
+ /* 1. ГЛАВНЫЙ КОНТЕЙНЕР ФОРМЫ: вырубаем флекс, чтобы всё падало строго сверху вниз */
+    .block-views-exposed-filter-blocktovary-page-1 .form--inline {
+        display: block !important; /* Block надежнее флекса, элементы не улетят вправо */
+        width: 100% !important;
+    }
+
+    /* 2. РАДИО-КНОПКИ: ДЕЛАЕМ 2 СТОЛБИКА! (Это сожмет красные рамки в 2 раза по высоте) */
+    .block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper .form-radios {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important; /* Строго 2 колонки */
+        gap: 15px 5px !important; /* 15px отступ по вертикали, 5px по горизонтали */
+    }
+    
+    .block-views-exposed-filter-blocktovary-page-1 .form-item.form-type-radio {
+        margin: 0 !important; /* Сносим лишние марджины, сетка Grid сама всё расставит */
+        padding: 0 !important;
+    }
+
+    /* 3. КРАСНЫЕ РАМКИ (Вопросы): занимают всю ширину */
+    .block-views-exposed-filter-blocktovary-page-1 fieldset.fieldgroup {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 0 20px 0 !important; /* Отступ вниз до следующего вопроса */
+        height: auto !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 4. ОБЕРТКА КНОПКИ: убиваем баг с правой стороной и лишнюю красную рамку */
+    .block-views-exposed-filter-blocktovary-page-1 .form-actions {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-top: 10px !important;
+        border: none !important; /* Жестко убиваем красную рамку, если тема её накинула */
+        padding: 0 !important;
+        clear: both !important;
+    }
+
+    /* 5. САМА КНОПКА "ПОДОБРАТЬ": растягиваем на всю ширину */
+    .block-views-exposed-filter-blocktovary-page-1 #edit-submit-tovary {
+        display: block !important;
+        width: 100% !important;
+        padding: 14px 0 !important; /* Делаем её жирненькой, чтобы удобно жать */
+        font-size: 16px !important;
+        margin: 0 !important;
+    }
+    
+    /* Делаем шрифт категорий чуть мельче, чтобы в 2 столбика точно влезло */
+    .block-views-exposed-filter-blocktovary-page-1 label.option {
+        font-size: 11px !important;
+        white-space: normal !important; /* Разрешаем тексту переноситься, если он длинный */
+    }
+
+    /* ОТЗЫВЫ * /
+    /* ========================================= */
+    /* ЧИНИМ БЛОК ОБРАТНОЙ СВЯЗИ НА МОБИЛКАХ     */
+    /* ========================================= */
+/* 1. БЕЛАЯ ПОДЛОЖКА (Главный контейнер) */
+    .region-feedback {
+        background: rgba(255, 255, 255, 0.85) !important; /* Белый полупрозрачный фон */
+        border-radius: 15px !important;
+        padding: 30px 20px !important;
+        margin: 20px 15px !important;
+        display: flex !important; /* Включаем ФЛЕКС, чтобы работала сортировка */
+        flex-direction: column !important;
+        height: auto !important; /* Фон тянется за контентом */
+        position: relative !important;
+        z-index: 10 !important;
+        /* Сдвигаем влево! Меняй цифру (-50px, -80px, -100px), пока не встанет как надо */
+        transform: translateX(-200px) !important; 
+        /* На всякий случай обнуляем левый внешний отступ, чтобы он не сопротивлялся */
+        margin-left: 0 !important;
+    }
+
+    /* Убиваем старые костыли у внутренних блоков */
+    .region-feedback > .block {
+        width: 100% !important;
+        max-width: 100% !important;
+        position: static !important;
+        transform: none !important;
+        margin: 0 0 15px 0 !important; /* Отступ между заголовком, текстом и формой */
+        background: none !important;
+    }
+
+    /* 2. ПРАВИЛЬНЫЙ ПОРЯДОК БЛОКОВ СВЕРХУ ВНИЗ */
+    #block-vesta-theme-zagolovokobratnoysvyazi { order: 1 !important; }
+    #block-vesta-theme-tekstobratnoysvyazi { order: 2 !important; }
+    #block-vesta-theme-vebforma { order: 3 !important; margin-bottom: 0 !important; }
+
+    /* 3. ШРИФТЫ ЗАГОЛОВКА */
+    #block-vesta-theme-zagolovokobratnoysvyazi p,
+    #block-vesta-theme-zagolovokobratnoysvyazi span {
+        font-size: 20px !important;
+        line-height: 1.2 !important;
+        text-align: center !important;
+        font-weight: bold !important;
+        white-space: normal !important;
+    }
+
+    /* 4. ШРИФТЫ ТЕКСТА С БУЛЛИТАМИ */
+    #block-vesta-theme-tekstobratnoysvyazi p, 
+    #block-vesta-theme-tekstobratnoysvyazi span {
+        font-size: 15px !important;
+        line-height: 1.3 !important;
+        text-align: center !important;
+        margin-bottom: 10px !important;
+    }
+    #block-vesta-theme-tekstobratnoysvyazi ul {
+        padding-left: 20px !important;
+    }
+    #block-vesta-theme-tekstobratnoysvyazi li {
+        font-size: 13px !important;
+        line-height: 1.3 !important;
+        margin-bottom: 8px !important;
+        text-align: left !important;
+    }
+
+    /* 5. ВНЕШНИЙ ВИД ФОРМЫ (ИНПУТЫ И КНОПКА) */
+    .webform-submission-ostavte-svoi-kontakty-i-my-svyaz-form {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+    .webform-submission-ostavte-svoi-kontakty-i-my-svyaz-form .form-item {
+        margin: 0 !important;
+        width: 100% !important;
+    }
+
+    /* Инпуты делаем белыми, чтобы текст не сливался с розами на фоне */
+    #block-vesta-theme-vebforma .form-text,
+    #block-vesta-theme-vebforma .form-email {
+        width: 100% !important;
+        padding: 12px 15px !important;
+        font-size: 14px !important;
+        border-radius: 5px !important;
+        box-sizing: border-box !important;
+        background: #ffffff !important; 
+        border: 1px solid #ccc !important;
+        height: auto !important;
+    }
+    
+    /* Большая удобная кнопка "Отправить" */
+    #block-vesta-theme-vebforma .form-submit {
+        width: 100% !important;
+        padding: 15px !important;
+        font-size: 16px !important;
+        border-radius: 5px !important;
+        margin-top: 5px !important;
+    }
+
+    /* Мелкий текст согласия внизу */
+    .webform-submission-ostavte-svoi-kontakty-i-my-svyaz-form #edit-markup p {
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+        text-align: center !important;
+        margin-top: 5px !important;
+        opacity: 0.8 !important;
+    }
+    /* ========================================= */
+    /* 1. ПОДНИМАЕМ ВНУТРЯНКУ ФОРМЫ НАВЕРХ       */
+    /* ========================================= */
+    .region-feedback {
+        justify-content: flex-start !important; /* Жестко прижимаем всё к потолку белого блока */
+        min-height: 0 !important; /* Убиваем конскую высоту от темы, если она есть */
+        padding-top: 15px !important;
+    }
+    
+    #block-vesta-theme-zagolovokobratnoysvyazi {
+        /* Вот он, наш подъемный кран! 
+           Если -60px мало, смело ставь -90px или -110px, пока не встанет идеально */
+        margin-top: -505px !important; 
+    }
+
+    /* ========================================= */
+    /* 2. ВОЗВРАЩАЕМ ЦВЕТЫ В 2 КОЛОНКИ           */
+    /* ========================================= */
+    .view-id-tovary .view-content.row:not(.slick-slider) {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        margin-left: -5px !important;
+        margin-right: -5px !important;
+    }
+    
+    .view-id-tovary .view-content.row:not(.slick-slider) > .views-row {
+        width: 50% !important;
+        max-width: 50% !important;
+        flex: 0 0 50% !important;
+        padding: 0 5px !important;
+        box-sizing: border-box !important;
+        margin-bottom: 15px !important; /* Отступ между рядами карточек */
+    }
+    
+    /* Защита картинок, чтобы они не разрывали узкие колонки */
+    .view-id-tovary .view-content.row:not(.slick-slider) .product-card {
+        padding: 8px !important;
+    }
+    .view-id-tovary .view-content.row:not(.slick-slider) .product-card img,
+    .view-id-tovary .view-content.row:not(.slick-slider) .product-card .media__element {
+        width: 100% !important;
+        height: auto !important;
+        object-fit: cover !important;
+    }
+    .region-feedback {
+        transform: translateX(-350px) !important; /* Меняй от -50px до -100px, как больше понравится */
+    }
+}
+    /* ========================================= */
+/* БОЛЬШИЕ ЭКРАНЫ: ВОПРОС 1 И ВОПРОС 2 РЯДОМ */
+/* ========================================= */
+@media (min-width: 768px) {
+    /* 1. Главный контейнер формы: выстраиваем в строку */
+    .block-views-exposed-filter-blocktovary-page-1 .form--inline {
+        display: flex !important;
+        flex-direction: row !important; /* Блоки встают в строчку */
+        flex-wrap: wrap !important; /* Разрешаем перенос, чтобы кнопка могла упасть на следующую строку */
+        gap: 30px !important; /* Отличное расстояние между красными рамками */
+        align-items: stretch !important; /* Чтобы рамки были одинаковой высоты */
+    }
+
+    /* 2. Сами красные рамки (fieldset) делим ровно пополам */
+    .block-views-exposed-filter-blocktovary-page-1 fieldset.fieldgroup {
+        flex: 1 1 calc(50% - 15px) !important; /* Занимают ровно половину пространства с учетом gap */
+        width: auto !important;
+        max-width: none !important;
+        margin: 0 !important; /* Убиваем старые марджины */
+    }
+
+    /* 3. Кнопку отправки кидаем в самый низ под оба блока */
+    .block-views-exposed-filter-blocktovary-page-1 .form-actions {
+        flex: 1 1 100% !important; /* Заставляем обертку кнопки занять всю ширину новой строки */
+        display: flex !important;
+        justify-content: center !important; /* Центрируем кнопку под блоками */
+        margin-top: 10px !important;
+    }
+
+    .block-views-exposed-filter-blocktovary-page-1 #edit-submit-tovary {
+        width: 300px !important; /* Делаем кнопку адекватного размера на компе, а не на весь экран */
+    }
+    /* 1. Развязываем руки главному контейнеру */
+    .block-views-exposed-filter-blocktovary-page-1 {
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+    .block-views-exposed-filter-blocktovary-page-1 .form--inline::before,
+    .block-views-exposed-filter-blocktovary-page-1 .form--inline::after {
+        display: none !important;
+        content: none !important;
+    }
+    /* 2. РОДИТЕЛЬ: ЖЕЛЕЗОБЕТОННЫЙ GRID НА 2 КОЛОНКИ */
+    .block-views-exposed-filter-blocktovary-page-1 .form--inline {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important; /* Ровно 2 колонки одинаковой ширины */
+        gap: 30px !important; /* Расстояние между красными блоками */
+        align-items: start !important; /* Выравниваем их ровно по верхнему краю */
+        width: 100% !important;
+    }
+
+    /* 3. КРАСНЫЕ БЛОКИ: послушно сидят в своих ячейках */
+    .block-views-exposed-filter-blocktovary-page-1 fieldset.fieldgroup {
+        display: block !important;
+        width: 100% !important; /* Занимает 100% своей колонки */
+        max-width: 100% !important;
+        margin: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    /* 4. ВНУТРЯНКА РАМОК: радио-кнопки в 2 столбика */
+    .block-views-exposed-filter-blocktovary-page-1 .fieldset-wrapper .form-radios {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important; 
+        gap: 15px 5px !important;
+    }
+
+    /* 5. ОБЕРТКА КНОПКИ: занимает сразу ДВЕ колонки и падает вниз */
+    .block-views-exposed-filter-blocktovary-page-1 .form-actions {
+        grid-column: 1 / -1 !important; /* Хак: растягивает блок от края до края сетки */
+        display: flex !important;
+        justify-content: center !important; /* Кнопка строго по центру */
+        margin-top: 10px !important;
+        padding: 0 !important;
+    }
+
+    /* 6. САМА КНОПКА */
+    .block-views-exposed-filter-blocktovary-page-1 #edit-submit-tovary {
+        width: 300px !important; 
+        max-width: 100% !important;
+}
+}
+
+/* 4. Диапазон: от 360px до 575px (Мелкие телефоны) */
+@media (max-width: 575px) {
+    
+    /* Flower picture */
+@media (max-width: 575px) {
+    
+    /* Flower picture */
+    .wrapper_about,
+    .block-content--type-o-nas {
+        padding-top: 10px !important;    /* Было 80, стало 30 */
+        padding-bottom: 10px !important; /* Было 80, стало 30 */
+    }
+    /* 1. Возвращаем блоки в одну строку, выравниваем по верху и ПРЯЧЕМ СКРОЛЛ */
+    .block-content--type-o-nas.row,
+    .wrapper_about .row {
+        display: flex !important;
+        flex-direction: row !important; /* Строго в ряд */
+        flex-wrap: nowrap !important; /* Запрещаем перенос */
+        align-items: flex-start !important; /* Картинка и текст начинаются на одном уровне сверху */
+        overflow: hidden !important; /* Жестко отсекаем то, что уедет за левый край, чтобы сайт не шатался */
+    }
+
+    /* 2. Левая колонка (Весь текст и заголовки) — делаем шире (70%) и СДВИГАЕМ ВЛЕВО */
+    .block-content--type-o-nas > .col-lg-6:first-child,
+    .wrapper_about .col-lg-6:first-child {
+        width: 70% !important;
+        flex: 0 0 70% !important;
+        max-width: 70% !important;
+        padding: 0 10px 0 0 !important; /* Убираем левый отступ полностью */
+        transform: translateX(-80px) !important; /* Тот самый сдвиг всего блока */
+    }
+
+    /* 3. Правая колонка (Картинка) — сужаем (30%) и тоже СДВИГАЕМ ВЛЕВО вслед за текстом */
+    .block-content--type-o-nas > .col-lg-6:last-child,
+    .wrapper_about .col-lg-6:last-child {
+        width: 50% !important;
+        flex: 0 0 50% !important;
+        max-width: 70% !important;
+        padding: 0 15px 0 0 !important;
+        transform: translateX(-80px) !important; /* Двигаем синхронно с левым блоком */
+    }
+
+    /* 4. Настраиваем саму картинку: чтобы вписалась в свои узкие 30% */
+    .block-content--type-o-nas .field--name-field-izobrazhenie img,
+    .wrapper_about .row > .col-lg-6:last-child img {
+        width: 100% !important; 
+        height: auto !important;
+        margin: 0 !important; /* Убираем все марджины */
+        object-fit: cover !important;
+    }
+
+    /* 5. Экстремально уменьшаем заголовки */
+    .block-content--type-o-nas .title-light,
+    .block-content--type-o-nas .title-bold {
+        font-size: 14px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 8px !important;
+    }
+
+    /* 6. Уменьшаем основной текст до минимума */
+    .block-content--type-o-nas .field--name-body p,
+    .block-content--type-o-nas .field--name-body span {
+        max-width: 100% !important; 
+        font-size: 10px !important; /* Делаем текст мелким, чтобы влез */
+        line-height: 1.3 !important;
+    }
+
+    /* 7. Уменьшаем кнопку "Подробнее", чтобы не торчала */
+    .block-content--type-o-nas .field--name-field-ssylka a {
+        padding: 6px 12px !important;
+        font-size: 10px !important;
+        margin-top: 10px !important;
+    }
+    .product-card .group-btn {
+        display: flex;
+        flex-direction: column; /* Ставим "В корзину" и "Подробнее" друг под другом */
+        gap: 5px;
+    }
+    .product-card .btn-more-wrapper {
+        margin-top: 5px;
+    }
+
+    .block-title { font-size: 22px !important; }
+}
+/* ========================================= */
+    /* УСЛУГИ: 2 КОЛОНКИ НА ТЕЛЕФОНАХ (МОБИЛКИ)  */
+    /* ========================================= */
+
+    /* 1. Жестко ставим 2 колонки и уменьшаем расстояние между ними */
+    .view-id-uslugi .view-content {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 10px !important; /* Дырка меньше, экономим место на экране */
+    }
+
+    /* 2. Делаем саму карточку флексом, чтобы выровнять кнопку по низу */
+    .view-id-uslugi .node--type-usluga {
+        display: flex !important;
+        flex-direction: column !important;
+        height: 100% !important;
+    }
+
+    /* 3. Уменьшаем картинку, чтобы она не занимала пол-экрана */
+    .view-id-uslugi .node--type-usluga img {
+        height: 140px !important; /* Идеальная высота для телефона */
+        object-fit: cover !important;
+        margin-bottom: 5px !important;
+    }
+
+    /* 4. Микро-шрифты для заголовка и цены */
+    .view-id-uslugi .node--type-usluga .field--name-node-title a {
+        font-size: 13px !important; /* Делаем текст компактным */
+        line-height: 1.2 !important;
+        display: block !important;
+        margin-bottom: 5px !important;
+    }
+    
+    .view-id-uslugi .node--type-usluga .field--name-field-stoimost {
+        font-size: 12px !important;
+        font-weight: bold !important;
+    }
+
+    /* 5. Настраиваем нижнюю часть с кнопкой */
+    .view-id-uslugi .node--type-usluga .group-down {
+        display: flex !important;
+        flex-direction: column !important;
+        flex-grow: 1 !important; /* Заставляет этот блок занять всё оставшееся место */
+        justify-content: flex-end !important; /* Прижимает кнопку к самому низу */
+    }
+
+    /* 6. Ужимаем кнопку "Подробнее" */
+    .view-id-uslugi .group-down a.btn {
+        font-size: 11px !important;
+        padding: 6px 2px !important; /* Убираем жирные отступы */
+        margin-top: 10px !important;
+        width: 100% !important;
+    }
+    /* ========================================= */
+    /* ИДЕАЛЬНАЯ ФОРМА ДЛЯ ТЕЛЕФОНОВ (< 575px)   */
+    /* ========================================= */
+
+    /* 1. Возвращаем белую плашку и включаем флекс для сортировки */
+    .region-feedback {
+        display: flex !important;
+        flex-direction: column !important;
+        background: rgba(255, 255, 255, 0.85) !important; /* Наша белая подложка */
+        border-radius: 15px !important;
+        padding: 25px 15px !important;
+        margin: 0 10px 20px 10px !important; /* Отступы от краев экрана */
+        height: auto !important;
+        transform: translateX(-210px) !important;
+    }
+
+    /* Заставляем внутренние блоки слушаться */
+    .region-feedback > .block {
+        width: 100% !important;
+        max-width: 100% !important;
+        position: static !important;
+        margin: 0 !important;
+    }
+
+    /* 2. СТАВИМ БЛОКИ В НУЖНОМ ПОРЯДКЕ (Заголовок -> Текст -> Форма) */
+    #block-vesta-theme-zagolovokobratnoysvyazi { 
+        order: 1 !important; 
+        margin-bottom: 10px !important; 
+    }
+    #block-vesta-theme-tekstobratnoysvyazi { 
+        order: 2 !important; 
+        margin-bottom: 15px !important; 
+    }
+    #block-vesta-theme-vebforma { 
+        order: 3 !important; 
+    }
+
+    /* 3. НАСТРАИВАЕМ ФОРМУ И ИНПУТЫ */
+    .webform-submission-ostavte-svoi-kontakty-i-my-svyaz-form {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 10px !important; /* Аккуратное расстояние между инпутами */
+        width: 100% !important;
+    }
+    
+    .webform-submission-ostavte-svoi-kontakty-i-my-svyaz-form .form-item {
+        margin: 0 !important;
+        width: 100% !important;
+    }
+
+    /* 4. СПАСАЕМ ТЕКСТ СОГЛАСИЯ (Убиваем "кишку") */
+    #edit-markup {
+        width: 100% !important;
+        max-width: 100% !important;
+        text-align: center !important;
+        margin-top: 10px !important;
+        display: block !important;
+    }
+
+    #edit-markup p,
+    #edit-markup a {
+        display: inline !important; /* Текст будет течь нормально */
+        white-space: normal !important; /* Разрешаем перенос строк */
+        word-break: normal !important;
+        font-size: 11px !important;
+        line-height: 1.3 !important;
+    }
+    /* 1. Заставляем контейнер текста занять всю ширину формы */
+    .webform-submission-ostavte-svoi-kontakty-i-my-svyaz-form #edit-markup {
+        width: 100% !important;
+        max-width: 100% !important;
+        display: block !important; /* Убиваем влияние флекса на сам текст */
+        align-self: center !important;
+        margin-top: 10px !important;
+    }
+
+    /* 2. Настраиваем сам текст и ссылку, чтобы они шли в одну строчку */
+    .webform-submission-ostavte-svoi-kontakty-i-my-svyaz-form #edit-markup p,
+    .webform-submission-ostavte-svoi-kontakty-i-my-svyaz-form #edit-markup a {
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+        text-align: center !important;
+        opacity: 0.8 !important;
+        display: inline !important; /* КРИТИЧНО: заставляет текст и ссылку слиться в одну линию */
+        white-space: normal !important; /* Разрешаем нормальный перенос, если экран совсем узкий */
+        margin: 0 !important;
+    }
+    #block-vesta-theme-vebforma {
+        margin-top: -100px !important; /* Наш лифт. Если мало — ставь -35px или -40px */
+    }
+    #block-vesta-theme-zagolovokobratnoysvyazi {
+        padding-left: 0 !important;
+    }
+    /* 1. Главный заголовок (был 20px) */
+    #block-vesta-theme-zagolovokobratnoysvyazi p, 
+    #block-vesta-theme-zagolovokobratnoysvyazi span {
+        text-align: center !important;
+        margin-left: 0 !important; /* Сносим внешний отступ */
+        padding-left: 0 !important; /* Сносим внутренний отступ */
+        width: 100% !important; /* Заставляем блок занять всю ширину, чтобы left сработал корректно */
+        font-size: 12px !important; /* Делаем аккуратнее */
+        line-height: 1.2 !important;
+    }
+
+    /* 2. Подзаголовок "Закажите премиальные..." */
+    #block-vesta-theme-tekstobratnoysvyazi p,
+    #block-vesta-theme-tekstobratnoysvyazi span {
+        font-size: 10px !important; /* Чтобы не спорил с главным заголовком */
+        margin-bottom: 2px !important;
+    }
+
+    /* 3. Сами пункты списка (были 13px) */
+    #block-vesta-theme-tekstobratnoysvyazi li {
+        font-size: 9px !important; /* Микро-текст для списка */
+        line-height: 1.2 !important;
+        margin-bottom: 5px !important; /* Чуть уплотняем расстояние между пунктами */
+    }
+
+    #header .region-search {
+        width: 300px !important;
+        right: 23px !important; /* На 20px правее, как ты и просил */
+    }
+
+    /* 2. Жестко сужаем само текстовое поле */
+    #header .region-search input[type="search"],
+    #header .region-search input[type="text"] {
+        width: 300px !important;
+        min-width: 300px !important; /* Убиваем десктопные 450px */
+    }
+    
+}
+@media (min-width: 992px) {
+    .block-content--type-o-nas .field--name-field-izobrazhenie {
+        transform: translateX(100px) !important;
+    }
+}
+
+
+/* ФОНОВЫЕ ЦВЕТА МОЖНО СНЕСТИ ИХ,НЕ ДО КОНЦА ВЫКУПИЛ КАК СДЕЛАТЬ ТАКИЕ ЖЕ БЛОКИ КАК И В FIGMA */
+.region-gallery {
+    background: linear-gradient(180deg, #FFFFFF 0%, #E6B2AB 58%, rgba(255, 255, 255, 0.96) 100%) !important;
+}
+/* МОЖНО ТАКИМ ЖЕ МАКАРОМ ПРОПИСАТЬ И ДЛЯ ОСТАЛЬНЫХ */

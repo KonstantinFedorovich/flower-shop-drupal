@@ -1,0 +1,12 @@
+diff --git a/cmlstarter.views.inc b/cmlstarter.views.inc
+index 183e93c..598e795 100644
+--- a/cmlstarter.views.inc
++++ b/cmlstarter.views.inc
+@@ -35,6 +35,6 @@ function cmlstarter_views_data_alter(&$data) {
+  */
+ function cmlstarter_views_plugins_argument_validator_alter(array &$plugins) {
+   $plugins['entity:taxonomy_term']['title'] = t('Taxonomy term ID');
+-  $plugins['entity:taxonomy_term']['class'] = 'Drupal\taxonomy\Plugin\views\argument_validator\Term';
++  $plugins['entity:taxonomy_term']['class'] = 'Drupal\views\Plugin\views\argument_validator\Entity';
+   $plugins['entity:taxonomy_term']['provider'] = 'taxonomy';
+ }

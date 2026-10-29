@@ -1,0 +1,23 @@
+global_library:
+  version: VERSION
+  css:
+    base:
+      bootstrap/css/bootstrap.min.css: {}
+      css/map.css: {}
+    theme:
+      css/slick/slick.css: {}
+      css/style.css: {}
+  # less:
+    # theme:
+      # less/style.less: {}
+  js:
+    bootstrap/js/bootstrap.min.js: {}
+    js/slick.min.js: {}
+    js/script.js: {}
+    js/map.js: {}
+  dependencies:
+    # - core/jquery
+    - core/drupal.ajax
+    # - core/drupal
+    # - core/drupalSettings
+    # - core/jquery.once

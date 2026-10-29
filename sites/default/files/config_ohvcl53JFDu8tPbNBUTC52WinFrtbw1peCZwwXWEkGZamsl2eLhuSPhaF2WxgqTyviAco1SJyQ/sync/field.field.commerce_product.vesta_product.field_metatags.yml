@@ -1,0 +1,21 @@
+uuid: 11ab8b99-8001-4378-861a-9b672a46d9cf
+langcode: ru
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.vesta_product
+    - field.storage.commerce_product.field_metatags
+  module:
+    - metatag
+id: commerce_product.vesta_product.field_metatags
+field_name: field_metatags
+entity_type: commerce_product
+bundle: vesta_product
+label: 'Мета теги'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

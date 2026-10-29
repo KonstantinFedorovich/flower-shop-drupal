@@ -1,0 +1,27 @@
+ya_metrika_enable: true
+id_ya_metrika: '97721915'
+mode: short
+privacy_text:
+  value: '<p><strong>Мы используем Яндекс Метрику</strong></p><p>Этот сайт использует сервис веб-аналитики Яндекс Метрика, предоставляемый ООО «ЯНДЕКС», с использованием файлов cookie для анализа пользовательской активности. Собранная информация не идентифицирует вас, но помогает нам улучшить работу сайта. Информация может передаваться и храниться на серверах Яндекса в РФ и будет обработана согласно Условиям использования Яндекс Метрики.</p><p>Вы можете отключить cookie в настройках браузера или воспользоваться <a href="https://yandex.ru/support/metrika/general/opt-out.html">инструментом отказа</a>. Продолжая пользоваться сайтом, вы <a href="https://shashkiotfedota-34.ru/soglasie-na-obrabotku-personalnykh-dannykh">соглашаетесь с обработкой данных</a> в рамках ФЗ-152.</p>'
+  format: full_html
+short_privacy_text:
+  value: '<p>Используя сайт, вы соглашаетесь на обработку cookies и данных согласно <a href="/politika-konfidencialnosti">политике конфиденциальности</a>. Отключить cookies можно в настройках браузера.</p>'
+  format: full_html
+font_family: Verdana
+title_color: '#303030'
+text_color: '#303030'
+link_color: '#303030'
+btn_color: '#FFFFFF'
+btn_color_hover: '#FFFFFF'
+btn_background: '#2da0ce'
+btn_background_hover: '#0a75a0'
+btn_border_width: 1px
+btn_border_color: '#2da0ce'
+btn_border_color_hover: '#0a75a0'
+btn_border_radius: .25rem
+transition_animation: .3s
+short_title_color: '#303030'
+short_text_color: '#303030'
+short_link_color: '#2da0ce'
+short_btn_color: '#FFFFFF'
+short_btn_background: '#2da0ce'

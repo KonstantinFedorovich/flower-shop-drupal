@@ -1,0 +1,15 @@
+{% set page_classes = page_class|join(' ') %}
+<div id="app">
+    {% include directory~'/templates/include/header.twig' %}
+    <main id="main">
+
+        <div class="wr_content">
+            <div class="container">
+                {{ page.content }}
+            </div>
+        </div>
+        
+    </main>
+
+    {% include directory~'/templates/include/footer.twig' %}
+</div>

@@ -1,0 +1,20 @@
+uuid: d826c6e7-7cc4-4cee-8aaa-2841bcfbfce0
+langcode: ru
+status: true
+dependencies:
+  module:
+    - vesta_privacy_access
+  theme:
+    - vesta_theme
+id: vesta_theme_vestaprivacyaccessblock
+theme: vesta_theme
+region: content
+weight: 0
+provider: null
+plugin: vesta_privacy_access_block
+settings:
+  id: vesta_privacy_access_block
+  label: 'Vesta Privacy Access Block'
+  label_display: '0'
+  provider: vesta_privacy_access
+visibility: {  }
