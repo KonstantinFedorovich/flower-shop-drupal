@@ -90,9 +90,11 @@
                     </a>
                 {% endif %}
 
-                <a href="/cart" class="header-icon-btn position-relative">
+                <a href="/cart" class="header-icon-btn position-relative" title="Корзина">
                     <img src="/{{ directory ~ '/image/basket.svg' }}" width="30" height="30" alt="Корзина">
-                    <span class="cart-counter">1</span>
+                    {% if cart_count > 0 %}
+                        <span class="cart-counter">{{ cart_count }}</span>
+                    {% endif %}
                 </a>
 
                 <button type="button" class="header-icon-btn js-search-btn border-0">

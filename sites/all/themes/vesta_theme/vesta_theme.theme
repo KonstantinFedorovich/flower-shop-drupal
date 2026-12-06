@@ -46,6 +46,17 @@ function vesta_theme_preprocess_page(&$variables)
     $variables['logo'] = theme_get_setting('logo', 'vesta_theme')['url'];
     $config = \Drupal::config('system.site');
     $variables['site_name'] = $config->get('name');
+
+    $cart_count = 0;
+    if (\Drupal::hasService('commerce_cart.cart_provider')) {
+        $carts = \Drupal::service('commerce_cart.cart_provider')->getCarts();
+        foreach ($carts as $cart) {
+            foreach ($cart->getItems() as $item) {
+                $cart_count += (int) $item->getQuantity();
+            }
+        }
+    }
+    $variables['cart_count'] = $cart_count;
 }
 
 /**

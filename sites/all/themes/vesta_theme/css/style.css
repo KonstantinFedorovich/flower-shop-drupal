@@ -3979,3 +3979,35 @@ button.slick-next.slick-arrow::before {
     background: linear-gradient(180deg, #FFFFFF 0%, #E6B2AB 58%, rgba(255, 255, 255, 0.96) 100%) !important;
 }
 /* МОЖНО ТАКИМ ЖЕ МАКАРОМ ПРОПИСАТЬ И ДЛЯ ОСТАЛЬНЫХ */
+
+/* =========================================
+   ПОЛИРОВКА UX/UI (OVERFLOW, H1, SCROLLTOP)
+   ========================================= */
+html, body {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.front-h1 {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+#scrollToTop {
+    bottom: 24px !important;
+    right: 24px !important;
+    z-index: 95 !important;
+    opacity: 0.85;
+}
+
+#scrollToTop:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+}
